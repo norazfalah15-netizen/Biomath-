@@ -63,6 +63,18 @@ svg.sm{max-width:230px}
 .grid div{text-align:center;font-weight:600;font-size:.88rem;color:var(--accent)}
 img.w{max-width:100%;max-height:none}
 table.c{font-size:.8rem}table.c td:first-child{white-space:normal}table.c th,table.c td{padding:7px 4px}
+
+.q{display:block;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:11px 13px;margin-top:8px;cursor:pointer}
+.q b{display:block;margin-top:6px;color:var(--accent);font-weight:600}
+.js .q b{display:none}.js .q.open b{display:block}.q.open{background:var(--tint);border-color:var(--accent)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:4px 0 10px}
+.seg button{font:inherit;font-weight:600;font-size:.9rem;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 6px;cursor:pointer}
+.seg button.on{background:var(--accent);color:var(--card);border-color:var(--accent)}
+input[type=range]{width:100%;accent-color:var(--accent);margin:10px 0 4px}
+.ro{display:flex;gap:8px;font-family:var(--mono);font-size:.9rem}.ro span{flex:1;background:var(--tint);border-radius:10px;padding:8px 6px;text-align:center}.ro b{color:var(--accent)}
+.ly{fill:var(--tint);stroke:var(--accent);stroke-width:1.2}.ly0{fill:var(--line);stroke:var(--soft)}
+.list a span.ok{background:var(--accent);color:var(--card)}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -106,7 +118,7 @@ table.c{font-size:.8rem}table.c td:first-child{white-space:normal}table.c th,tab
 <div class="card"><h3>Classification of materials</h3>
 <div class="two"><div class="h">Newtonian</div><div class="h">Non-Newtonian</div>
 <div>Flow follows Newton's law of flow.</div><div>Flow does not follow Newton's law of flow.</div></div></div>
-
+<div class="card"><h3>Quick check</h3><button class="q" type="button">What does rheology describe?<b>The flow of liquids and the deformation of solids.</b></button><button class="q" type="button">Name three things about a product that its rheology affects.<b>Patient acceptability, physical stability, biologic availability.</b></button><button class="q" type="button">What decides if a material is Newtonian or non-Newtonian?<b>Whether its flow follows Newton's law of flow.</b></button></div>
 <div class="nav"><a href="#home" aria-label="Previous">←</a><a href="#newton">Newton's Law of Flow →</a></div>
 </section>
 
@@ -129,7 +141,11 @@ table.c{font-size:.8rem}table.c td:first-child{white-space:normal}table.c th,tab
 <p>So rate of shear is <i>directly proportional</i> to shearing stress.</p>
 <div class="f"><span class="fr"><span>F′</span><span>A</span></span> = η · <span class="fr"><span>dv</span><span>dr</span></span></div>
 <p>η (eta) = <i>coefficient of viscosity</i> = viscosity (absolute or dynamic viscosity).</p></div>
-
+<div class="card"><h3>Try it</h3>
+<svg id="sh" viewBox="0 0 300 126" role="img" aria-label="Liquid layers sliding as shearing stress changes"><rect class="ly ly0" data-i="0" x="20" y="100" width="150" height="20" rx="3"/><rect class="ly" data-i="1" x="20" y="80" width="150" height="20" rx="3"/><rect class="ly" data-i="2" x="20" y="60" width="150" height="20" rx="3"/><rect class="ly" data-i="3" x="20" y="40" width="150" height="20" rx="3"/><rect class="ly" data-i="4" x="20" y="20" width="150" height="20" rx="3"/></svg>
+<input type="range" id="shr" min="0" max="10" value="4" aria-label="Shearing stress">
+<div class="ro"><span>F = <b id="shF">4</b></span><span>G = <b id="shG">2</b></span><span>η = 2</span></div>
+<p>Double the push, double the sliding. η stays the same.</p></div><div class="card"><h3>Quick check</h3><button class="q" type="button">What is dv/dr called?<b>Rate of shear (velocity gradient), G.</b></button><button class="q" type="button">What is F′/A called?<b>Shearing stress, F.</b></button><button class="q" type="button">How are shearing stress and rate of shear related?<b>Directly proportional. The constant between them is η.</b></button></div>
 <div class="nav"><a href="#intro" aria-label="Previous">←</a><a href="#viscosity">Viscosity →</a></div>
 </section>
 
@@ -150,12 +166,12 @@ table.c{font-size:.8rem}table.c td:first-child{white-space:normal}table.c th,tab
 <div class="card"><h3>Viscosity of some Newtonian fluids (cP)</h3>
 <div class="tw"><table>
 <tr><td>Chloroform</td><td>0.563</td></tr>
-<tr><td>Water</td><td>1.0019</td></tr>
+<tr><td>💧 Water</td><td>1.0019</td></tr>
 <tr><td>Ethyl alcohol</td><td>1.19</td></tr>
 <tr><td>Olive oil</td><td>100</td></tr>
 <tr><td>Glycerin, 93%</td><td>400</td></tr>
 <tr><td>Castor oil</td><td>1000</td></tr>
-<tr><td>Honey</td><td>≈ 10,000</td></tr>
+<tr><td>🍯 Honey</td><td>≈ 10,000</td></tr>
 </table></div></div>
 
 <div class="card"><h3>Types of viscosity</h3>
@@ -167,7 +183,7 @@ table.c{font-size:.8rem}table.c td:first-child{white-space:normal}table.c th,tab
 <tr><td>Specific (η<sub>sp</sub>)</td><td>η<sub>sp</sub> = η<sub>r</sub> − 1</td></tr>
 </table></div>
 <p>The solvent can be of any nature; in pharmaceutical products it is usually water.</p></div>
-
+<div class="card"><h3>Quick check</h3><button class="q" type="button">1 poise = ? cP = ? Pa·s<b>100 cP = 0.1 Pa·s</b></button><button class="q" type="button">Kinematic viscosity = ?<b>η / ρ. Units: stoke, centistoke. SI: m²/s.</b></button><button class="q" type="button">Fluidity = ?<b>φ = 1 / η</b></button><button class="q" type="button">A solution is 3 cP and its solvent is 1 cP. Find η<sub>r</sub> and η<sub>sp</sub>.<b>η<sub>r</sub> = 3, η<sub>sp</sub> = 2</b></button></div>
 <div class="nav"><a href="#newton" aria-label="Previous">←</a><a href="#newtonian">Newtonian Fluids →</a></div>
 </section>
 
@@ -189,7 +205,7 @@ table.c{font-size:.8rem}table.c td:first-child{white-space:normal}table.c th,tab
 <div class="card"><h3>Viscosity against rate of shear</h3>
 <svg class="sm" viewBox="0 0 200 150" role="img" aria-label="η against G"><path class="ax" d="M30 12V125H188"/><path class="cv" d="M30 70H180"/><text x="109" y="143" text-anchor="middle">G</text><text class="b" x="16" y="72" text-anchor="middle">η</text></svg>
 <p>A flat line: η does not change with G.</p></div>
-
+<div class="card"><h3>Quick check</h3><button class="q" type="button">Shear stress against shear rate: what is the slope?<b>Absolute viscosity.</b></button><button class="q" type="button">Rate of shear against shearing stress: what is the slope?<b>Fluidity.</b></button><button class="q" type="button">Does the viscosity change when shear rate changes?<b>No. It is constant.</b></button><button class="q" type="button">Give examples of Newtonian fluids.<b>Water, oil, ethanol, glucose aqueous solution, electrolyte solutions.</b></button></div>
 <div class="nav"><a href="#viscosity" aria-label="Previous">←</a><a href="#plastic">Plastic (Bingham) Flow →</a></div>
 </section>
 
@@ -223,11 +239,11 @@ table.c{font-size:.8rem}table.c td:first-child{white-space:normal}table.c th,tab
 
 <div class="card"><h3>What the yield value means</h3>
 <div class="tw"><table>
-<tr><td>Suspension</td><td>How vigorously the bottle needs to be shaken before the product flows.</td></tr>
-<tr><td>Ointment / cream</td><td>The force required to spread it on the skin.</td></tr>
+<tr><td>🧪 Suspension</td><td>How vigorously the bottle needs to be shaken before the product flows.</td></tr>
+<tr><td>🧴 Ointment / cream</td><td>The force required to spread it on the skin.</td></tr>
 </table></div>
 <p>Ointments and creams are <i>semi-solids</i>: at low stress they act like solids, under higher stress they flow easily like liquids.</p></div>
-
+<div class="card"><h3>Quick check</h3><button class="q" type="button">Where does the plastic curve meet the shearing stress axis?<b>At the yield value, f.</b></button><button class="q" type="button">How does a Bingham body behave below the yield value?<b>As an elastic material.</b></button><button class="q" type="button">Slope of the plastic rheogram, and its reciprocal?<b>Mobility. Its reciprocal is the plastic viscosity, U.</b></button><button class="q" type="button">Which particles give plastic flow in concentrated suspensions?<b>Flocculated particles.</b></button><button class="q" type="button">What does the yield value mean for a cream?<b>The force required to spread it on the skin.</b></button></div>
 <div class="nav"><a href="#newtonian" aria-label="Previous">←</a><a href="#pseudo">Pseudoplastic Flow →</a></div>
 </section>
 
@@ -254,8 +270,8 @@ table.c{font-size:.8rem}table.c td:first-child{white-space:normal}table.c th,tab
 
 <div class="card"><h3>Examples</h3>
 <ul><li>Liquid dispersions of natural and synthetic gums: <i>tragacanth</i>, <i>sodium alginate</i>, <i>methylcellulose</i>, <i>sodium carboxymethyl cellulose</i>.</li>
-<li><i>Ketchup</i>: highly viscous at rest. Shaking the bottle increases shear stress, the three-dimensional structure collapses, and it flows.</li></ul></div>
-
+<li>🍅 <i>Ketchup</i>: highly viscous at rest. Shaking the bottle increases shear stress, the three-dimensional structure collapses, and it flows.</li></ul></div>
+<div class="card"><h3>Quick check</h3><button class="q" type="button">Another name for pseudoplastic systems?<b>Shear-thinning systems.</b></button><button class="q" type="button">Is there a yield value? Is any part of the curve linear?<b>No yield value, and no part is linear.</b></button><button class="q" type="button">Why does viscosity fall as shear increases?<b>Long-chain molecules align in the direction of flow, and some associated solvent is released.</b></button><button class="q" type="button">How do you get an apparent viscosity?<b>From the slope of the tangent to the curve at the specified point.</b></button><button class="q" type="button">Give examples.<b>Tragacanth, sodium alginate, methylcellulose, sodium carboxymethyl cellulose, ketchup.</b></button></div>
 <div class="nav"><a href="#plastic" aria-label="Previous">←</a><a href="#dilatant">Dilatant Flow →</a></div>
 </section>
 
@@ -287,9 +303,19 @@ table.c{font-size:.8rem}table.c td:first-child{white-space:normal}table.c th,tab
 <div class="card"><h3>In practice</h3>
 <ul><li>Take care when using <i>mixers, blenders and mills</i> with dilatant suspensions.</li>
 <li>Large mixing vessels provide a large area, which minimizes shear stress (shear stress is <i>inversely proportional to area</i>) and so minimizes the dilatant behaviour.</li>
-<li>Injectable suspensions: fill easily into the syringe because the <i>barrel</i> diameter is large (less shear stress). Through the <i>needle</i> the diameter is much smaller, shear stress is very high, and viscosity increases sharply: difficulty in injecting or harm to the patient.</li></ul>
+<li>💉 Injectable suspensions: fill easily into the syringe because the <i>barrel</i> diameter is large (less shear stress). Through the <i>needle</i> the diameter is much smaller, shear stress is very high, and viscosity increases sharply: difficulty in injecting or harm to the patient.</li></ul>
 <img class="g w" alt="syringe" src="data:image/jpeg;base64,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"></div>
 
+<div class="card"><h3>Compare</h3>
+<div class="seg" id="fx"><button type="button" data-k="n" class="on">Newtonian</button><button type="button" data-k="p">Plastic</button><button type="button" data-k="s">Pseudoplastic</button><button type="button" data-k="d">Dilatant</button></div>
+<svg class="sm" viewBox="0 0 200 150" role="img" aria-label="Rheogram of the selected flow type"><path class="ax" d="M30 12V125H188"/><path id="fxc" class="cv" d="M30 125L170 30"/><path id="fxd" class="ds" d=""/>
+<text x="109" y="143" text-anchor="middle">Shearing stress (F)</text><text transform="translate(14 68) rotate(-90)" text-anchor="middle">Rate of shear (G)</text></svg>
+<div class="tw"><table>
+<tr><td>Yield value</td><td id="fx1"></td></tr>
+<tr><td>Viscosity</td><td id="fx2"></td></tr>
+<tr><td>System</td><td id="fx3"></td></tr>
+<tr><td>Example</td><td id="fx4"></td></tr>
+</table></div></div>
 <div class="card"><h3>The four rheograms</h3>
 <div class="grid"><svg class="sm" viewBox="0 0 200 150" role="img" aria-label="Rate of shear (G) against Shearing stress (F)"><path class="ax" d="M30 12V125H188"/><path class="cv" d="M30 125L170 30"/><text x="109" y="143" text-anchor="middle">Shearing stress (F)</text><text transform="translate(14 68) rotate(-90)" text-anchor="middle">Rate of shear (G)</text></svg><svg class="sm" viewBox="0 0 200 150" role="img" aria-label="Rate of shear (G) against Shearing stress (F)"><path class="ax" d="M30 12V125H188"/><path class="cv" d="M70 125Q96 119 105 100L160 25"/><path class="ds" d="M105 100L87 125"/><text class="b" x="99" y="121">f</text><text x="109" y="143" text-anchor="middle">Shearing stress (F)</text><text transform="translate(14 68) rotate(-90)" text-anchor="middle">Rate of shear (G)</text></svg><div>Newtonian</div><div>Plastic</div><svg class="sm" viewBox="0 0 200 150" role="img" aria-label="Rate of shear (G) against Shearing stress (F)"><path class="ax" d="M30 12V125H188"/><path class="cv" d="M30 125Q125 120 165 30"/><text x="109" y="143" text-anchor="middle">Shearing stress (F)</text><text transform="translate(14 68) rotate(-90)" text-anchor="middle">Rate of shear (G)</text></svg><svg class="sm" viewBox="0 0 200 150" role="img" aria-label="Rate of shear (G) against Shearing stress (F)"><path class="ax" d="M30 12V125H188"/><path class="cv" d="M30 125Q55 45 165 40"/><text x="109" y="143" text-anchor="middle">Shearing stress (F)</text><text transform="translate(14 68) rotate(-90)" text-anchor="middle">Rate of shear (G)</text></svg><div>Pseudoplastic</div><div>Dilatant</div></div>
 <p>These have rate of shear on the vertical axis. When the axes are swapped (shear stress vertical), the pseudoplastic and dilatant curves bend the opposite way.</p></div>
@@ -302,7 +328,7 @@ table.c{font-size:.8rem}table.c td:first-child{white-space:normal}table.c th,tab
 <tr><td>Pseudoplastic</td><td>No</td><td>Decreases</td><td>Polymers in solution</td></tr>
 <tr><td>Dilatant</td><td>No</td><td>Increases</td><td>≥ 50% deflocculated</td></tr>
 </table></div></div>
-
+<div class="card"><h3>Quick check</h3><button class="q" type="button">Another name for dilatant systems?<b>Shear-thickening systems.</b></button><button class="q" type="button">Which suspensions are dilatant?<b>High concentration (≥ 50%) of small deflocculated particles.</b></button><button class="q" type="button">Why does resistance to flow rise under shear?<b>Open packing increases the voids, the vehicle becomes insufficient, and particles are no longer fully lubricated.</b></button><button class="q" type="button">Why is a dilatant suspension hard to push through a needle?<b>Small diameter means very high shear stress, so viscosity increases sharply.</b></button></div>
 <div class="nav"><a href="#pseudo" aria-label="Previous">←</a><a href="#temp">Effect of Temperature →</a></div>
 </section>
 
@@ -324,22 +350,45 @@ table.c{font-size:.8rem}table.c td:first-child{white-space:normal}table.c th,tab
 <li>Solubility <i>decreases</i> with temperature. On heating, the polymer chains entangle and form 3D networks, which <i>increases viscosity</i> and changes behaviour from Newtonian to non-Newtonian.</li>
 <li>This is a <i>sol-gel transition</i> by increasing temperature.</li>
 <li>Application: injectable and topical formulations that flow through an applicator or syringe at room temperature (25 °C), then form a gel on contact with the body (35–37 °C).</li></ul></div>
-
+<div class="card"><h3>Try it</h3>
+<div class="seg" id="px"><button type="button" data-t="25" class="on">25 °C</button><button type="button" data-t="37">37 °C</button></div>
+<svg class="sm" viewBox="0 0 200 110" role="img" aria-label="Poloxamer chains at the selected temperature">
+<g id="px25"><path class="cv" d="M15 22q20-12 40 0t40 0 40 0 40 0M15 44q20 12 40 0t40 0 40 0 40 0M15 66q20-12 40 0t40 0 40 0 40 0M15 88q20 12 40 0t40 0 40 0 40 0"/></g>
+<g id="px37" style="display:none"><path class="cv" d="M15 20q60 30 80 70t80-60M20 92q40-70 90-40t70 30M30 12q20 60 70 50t80 34M12 56q70-40 110 0t60-36M60 8q-20 50 30 92M140 10q30 40-20 90"/></g></svg>
+<p id="pxs"></p></div><div class="card"><h3>Quick check</h3><button class="q" type="button">What happens to the viscosity of Newtonian fluids for each one-degree rise?<b>It decreases by about 2%.</b></button><button class="q" type="button">Write the equation.<b>η = A · e<sup>Ea / RT</sup></b></button><button class="q" type="button">What happens to a poloxamer solution on heating?<b>Solubility decreases, chains entangle into 3D networks, viscosity increases: sol-gel transition.</b></button></div>
 <div class="nav"><a href="#dilatant" aria-label="Previous">←</a></div>
 </section>
 
 </main>
 <script>
 (function(){
-  var ids=["home", "intro", "newton", "viscosity", "newtonian", "plastic", "pseudo", "dilatant", "temp"];
-  document.body.classList.add("js");
+  var ids=["home", "intro", "newton", "viscosity", "newtonian", "plastic", "pseudo", "dilatant", "temp"], d=document, $=function(i){return d.getElementById(i)};
+  d.body.classList.add("js");
+  var done={}; try{done=JSON.parse(localStorage.getItem("rheo-done")||"{}")}catch(e){}
+  function marks(){d.querySelectorAll("#home .list a").forEach(function(a){var s=a.querySelector("span"),k=a.getAttribute("href").slice(1);if(done[k]){s.textContent="\u2713";s.className="ok"}})}
   function show(){
     var h=(location.hash||"").slice(1); if(ids.indexOf(h)<0) h="home";
-    ids.forEach(function(id){document.getElementById(id).classList.toggle("on",id===h);});
-    window.scrollTo(0,0);
+    ids.forEach(function(id){$(id).classList.toggle("on",id===h)});
+    if(h!=="home"&&!done[h]){done[h]=1;try{localStorage.setItem("rheo-done",JSON.stringify(done))}catch(e){}}
+    marks(); window.scrollTo(0,0);
   }
   window.addEventListener("hashchange",show); show();
-  document.addEventListener("click",function(e){if(e.target.classList&&e.target.classList.contains("g"))e.target.classList.toggle("big");});
+  d.addEventListener("click",function(e){
+    var t=e.target, q=t.closest&&t.closest(".q");
+    if(q){q.classList.toggle("open");return}
+    if(t.classList&&t.classList.contains("g"))t.classList.toggle("big");
+  });
+  var r=$("shr");
+  function sh(){var v=+r.value;d.querySelectorAll("#sh rect").forEach(function(x){x.setAttribute("x",20+(+x.dataset.i)*v*3)});$("shF").textContent=v;$("shG").textContent=v/2}
+  r.addEventListener("input",sh); sh();
+  var FX={"n": ["M30 125L170 30", "", "No", "Constant", "Simple fluids", "Water, oil, ethanol"], "p": ["M70 125Q96 119 105 100L160 25", "M105 100L87 125", "Yes (f)", "Constant above f (plastic viscosity, U)", "Flocculated concentrated suspensions", "Ointments, creams"], "s": ["M30 125Q125 120 165 30", "", "No", "Decreases with shear", "Polymers in solution", "Tragacanth, methylcellulose, ketchup"], "d": ["M30 125Q55 45 165 40", "", "No", "Increases with shear", "≥ 50% small deflocculated particles", "Injectable suspension through a needle"]};
+  function fx(k){var o=FX[k];$("fxc").setAttribute("d",o[0]);$("fxd").setAttribute("d",o[1]);for(var i=1;i<5;i++)$("fx"+i).textContent=o[i+1];
+    d.querySelectorAll("#fx button").forEach(function(b){b.classList.toggle("on",b.dataset.k===k)})}
+  $("fx").addEventListener("click",function(e){if(e.target.dataset.k)fx(e.target.dataset.k)}); fx("n");
+  function px(t){var hot=t==="37";$("px25").style.display=hot?"none":"";$("px37").style.display=hot?"":"none";
+    $("pxs").textContent=hot?"Gel: chains entangle into a 3D network, viscosity increases. Non-Newtonian.":"Sol: flows through an applicator or syringe. Newtonian.";
+    d.querySelectorAll("#px button").forEach(function(b){b.classList.toggle("on",b.dataset.t===t)})}
+  $("px").addEventListener("click",function(e){if(e.target.dataset.t)px(e.target.dataset.t)}); px("25");
 })();
 </script>
 </body>
