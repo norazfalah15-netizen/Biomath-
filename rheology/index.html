@@ -111,7 +111,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 <div class="card"><h3>Materials</h3>
 <div class="two"><div class="h">Newtonian</div><div class="h">Non-Newtonian</div>
 <div>Follow Newton's law of flow</div><div>Do not follow it</div></div></div>
-<div class="card"><h3>Quick check</h3><button class="q" type="button">What does rheology describe?<b>The flow of liquids and the deformation of solids.</b></button><button class="q" type="button">Name three things about a product that its rheology affects.<b>Patient acceptability, physical stability, biologic availability.</b></button><button class="q" type="button">What decides if a material is Newtonian or non-Newtonian?<b>Whether its flow follows Newton's law of flow.</b></button></div>
+
 <div class="nav"><a href="#home" aria-label="Previous">←</a><a href="#newton">Newton's Law of Flow →</a></div>
 </section>
 
@@ -129,11 +129,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </table></div>
 <div class="f"><span class="fr"><span>F′</span><span>A</span></span> = η · <span class="fr"><span>dv</span><span>dr</span></span></div>
 <p>F and G are <i>directly proportional</i>. η = viscosity.</p></div>
-<div class="card"><h3>Try it</h3>
-<svg id="sh" viewBox="0 0 300 126" role="img" aria-label="Liquid layers sliding as shearing stress changes"><rect class="ly ly0" data-i="0" x="20" y="100" width="150" height="20" rx="3"/><rect class="ly" data-i="1" x="20" y="80" width="150" height="20" rx="3"/><rect class="ly" data-i="2" x="20" y="60" width="150" height="20" rx="3"/><rect class="ly" data-i="3" x="20" y="40" width="150" height="20" rx="3"/><rect class="ly" data-i="4" x="20" y="20" width="150" height="20" rx="3"/></svg>
-<input type="range" id="shr" min="0" max="10" value="4" aria-label="Shearing stress">
-<div class="ro"><span>F = <b id="shF">4</b></span><span>G = <b id="shG">2</b></span><span>η = 2</span></div>
-<p>Double the push, double the sliding. η stays the same.</p></div><div class="card"><h3>Quick check</h3><button class="q" type="button">What is dv/dr called?<b>Rate of shear (velocity gradient), G.</b></button><button class="q" type="button">What is F′/A called?<b>Shearing stress, F.</b></button><button class="q" type="button">How are shearing stress and rate of shear related?<b>Directly proportional. The constant between them is η.</b></button></div>
+
 <div class="nav"><a href="#intro" aria-label="Previous">←</a><a href="#viscosity">Viscosity →</a></div>
 </section>
 
@@ -160,7 +156,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 <tr><td>Relative (η<sub>r</sub>)</td><td>η / η<sub>o</sub> (solvent). Unitless</td></tr>
 <tr><td>Specific (η<sub>sp</sub>)</td><td>η<sub>r</sub> − 1</td></tr>
 </table></div></div>
-<div class="card"><h3>Quick check</h3><button class="q" type="button">1 poise = ? cP = ? Pa·s<b>100 cP = 0.1 Pa·s</b></button><button class="q" type="button">Kinematic viscosity = ?<b>η / ρ. Units: stoke, centistoke. SI: m²/s.</b></button><button class="q" type="button">Fluidity = ?<b>φ = 1 / η</b></button></div>
+
 <div class="nav"><a href="#newton" aria-label="Previous">←</a><a href="#newtonian">Newtonian Fluids →</a></div>
 </section>
 
@@ -175,7 +171,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 <div class="card"><h3>Rheogram</h3>
 <div class="grid"><svg class="sm" viewBox="0 0 200 150" role="img" aria-label="Shear stress (F) against Shear rate (G)"><path class="ax" d="M30 12V125H188"/><path class="cv" d="M30 125L170 30"/><text class="b" x="40" y="34">slope = η</text><text x="109" y="143" text-anchor="middle">Shear rate (G)</text><text transform="translate(14 68) rotate(-90)" text-anchor="middle">Shear stress (F)</text></svg><svg class="sm" viewBox="0 0 200 150" role="img" aria-label="Rate of shear (G) against Shearing stress (F)"><path class="ax" d="M30 12V125H188"/><path class="cv" d="M30 125L170 30"/><text x="109" y="143" text-anchor="middle">Shearing stress (F)</text><text transform="translate(14 68) rotate(-90)" text-anchor="middle">Rate of shear (G)</text></svg>
 <div>slope = absolute viscosity</div><div>slope = fluidity</div></div></div>
-<div class="card"><h3>Quick check</h3><button class="q" type="button">Shear stress against shear rate: what is the slope?<b>Absolute viscosity.</b></button><button class="q" type="button">Rate of shear against shearing stress: what is the slope?<b>Fluidity.</b></button><button class="q" type="button">Does the viscosity change when shear rate changes?<b>No. It is constant.</b></button></div>
+
 <div class="nav"><a href="#viscosity" aria-label="Previous">←</a><a href="#plastic">Plastic (Bingham) Flow →</a></div>
 </section>
 
@@ -203,7 +199,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 <tr><td>🧪 Suspension</td><td>How hard to shake the bottle</td></tr>
 <tr><td>🧴 Ointment / cream</td><td>Force to spread on the skin</td></tr>
 </table></div></div>
-<div class="card"><h3>Quick check</h3><button class="q" type="button">Where does the plastic curve meet the shearing stress axis?<b>At the yield value, f.</b></button><button class="q" type="button">How does a Bingham body behave below the yield value?<b>As an elastic material.</b></button><button class="q" type="button">Slope of the plastic rheogram, and its reciprocal?<b>Mobility. Its reciprocal is the plastic viscosity, U.</b></button></div>
+
 <div class="nav"><a href="#newtonian" aria-label="Previous">←</a><a href="#pseudo">Pseudoplastic Flow →</a></div>
 </section>
 
@@ -223,7 +219,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 
 <div class="card"><h3>Examples</h3>
 <p>Tragacanth, sodium alginate, methylcellulose, sodium carboxymethyl cellulose, 🍅 ketchup.</p></div>
-<div class="card"><h3>Quick check</h3><button class="q" type="button">Another name for pseudoplastic systems?<b>Shear-thinning systems.</b></button><button class="q" type="button">Is there a yield value? Is any part of the curve linear?<b>No yield value, and no part is linear.</b></button><button class="q" type="button">Why does viscosity fall as shear increases?<b>Long-chain molecules align in the direction of flow, and some associated solvent is released.</b></button></div>
+
 <div class="nav"><a href="#plastic" aria-label="Previous">←</a><a href="#dilatant">Dilatant Flow →</a></div>
 </section>
 
@@ -256,7 +252,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 <tr><td>Pseudoplastic</td><td>No</td><td>Decreases</td><td>Polymers in solution</td></tr>
 <tr><td>Dilatant</td><td>No</td><td>Increases</td><td>≥ 50% deflocculated</td></tr>
 </table></div></div>
-<div class="card"><h3>Quick check</h3><button class="q" type="button">Another name for dilatant systems?<b>Shear-thickening systems.</b></button><button class="q" type="button">Which suspensions are dilatant?<b>High concentration (≥ 50%) of small deflocculated particles.</b></button><button class="q" type="button">Why does resistance to flow rise under shear?<b>Open packing increases the voids, the vehicle becomes insufficient, and particles are no longer fully lubricated.</b></button></div>
+
 <div class="nav"><a href="#pseudo" aria-label="Previous">←</a><a href="#temp">Effect of Temperature →</a></div>
 </section>
 
@@ -273,12 +269,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 <ul><li>Nonionic triblock copolymer. Low toxicity, forms clear water-based gels.</li>
 <li>Heating: solubility decreases, chains entangle into 3D networks, <i>viscosity increases</i>.</li>
 <li><i>Sol-gel transition</i>: flows at 25 °C, gels in the body (35–37 °C).</li></ul></div>
-<div class="card"><h3>Try it</h3>
-<div class="seg" id="px"><button type="button" data-t="25" class="on">25 °C</button><button type="button" data-t="37">37 °C</button></div>
-<svg class="sm" viewBox="0 0 200 110" role="img" aria-label="Poloxamer chains at the selected temperature">
-<g id="px25"><path class="cv" d="M15 22q20-12 40 0t40 0 40 0 40 0M15 44q20 12 40 0t40 0 40 0 40 0M15 66q20-12 40 0t40 0 40 0 40 0M15 88q20 12 40 0t40 0 40 0 40 0"/></g>
-<g id="px37" style="display:none"><path class="cv" d="M15 20q60 30 80 70t80-60M20 92q40-70 90-40t70 30M30 12q20 60 70 50t80 34M12 56q70-40 110 0t60-36M60 8q-20 50 30 92M140 10q30 40-20 90"/></g></svg>
-<p id="pxs"></p></div><div class="card"><h3>Quick check</h3><button class="q" type="button">What happens to the viscosity of Newtonian fluids for each one-degree rise?<b>It decreases by about 2%.</b></button><button class="q" type="button">Write the equation.<b>η = A · e<sup>Ea / RT</sup></b></button><button class="q" type="button">What happens to a poloxamer solution on heating?<b>Solubility decreases, chains entangle into 3D networks, viscosity increases: sol-gel transition.</b></button></div>
+
 <div class="nav"><a href="#dilatant" aria-label="Previous">←</a></div>
 </section>
 
@@ -297,17 +288,9 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
   }
   window.addEventListener("hashchange",show); show();
   d.addEventListener("click",function(e){
-    var t=e.target, q=t.closest&&t.closest(".q");
-    if(q){q.classList.toggle("open");return}
+    var t=e.target;
     if(t.classList&&t.classList.contains("g"))t.classList.toggle("big");
   });
-  var r=$("shr");
-  function sh(){var v=+r.value;d.querySelectorAll("#sh rect").forEach(function(x){x.setAttribute("x",20+(+x.dataset.i)*v*3)});$("shF").textContent=v;$("shG").textContent=v/2}
-  r.addEventListener("input",sh); sh();
-  function px(t){var hot=t==="37";$("px25").style.display=hot?"none":"";$("px37").style.display=hot?"":"none";
-    $("pxs").textContent=hot?"Gel: chains entangle into a 3D network, viscosity increases. Non-Newtonian.":"Sol: flows through an applicator or syringe. Newtonian.";
-    d.querySelectorAll("#px button").forEach(function(b){b.classList.toggle("on",b.dataset.t===t)})}
-  $("px").addEventListener("click",function(e){if(e.target.dataset.t)px(e.target.dataset.t)}); px("25");
 })();
 </script>
 </body>
