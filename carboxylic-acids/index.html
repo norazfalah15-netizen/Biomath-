@@ -50,31 +50,42 @@ span[dir=ltr]{display:inline-block;white-space:nowrap}
 .dn h3{margin:0 0 2px;font-size:16px;color:var(--ac)}.dn .rule{font-weight:700;margin-bottom:8px}.dn .ex{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:13.5px}
 ol.steps{padding-inline-start:22px;margin:10px 0}ol.steps li{margin:6px 0}
 </style>
+<style>
+.tree{direction:ltr;margin:6px 0}
+.root{display:inline-block;padding:10px 18px;border-radius:12px;background:var(--ac);color:#fff;font-weight:700;font-size:17px}
+.br{margin-left:24px;padding-top:12px}
+.leaf{position:relative;padding:6px 0 12px 26px;border-left:2px solid var(--line)}
+.leaf:last-child{border-left-color:transparent;padding-bottom:0}
+.leaf::before{content:"";position:absolute;left:-2px;top:0;width:20px;height:26px;border-left:2px solid var(--line);border-bottom:2px solid var(--line);border-bottom-left-radius:10px}
+.leaf .k{display:inline-block;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600}
+.leaf .to{color:var(--mut)}.leaf .v{font-weight:700;color:var(--ac)}
+.leaf .e{display:block;color:var(--mut);font-size:14px;margin-top:4px}
+</style>
 <div class="view" id="v-nom">
 <a class="back" href="#" aria-label="رجوع">←</a>
 <h1>Structure &amp; Nomenclature</h1>
 
 <div class="card">
-<h2>Carboxylic acids</h2>
-<div class="fig"><svg class="st" viewBox="0 0 150 62" style="width:150px" role="img" aria-label="R-C(=O)-OH"><g stroke="currentColor" stroke-width="2"><line x1="24" y1="45" x2="50" y2="45"/><line x1="58" y1="34" x2="58" y2="19"/><line x1="65" y1="34" x2="65" y2="19"/><line x1="73" y1="45" x2="97" y2="45"/></g><g fill="currentColor" font-size="17" font-weight="600"><text x="8" y="51">R</text><text x="55" y="51">C</text><text x="55" y="15">O</text><text x="101" y="51">OH</text></g></svg></div>
-<div class="tw"><table>
-<tr><th>Type</th><th>Rule</th><th>Example</th></tr>
-<tr><td>Aliphatic<br>(chain)</td><td>-e → <b>-oic acid</b></td><td>CH₃CH₂COOH<br><b>propanoic acid</b></td></tr>
-<tr><td>Ring<br>(not benzene)</td><td>ring + <b>carboxylic acid</b></td><td><b>cyclopentane­carboxylic acid</b></td></tr>
-<tr><td>Aromatic<br>(benzene)</td><td><b>benzoic acid</b></td><td><b>4‑bromobenzoic acid</b></td></tr>
-</table></div>
-<div class="order">C – C – C – COOH<br>4 – 3 – 2 – 1<br>γ – β – α</div>
+<div class="tree">
+<span class="root">Carboxylic acid &nbsp;R–COOH</span>
+<div class="br">
+<div class="leaf"><span class="k">Aliphatic</span> <span class="to">→</span> <span class="v">-oic acid</span><span class="e">propanoic acid</span></div>
+<div class="leaf"><span class="k">Ring</span> <span class="to">→</span> <span class="v">carboxylic acid</span><span class="e">cyclopentanecarboxylic acid</span></div>
+<div class="leaf"><span class="k">Aromatic</span> <span class="to">→</span> <span class="v">benzoic acid</span><span class="e">4‑bromobenzoic acid</span></div>
+</div>
+</div>
 </div>
 
 <div class="card">
-<h2>Derivatives</h2>
-<div class="tw"><table>
-<tr><th>Derivative</th><th>Ending</th><th>Example</th></tr>
-<tr><td>Acid chloride<br>R–COCl</td><td><b>-yl chloride</b></td><td>propanoyl chloride</td></tr>
-<tr><td>Acid anhydride<br>(RCO)₂O</td><td><b>anhydride</b></td><td>propanoic anhydride</td></tr>
-<tr><td>Ester<br>R–COOR′</td><td>alkyl + <b>‑ate</b></td><td>ethyl propanoate</td></tr>
-<tr><td>Amide<br>R–CONH₂</td><td><b>-amide</b></td><td>propanamide</td></tr>
-</table></div>
+<div class="tree">
+<span class="root">Derivatives</span>
+<div class="br">
+<div class="leaf"><span class="k">Acid chloride</span> <span class="to">→</span> <span class="v">-yl chloride</span><span class="e">propanoyl chloride</span></div>
+<div class="leaf"><span class="k">Acid anhydride</span> <span class="to">→</span> <span class="v">anhydride</span><span class="e">propanoic anhydride</span></div>
+<div class="leaf"><span class="k">Ester</span> <span class="to">→</span> <span class="v">alkyl + ‑ate</span><span class="e">ethyl propanoate</span></div>
+<div class="leaf"><span class="k">Amide</span> <span class="to">→</span> <span class="v">-amide</span><span class="e">propanamide</span></div>
+</div>
+</div>
 </div>
 </div>
 
