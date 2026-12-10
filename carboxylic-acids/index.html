@@ -42,6 +42,11 @@ p{margin:10px 0}b{font-weight:700}
 .g>div{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center;font-weight:600;font-size:15px}
 .g>div b{display:block;color:var(--ac);margin-top:6px}
 .fig{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+span[dir=ltr]{display:inline-block;white-space:nowrap}
+.tw{direction:ltr}
+.gk{display:inline-grid;grid-template-columns:repeat(4,auto);gap:2px 6px;text-align:left}
+.dn{direction:ltr;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;font-size:15px}
+.dn h3{margin:0 0 2px;font-size:16px;color:var(--ac)}.dn .rule{font-weight:700;margin-bottom:8px}.dn .ex{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:13.5px}
 ol.steps{padding-inline-start:22px;margin:10px 0}ol.steps li{margin:6px 0}
 </style>
 <div class="view" id="v-nom">
@@ -113,7 +118,7 @@ ol.steps{padding-inline-start:22px;margin:10px 0}ol.steps li{margin:6px 0}
 <div class="card">
 <h2>Common names</h2>
 <p>بالأسماء الـ <span dir="ltr">common</span> ما نستخدم أرقام، نستخدم حروف يونانية. والعدّ يبدأ من الكربونة اللي <b>يم</b> الـ <span dir="ltr">–COOH</span>، مو منها:</p>
-<div class="order">C – C – C – COOH<br>γ &nbsp;&nbsp; β &nbsp;&nbsp; α</div>
+<div class="order"><span class="gk"><span>C –</span><span>C –</span><span>C –</span><span>COOH</span><span>γ</span><span>β</span><span>α</span><span></span></span></div>
 <div class="order">CH₃CH(Br)COOH<br>α-bromopropionic acid<br>= 2-bromopropanoic acid</div>
 </div>
 </div>
@@ -135,14 +140,11 @@ ol.steps{padding-inline-start:22px;margin:10px 0}ol.steps li{margin:6px 0}
 
 <div class="card">
 <h2>Nomenclature</h2>
-<p>ناخذ اسم الحمض الأصلي ونبدّل آخره:</p>
-<div class="tw"><table>
-<tr><th>Derivative</th><th>Rule</th><th>From propanoic acid</th><th>From benzoic acid</th></tr>
-<tr><td>Acid chloride</td><td>-ic acid → -yl chloride</td><td>CH₃CH₂COCl<br><b>propanoyl chloride</b></td><td>C₆H₅COCl<br><b>benzoyl chloride</b></td></tr>
-<tr><td>Acid anhydride</td><td>acid → anhydride</td><td>(CH₃CH₂CO)₂O<br><b>propanoic anhydride</b></td><td>(C₆H₅CO)₂O<br><b>benzoic anhydride</b></td></tr>
-<tr><td>Ester</td><td>alkyl name first, then<br>-ic acid → -ate</td><td>CH₃CH₂COOCH₂CH₃<br><b>ethyl propanoate</b></td><td>C₆H₅COOCH₂CH₃<br><b>ethyl benzoate</b></td></tr>
-<tr><td>Amide</td><td>-oic acid → -amide</td><td>CH₃CH₂CONH₂<br><b>propanamide</b></td><td>C₆H₅CONH₂<br><b>benzamide</b></td></tr>
-</table></div>
+<p>ناخذ اسم الحمض الأصلي ونبدّل آخره. الأمثلة من <span dir="ltr">propanoic acid</span> و <span dir="ltr">benzoic acid</span>:</p>
+<div class="dn"><h3>Acid chloride</h3><div class="rule">-ic acid → -yl chloride</div><div class="ex"><div>CH₃CH₂COCl<br><b>propanoyl chloride</b></div><div>C₆H₅COCl<br><b>benzoyl chloride</b></div></div></div>
+<div class="dn"><h3>Acid anhydride</h3><div class="rule">acid → anhydride</div><div class="ex"><div>(CH₃CH₂CO)₂O<br><b>propanoic anhydride</b></div><div>(C₆H₅CO)₂O<br><b>benzoic anhydride</b></div></div></div>
+<div class="dn"><h3>Ester</h3><div class="rule">alkyl name first, then -ic acid → -ate</div><div class="ex"><div>CH₃CH₂COOCH₂CH₃<br><b>ethyl propanoate</b></div><div>C₆H₅COOCH₂CH₃<br><b>ethyl benzoate</b></div></div></div>
+<div class="dn"><h3>Amide</h3><div class="rule">-oic acid → -amide</div><div class="ex"><div>CH₃CH₂CONH₂<br><b>propanamide</b></div><div>C₆H₅CONH₂<br><b>benzamide</b></div></div></div>
 <p>بالـ <span dir="ltr">ester</span> الاسم كلمتين: الأولى المجموعة اللي على الأكسجين (يايه من الـ <span dir="ltr">alcohol</span>)، والثانية يايه من الحمض.</p>
 <div class="order">CH₃CH₂CO–O–CH₂CH₃<br>ethyl &nbsp;+&nbsp; propanoate</div>
 </div>
