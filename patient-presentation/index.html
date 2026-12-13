@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patient Presentation Summary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* layout: one narrow scrolling column; ideas merged by theme, not slide order; tables and flow chips instead of paragraphs */
+:root{--bg:#f4f7f7;--card:#ffffff;--ink:#17302f;--soft:#5b7372;--line:#d9e3e2;--accent:#0f766e;--tint:#e3f1ef;--warn:#b45309;--warnbg:#fdf1e2;
+--body:"IBM Plex Sans",system-ui,"Segoe UI",Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1918;--card:#172423;--ink:#e4efee;--soft:#93aaa8;--line:#2a3b3a;--accent:#5ecdc0;--tint:#1c3431;--warn:#f0b26b;--warnbg:#33281a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1918;--card:#172423;--ink:#e4efee;--soft:#93aaa8;--line:#2a3b3a;--accent:#5ecdc0;--tint:#1c3431;--warn:#f0b26b;--warnbg:#33281a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+main{max-width:680px;margin:0 auto;padding:22px 16px 56px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h1,h2,h3{text-wrap:balance;margin:0}
+h1{font-size:1.55rem;font-weight:700}
+h2{font-size:1.2rem;font-weight:700;margin-top:34px}
+h3{font-size:.98rem;font-weight:700;color:var(--accent);margin-bottom:6px}
+p{margin:0 0 6px}
+b{font-weight:600}
+i{font-style:normal;font-weight:600;color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:12px}
+.card>:last-child{margin-bottom:0}
+ul{margin:0;padding-left:20px}li{margin-bottom:4px}
+.ex{background:var(--tint);border-radius:10px;padding:8px 12px;margin-top:8px;font-size:.93rem}
+.no{background:var(--warnbg);color:var(--warn);border-radius:10px;padding:8px 12px;margin-top:8px;font-size:.93rem;font-weight:500}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600;color:var(--accent)}
+th{color:var(--soft);font-weight:500;font-size:.84rem}
+td small{display:block;color:var(--soft);font-size:.86rem;margin-top:3px}
+</style>
+</head>
+<body>
+<main>
+<h1>The Patient Presentation</h1>
+
+<style>
+.goal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.goal div{background:var(--tint);border-radius:10px;padding:10px 6px;text-align:center;font-weight:600;color:var(--accent)}
+.arrow{text-align:center;color:var(--soft);margin:8px 0 2px}
+</style>
+<section class="card">
+<p>You tell <b>other healthcare professionals</b> about a patient, in a fixed order they already know.</p>
+<div class="goal"><div>Logical</div><div>Complete</div><div>Accurate</div></div>
+<div class="arrow">↓ done well</div>
+<div class="goal" style="grid-template-columns:1fr 1fr"><div>Better patient care</div><div>Stimulates learning</div></div>
+<p style="margin-top:10px">Why a fixed structure (same as written documentation)?</p>
+<ul><li>Helps <b>you</b> organise the information.</li><li><b>Listeners</b> are accustomed to it, so they follow easily.</li></ul>
+</section>
+
+<h2>Which type do I give?</h2>
+<section class="card tw">
+<table>
+<tr><th>Type</th><th>When</th><th>Format</th></tr>
+<tr><td>New</td><td>Hospital admission<br>First time seen by a consult / specialty service<br>Clinic patient: first visit, or back after a long time</td><td><b>Full case format</b><small>13 sections</small></td></tr>
+<tr><td>Follow-up</td><td>Hospitalised patient you see daily<br>Clinic patient at intermittent visits</td><td><b>SOAP</b><small>not every section</small></td></tr>
+<tr><td>Other</td><td>Rounds with the medical team: a short pharmacy issue to make an intervention<br>Also by phone to a provider, or to a preceptor as on-call resident</td><td><b>Problem → Background → Solution</b></td></tr>
+</table>
+</section>
+
+<h2>New patient: the 13 sections in order</h2>
+<style>
+.flow{display:grid;gap:8px}
+.grp{display:grid;grid-template-columns:92px 1fr;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--card)}
+.grp>span{font-size:.8rem;color:var(--soft);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips b{background:var(--tint);color:var(--accent);border-radius:999px;padding:3px 10px;font-size:.88rem;white-space:nowrap}
+.chips b em{font-style:normal;color:var(--soft);font-weight:500;margin-right:5px}
+</style>
+<section class="flow" style="margin-top:12px">
+<div class="grp"><span>The story</span><div class="chips"><b><em>1</em>CC</b><b><em>2</em>HPI</b></div></div>
+<div class="grp"><span>Background</span><div class="chips"><b><em>3</em>PMH</b><b><em>4</em>SH</b><b><em>5</em>FH</b><b><em>6</em>PSH</b></div></div>
+<div class="grp"><span>Drugs</span><div class="chips"><b><em>7</em>Allergies</b><b><em>8</em>Medications</b></div></div>
+<div class="grp"><span>Findings</span><div class="chips"><b><em>9</em>ROS</b><b><em>10</em>PE</b><b><em>11</em>Labs / tests</b></div></div>
+<div class="grp"><span>Decision</span><div class="chips"><b><em>12</em>Problem list / assessment</b><b><em>13</em>Plan</b></div></div>
+</section>
+<p style="color:var(--soft);font-size:.86rem;margin-top:8px">The five group names are only a memory aid. The lecture gives the 13 sections as one list.</p>
+
+<h2>Three rules that repeat everywhere</h2>
+<section class="card">
+<h3>1. Pertinent only</h3>
+<p>Ask: is this key to the <b>pharmacist</b>? Could it affect <b>medication therapy</b>? If not, leave it out.</p>
+<p style="color:var(--soft);font-size:.9rem">Applies to SH, FH, PSH, ROS, PE and labs.</p>
+</section>
+<section class="card">
+<h3>2. Pertinent positives and pertinent negatives</h3>
+<div class="tw"><table>
+<tr><td>Positive</td><td>An abnormal finding that matters.<small>Low platelets in a patient on an anticoagulant: “thrombocytopenic with a platelet count of 95,000; the rest of the CBC is within normal limits.”</small></td></tr>
+<tr><td>Negative</td><td>A normal finding that matters.<small>Pneumonia symptoms but a normal chest x-ray: say the x-ray is negative.</small></td></tr>
+</table></div>
+</section>
+<section class="card">
+<h3>3. Say it once</h3>
+<p>Already said in HPI? Do not repeat it in PMH or ROS.</p>
+</section>
+
+<h2>Pharmacist vs physician</h2>
+<section class="card tw">
+<table>
+<tr><th></th><th>Pharmacist</th><th>Physician</th></tr>
+<tr><td>Medication history</td><td><b>More</b> comprehensive. The most detailed part.</td><td>Less</td></tr>
+<tr><td>ROS and PE</td><td><b>Less</b> detail</td><td>More</td></tr>
+</table>
+<p style="margin-top:8px">Focus: <b>medication-related issues</b>.</p>
+<p>Presenting a part of the PE you did not perform? Say <i>“as documented by the physician.”</i></p>
+</section>
+
+<h2>Each section: what to say</h2>
+<p style="color:var(--soft);font-size:.9rem">Examples are from the lecture case: CD, a 42-year-old female with migraine.</p>
+<section class="card tw">
+<table>
+<tr><th>Section</th><th>Rule</th></tr>
+<tr><td>CC</td><td>The patient’s <b>own words</b>, or <b>one line</b> about the presenting complaint.<small>“I have the worst headache ever.”</small></td></tr>
+<tr><td>HPI</td><td>The <b>story</b> of the CC and what made the patient seek care. In the order it happened. No jumping around. Summarise, but keep everything pertinent.<small>Headache for 3 days, 9/10, photophobia and nausea, no aura, vomited once, naratriptan gave little relief.</small></td></tr>
+<tr><td>PMH</td><td>Other conditions. Skip what HPI already said.<small>“In addition, she has hypothyroidism for 7 years and tension headaches.”</small></td></tr>
+<tr><td>SH</td><td>Pertinent only. Not every social finding.<small>Occasional wine, never smoked, no illicit drugs, busy CPA job, married with two children.</small></td></tr>
+<tr><td>FH</td><td>Pertinent only. Not every family member’s health issues.<small>Mother and sister have migraines; no heart disease; “otherwise, noncontributory.”</small></td></tr>
+<tr><td>PSH</td><td>All pertinent surgeries.<small>“Tubal ligation 4 years ago.”</small></td></tr>
+<tr><td>Allergies</td><td>Every medication allergy <b>+ the specific reaction</b>. An intolerance or adverse reaction is not an allergy: label it as such, or leave it out.<small>“Sulfa, which causes hives.”</small></td></tr>
+<tr><td>Medications</td><td>See the next card.</td></tr>
+<tr><td>ROS</td><td>Pertinent positives and negatives. Less detail than a physician.<small>Throbbing headache; no changes in vision; sensitivity to light.</small></td></tr>
+<tr><td>PE</td><td>Same idea as ROS.<small>Appears very anxious and in obvious pain; neurological exam documented as normal.</small></td></tr>
+<tr><td>Labs / tests</td><td>See the labs card.</td></tr>
+<tr><td>Problem list</td><td>A list in order of <b>priority</b>: most clinically significant first. Each item is a <b>drug-related problem</b> or a <b>medical condition</b> being treated.<small>1. Migraine with nausea: uncontrolled. 2. Tension headaches: stable. 3. Hypothyroidism: stable.</small></td></tr>
+<tr><td>Plan</td><td>A <b>detailed solution for each problem</b> + <b>monitoring parameters</b> for efficacy and toxicity.<small>Ibuprofen: take with food, monitor for GI upset. Levothyroxine: TSH checked yearly.</small></td></tr>
+</table>
+</section>
+
+<section class="card">
+<h3>Medications: the most detailed part</h3>
+<ul>
+<li>For each one: <b>name, dose, frequency</b>.</li>
+<li>Include all four kinds: <b>prescription, over-the-counter, alternative, herbal</b>.</li>
+<li><b>As-needed (PRN)</b>: add the <b>indication</b> and <b>how often</b> the patient needs it.</li>
+<li><b>Adherence</b>: adherent? Say so. Behind on refills or not adherent? Tell the listeners.</li>
+</ul>
+<div class="ex">Ibuprofen 400 mg PO every 4 to 6 hours PRN tension headaches; takes it up to three times weekly. No herbals. Patient appears to be compliant.</div>
+</section>
+
+<section class="card">
+<h3>Labs and tests</h3>
+<ul>
+<li>Think: which values matter for <b>each medication</b> the patient takes?
+<br><span style="color:var(--soft)">Drug affects the liver → liver function. Clearance depends on the kidney → renal function.</span></li>
+<li>Give the <b>dates</b>. More than one date → <b>reverse chronological order</b> (newest first).</li>
+<li>Point out <b>trends</b>, such as liver results that doubled since last week or month.</li>
+<li>All normal? One sentence is enough: “the CBC with diff was within normal limits.”</li>
+</ul>
+<div class="no">Do not read every value one by one. You lose the attention of your audience.</div>
+</section>
+
+<section class="card">
+<h3>When you are consulted for one service</h3>
+<p>Present only what affects <b>that</b> plan.</p>
+<div class="ex">Consulted to dose <b>warfarin</b> for a pulmonary embolism: do not present the patient’s hypertension or osteoporosis management. Exception: one of those medications <b>interacts with warfarin</b>. Then it must be evaluated and discussed.</div>
+</section>
+
+<h2>Follow-up patient: SOAP</h2>
+<style>
+.soap{display:grid;gap:8px;margin-top:12px}
+.soap>div{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.soap>div>b{font-size:1.5rem;font-weight:700;color:var(--accent);text-align:center}
+.soap small{display:block;color:var(--soft);font-size:.88rem}
+</style>
+<section class="soap">
+<div><b>S</b><span>Subjective: changes the patient reports, such as overnight changes.<small>Patient with an infection feels better and no longer has chills.</small></span></div>
+<div><b>O</b><span>Objective: pertinent lab or diagnostic test results.<small>Temperature, white blood cell count, chest x-ray.</small></span></div>
+<div><b>A/P</b><span>Assessment and Plan: a <b>prioritized list</b> of active pharmacy or medical issues.</span></div>
+</section>
+<section class="card tw">
+<h3>Updates since when?</h3>
+<table>
+<tr><td>Hospitalised</td><td>The previous <b>24 hours</b>, or since your last encounter.</td></tr>
+<tr><td>Outpatient clinic</td><td>Since your <b>last encounter</b>, which may be 3 months ago.</td></tr>
+</table>
+</section>
+<section class="card">
+<h3>The minimum it must include</h3>
+<ul>
+<li>One brief sentence to <b>set the scene</b>. It often holds the patient’s <b>name and age</b> and the <b>reason for visit</b>.</li>
+<li><b>Changes or updates</b> since the last encounter.</li>
+<li>The <b>plan from the last encounter</b> and how the patient is progressing with it.</li>
+<li>The <b>plan</b> now.</li>
+</ul>
+<p style="color:var(--soft);font-size:.9rem;margin-top:6px">Not always in this exact order.</p>
+</section>
+
+<h2>Other: a short issue on rounds</h2>
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
+.steps div{background:var(--tint);border-radius:10px;padding:10px 6px;text-align:center;font-size:.9rem}
+.steps b{display:block;color:var(--accent)}
+</style>
+<section class="card">
+<p>Listeners are outside pharmacy: medical students, medical residents, attending physicians. The structure varies with the issue, but starts like this:</p>
+<div class="steps"><div><b>1. Problem</b>explain it</div><div><b>2. Background</b>that supports it</div><div><b>3. Solution</b>detailed proposal</div></div>
+<ul>
+<li>You are the <b>expert on the medications</b>. The team relies on your recommendations for the most effective and safest therapy.</li>
+<li>Have <b>all the necessary information</b> ready before you speak, so a decision can be made.</li>
+</ul>
+</section>
+</main>
+</body>
+</html>
