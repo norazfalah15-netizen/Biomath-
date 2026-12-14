@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Communication II summaries</title>
+<meta name="claude:search" content="Study summaries for five pharmacy communication lectures: young patients, older patients and special needs, low health literacy, cultural competence and non-native speakers, and conflict management with patients and physicians. Pick a lecture and read merged notes with tables and diagrams. English terms with Gulf Arabic explanations in a calm, minimal layout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* layout: one narrow reading column; home is a plain list of lectures; each lecture is a stack of topic blocks */
+:root{--bg:#f5f7f6;--card:#ffffff;--ink:#1d2b2a;--mute:#5d6f6d;--line:#dbe4e2;--acc:#2c6e6b;--soft:#e4efed;--font:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1615;--card:#17201f;--ink:#e3ecea;--mute:#93a6a3;--line:#2a3836;--acc:#7cc6c0;--soft:#1e2d2b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1615;--card:#17201f;--ink:#e3ecea;--mute:#93a6a3;--line:#2a3836;--acc:#7cc6c0;--soft:#1e2d2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.75}
+main{max-width:720px;margin:0 auto;padding:20px 16px 64px}
+b{font-weight:600;unicode-bidi:plaintext}
+.lec{display:none}.lec.on{display:block}#home.off{display:none}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+#home h1{font-size:22px;font-weight:700;margin:12px 0 20px;direction:ltr;text-align:left}
+.menu{display:flex;flex-direction:column;gap:10px;direction:ltr}
+.menu a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;color:var(--ink);text-decoration:none;font-weight:600;text-align:left}
+.menu a:hover{border-color:var(--acc);color:var(--acc)}
+</style>
+<section id="home">
+<h1>Communication II</h1>
+<nav class="menu">
+<a href="#young">Communicating with Young Patients</a>
+<a href="#older">Older Patients &amp; Patients with Special Needs</a>
+<a href="#literacy">Low Health Literacy</a>
+<a href="#culture">Cultural Competence &amp; Non-Native Speakers</a>
+<a href="#conflict">Conflict Management</a>
+</nav>
+</section>
+
+<style>
+.back{display:inline-block;font-size:26px;line-height:1;color:var(--acc);text-decoration:none;padding:6px 10px;margin:0 -10px 4px;direction:ltr}
+.lec>h1{font-size:21px;font-weight:700;margin:4px 0 18px;direction:ltr;text-align:left;text-wrap:balance}
+.blk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}
+.blk>h2{font-size:16px;font-weight:700;color:var(--acc);margin:0 0 10px;direction:ltr;text-align:left;text-wrap:balance}
+.blk h3{font-size:14.5px;font-weight:700;margin:14px 0 6px;direction:ltr;text-align:left}
+.blk p{margin:0 0 8px}
+.blk ul,.blk ol{margin:0 0 8px;padding-inline-start:20px}
+.blk li{margin:0 0 4px}
+.en{direction:ltr;text-align:left;background:var(--soft);border-radius:10px;padding:9px 12px;margin:8px 0;font-size:14.5px;line-height:1.6}
+.tw{overflow-x:auto;margin:8px 0;direction:ltr}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.6}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;direction:rtl;text-align:right}
+th{background:var(--soft);font-weight:700}
+td.l,th.l{direction:ltr;text-align:left}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:8px 0}
+.nums div{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.55}
+.nums strong{display:block;font-size:20px;color:var(--acc);direction:ltr;text-align:start;font-variant-numeric:tabular-nums}
+.flow{display:flex;flex-direction:column;gap:6px;margin:8px 0;counter-reset:s}
+.flow>div{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;background:var(--soft);border-radius:10px;padding:9px 12px}
+.flow>div::before{content:counter(s);width:26px;height:26px;border-radius:50%;background:var(--acc);color:var(--card);font-weight:700;font-size:14px;display:grid;place-items:center;margin-top:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:8px 0}
+.cards>div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14.5px;line-height:1.6}
+.cards h4{margin:0 0 4px;font-size:15px;color:var(--acc);direction:ltr;text-align:left}
+.cards .tag{display:block;direction:ltr;text-align:left;font-size:13px;color:var(--mute);margin-bottom:4px}
+.note{border-inline-start:3px solid var(--acc);padding:2px 12px;margin:10px 0;color:var(--mute)}
+</style>
+
+<!-- ===================== YOUNG ===================== -->
+<section class="lec" id="young">
+<a class="back" href="#" aria-label="Back">←</a>
+<h1>Communicating with Young Patients</h1>
+
+<div class="blk">
+<h2>Why talk to the child directly?</h2>
+<p>الأطفال اللي ياخذون أدوية زادوا واجد، والطفل يبي يكون له دور بعلاجه. لما الصيدلي يكلم الطفل نفسه (مو بس الأهل) يصير:</p>
+<ul>
+<li><b>Better medication adherence</b></li>
+<li><b>Improved disease management</b></li>
+<li><b>Better clinical outcomes</b></li>
+<li><b>Less medication errors</b></li>
+</ul>
+<div class="nums">
+<div><strong>~70%</strong>من الأطفال أخذوا دوا لحالة <b>acute</b></div>
+<div><strong>2%–33%</strong>بس من الصيادلة يكلمون الطفل مباشرة عن دواه</div>
+</div>
+<ul>
+<li>الأطفال أغلب معلوماتهم عن الدوا ياخذونها من <b>physicians</b>.</li>
+<li>واجد من أطفال المدارس يشترون <b>OTC</b> ويستلمون <b>prescriptions</b> بروحهم.</li>
+<li><b>US Pharmacopeia (1999)</b>: طلعت <b>Ten Guiding Principles for Teaching Children and Adolescents about Medicines</b> — من حق الطفل ياخذ المعلومة ويكلمونه مباشرة.</li>
+<li><b>National Council on Patient Information and Education (2007)</b> أكدت نفس الشي.</li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Piaget’s cognitive developmental stages</h2>
+<p>لازم المعلومة تكون على مستوى فهم الطفل. <b>Piaget (1932)</b> قسّمها ٤ مراحل:</p>
+<div class="cards">
+<div><h4>Sensorimotor</h4><span class="tag">0–2 yrs</span>ما يربط بالأشياء اللي برّه نفسه. ما يقدر يتعلم عن الدوا ← الـ <b>counselling</b> كله حق الـ <b>caregiver</b>.</div>
+<div><h4>Preoperational</h4><span class="tag">2–7 yrs · Toddlers</span>يركز على جانب واحد بس و<b>attention span</b> قصير. نكلمه بس معلومة محدودة: ليش الدوا مهم، شلون ياخذه، <b>dosage forms</b>، <b>adverse effects</b>.<br>الأسلوب: <b>simple, concrete language</b>.</div>
+<div><h4>Concrete operational</h4><span class="tag">7–13 yrs · School-age</span>يركز على أكثر من عامل ويبدأ عنده <b>problem-solving</b>. فضولي ويسأل <b>“Why”</b>. نشرح له شلون الدوا يشتغل، وين «يروح» بالجسم، ليش كل مرض له دوا، <b>adherence</b>.<br>الأسلوب: <b>analogies</b> ونشركه.</div>
+<div><h4>Formal operational</h4><span class="tag">≥13 yrs to adulthood · Teens</span>تفكير <b>hypothetical and abstract</b> ومنطقي. نشرح له: الفرق بين <b>Rx</b> و <b>OTC</b>، <b>brand</b> و <b>generic</b>، المواعيد، <b>drug interactions</b>، شلون يختار <b>OTC</b>.<br>الأسلوب: احترام، خصوصية، نشركه.</div>
+</div>
+<div class="note">مو كل الأطفال يمشون بنفس السرعة ← نقيّم مستوى الطفل بـ <b>open-ended questions</b>. وهالتقسيم ما ينطبق على أطفال عندهم <b>learning disabilities</b> أو أمراض تأثر على النمو الذهني.</div>
+<h3>Same message, three levels (sore throat antibiotic)</h3>
+<div class="tw"><table>
+<tr><th class="l">Age</th><th>شلون نقولها</th></tr>
+<tr><td class="l">2–7</td><td>الدوا يدخل جسمك ويخلي بلعومك أحسن، ٣ مرات باليوم، وأمك تساعدك، وكمّله كله.</td></tr>
+<tr><td class="l">7–13</td><td>الدوا يحارب الـ <b>germs</b> اللي مسوية الالتهاب، ٣ مرات باليوم لين تاريخ معيّن، وإذا ما كملته يرجع الالتهاب.</td></tr>
+<tr><td class="l">13+</td><td>نفس كلام الكبار: <b>immune system</b>، <b>bacteria</b>، <b>antibiotic</b>، كل ٨ ساعات لمدة ١٠ أيام، وإلا <b>reinfected</b>.</td></tr>
+</table></div>
+</div>
+
+<div class="blk">
+<h2>What to do with each age group</h2>
+<h3>Toddlers &amp; preschoolers</h3>
+<ul>
+<li>تحية بسيطة وبعدين نشد انتباهه: لعبته، <b>magic trick</b>، <b>visual aids</b>، <b>storytelling</b>.</li>
+<li>لغة بسيطة ونعترف بخوفه (<b>validate feelings</b>).</li>
+<li>نخليه هو يلزق الـ <b>label</b> على دواه عشان يحس إنه حقه.</li>
+<li>نأكد عليه: <b>لا تاخذ دوا بدون إذن</b> الأهل.</li>
+</ul>
+<div class="en">USP — teach children as young as <b>3 years</b>:<br>Finds a pill on the floor → “Give it to a grown-up”<br>Sees other kids getting into medicines → “Tell a grown-up”</div>
+<h3>School-age children</h3>
+<ul>
+<li>شرح واضح، <b>interactive tools</b> (رسومات، <b>charts</b>).</li>
+<li><b>Device demonstration</b> و <b>teach-back</b>.</li>
+<li>نشجعه يسأل ويشارك. والصيدلي ممكن يسوي <b>school visits</b>.</li>
+</ul>
+<h3>Adolescents</h3>
+<ul>
+<li>جزء من الوقت نكلمه <b>without the parent</b> ← ثقة أكثر ويتكلم عن المواضيع الحساسة.</li>
+<li>نفس رسائل الكبار. <b>Respect autonomy</b> ونكلمه هو مباشرة.</li>
+<li><b>Privacy</b> بالمواضيع الحساسة.</li>
+<li><b>Motivational interviewing</b> حق الـ adherence وتغيير السلوك.</li>
+<li><b>Nonjudgmental</b>.</li>
+</ul>
+<div class="en">“What concerns do you have?”</div>
+</div>
+
+<div class="blk">
+<h2>Building rapport &amp; empowering the child</h2>
+<ul>
+<li>نقعد على مستوى عينه أو أوطى (<b>at or below eye level</b>). الـ <b>nonverbal communication</b> هو الأساس.</li>
+<li>نقول للأهل إننا بنكلم الطفل، و<b>نكلم الطفل أول وبعدين الـ caregiver</b>.</li>
+<li>نبدأ بشي يحبه (كرتونه المفضل، هواياته)، ونعرّف بنفسنا ونسأله عن اسمه.</li>
+<li>انتباه كامل، هدوء، <b>nonjudgmental</b>، ونعطيه وقت يرد.</li>
+<li><b>Open-ended questions</b> مو yes/no ← نعرف شنو فاهم وشنو مستواه.</li>
+<li><b>Simple declarative statements</b>.</li>
+<li>الطفل يجاوب اللي يتوقع إنه يرضي الكبير ← نطمنه إن الجواب الصادق هو المطلوب.</li>
+<li>نشركه بالقرار: النكهة (<b>grape, cherry, bubble gum</b>)، <b>liquid</b> ولا <b>pill</b> — لا نفترض إن الطفل الكبير يقدر يبلع حبة.</li>
+<li>إذا عنده جهاز مثل <b>metered dose inhaler</b>: يورّينا هو أول، وبعدين نصحح له.</li>
+<li><b>Teach-back</b> + مواد مكتوبة أو <b>digital</b>.</li>
+<li><b>Positive reinforcement</b>، و<b>Don’t give up</b>.</li>
+</ul>
+<h3>Encouraging questions</h3>
+<div class="en">“Nearly everyone who gets a medicine has questions about it, including grownups. I bet you have questions, too. Tell me a question you have about your medicines.”</div>
+<p>أو نقول له سؤال بسيط سأله طفل ثاني.</p>
+<h3>Teach-back</h3>
+<div class="en">“Can you show me how you’ll use this medicine at home?”<br>“Great job—you’re already a pro!”</div>
+</div>
+
+<div class="blk">
+<h2>Challenges, barriers &amp; facilitators</h2>
+<h3>Key challenges</h3>
+<ul>
+<li>الخوف من المكان والإجراءات الغريبة.</li>
+<li>ما يفهم <b>complex medical terms</b>.</li>
+<li><b>Caregiver interference or overdominance</b>.</li>
+<li>المراهق يبي <b>autonomy and privacy</b>.</li>
+</ul>
+<div class="tw"><table>
+<tr><th class="l">Barriers</th><th class="l">Facilitators</th></tr>
+<tr><td>الصيدلي أصلاً ما يكلم الأطفال، والطفل ما يي مع أهله الصيدلية.</td><td>نشجع الأهل يجيبون الطفل (خصوصاً أول مرة لـ <b>new Rx</b>)، وإذا ما يقدر الطفل <b>يتصل</b> بالصيدلية.</td></tr>
+<tr><td>الطفل أو الأهل مو مهتمين أو مشتتين. الطفل مستحي.</td><td><b>Positive, fun demeanor</b> + مواد ملونة وسهلة.</td></tr>
+<tr><td>الصغار ما يفهمون المعلومة.</td><td><b>Teach-back</b> و <b>motivational interviewing</b>.</td></tr>
+<tr><td>ماكو <b>demonstration devices</b> (مثل <b>placebo inhalers</b>).</td><td><b>Child-friendly materials</b>: iPads، ألعاب، أجهزة تعطي <b>immediate feedback</b>.</td></tr>
+<tr><td>ماكو مكان <b>private, quiet</b>. الأهل مستعجلين. وقت الصيدلي ضيق.</td><td></td></tr>
+</table></div>
+</div>
+
+<div class="blk">
+<h2>Caregivers &amp; anxiety</h2>
+<ul>
+<li>الطفل أول (أسئلته ومخاوفه)، بعدين الـ <b>caregiver</b>، والكل يشتغل كـ <b>team</b>.</li>
+<li>الأهل يخافون على صحة الطفل أكثر من صحتهم، وممكن يحسون بـ <b>guilt, anger, frustration</b> ويتصرفون بشكل غريب.</li>
+<li>الصيدلي يبقى <b>calm</b> ويطمنهم بالكلام وبالـ <b>nonverbal</b>.</li>
+</ul>
+<h3>Techniques to reduce anxiety</h3>
+<div class="tw"><table>
+<tr><td class="l">Younger children</td><td><b>Distraction</b> (toys, games)</td></tr>
+<tr><td class="l">Older children</td><td>نشرح <b>step-by-step</b></td></tr>
+<tr><td class="l">All ages</td><td><b>Reassurance</b> ونركز على الإيجابي</td></tr>
+</table></div>
+<h3>Visual &amp; educational aids</h3>
+<p>كتيبات مصورة وملونة، <b>props</b> (inhalers, syringes)، و<b>apps</b> وفيديوات.</p>
+<h3>Common pitfalls</h3>
+<ul>
+<li>نكلم الـ <b>caregiver</b> بس.</li>
+<li><b>Complex medical jargon</b>.</li>
+<li>نتجاهل خوف الطفل.</li>
+</ul>
+</div>
+</section>
+
+<!-- ===================== OLDER ===================== -->
+<section class="lec" id="older">
+<a class="back" href="#" aria-label="Back">←</a>
+<h1>Older Patients &amp; Patients with Special Needs</h1>
+
+<div class="blk">
+<h2>Why older adults need extra care</h2>
+<ul>
+<li>أمراض مزمنة أكثر، أدوية أكثر، زيارات أكثر للدكتور، و<b>disability</b> أكثر.</li>
+<li>التغيرات الـ <b>metabolic and physiological</b> مع العمر ← خطر أعلى لـ <b>adverse drug events</b>، <b>drug interactions</b>، و<b>inappropriate medication use</b>.</li>
+<li>التواصل الضعيف ← <b>missed diagnosis</b>، نتايج علاج أضعف، و<b>unnecessary hospitalizations</b>.</li>
+</ul>
+<div class="nums">
+<div><strong>&gt;30%</strong>من الـ <b>prescription</b> بأمريكا ياخذونها 65+</div>
+<div><strong>40%</strong>من الـ <b>OTC</b> ياخذونها 65+</div>
+<div><strong>&gt;50%</strong>من كبار السن عندهم <b>hearing loss</b> بدرجات</div>
+</div>
+</div>
+
+<div class="blk">
+<h2>Stereotypes — don’t assume</h2>
+<p>مو كل كبير بالسن سمعه ضعيف، أو <b>cognitively impaired</b>، أو نظره ضعيف، أو ذاكرته محدودة، أو <b>poor health literacy</b>.</p>
+<div class="note">الحل: نسمع المريض نفسه ونقيّم قدراته الحقيقية، وننتبه للـ <b>verbal and nonverbal cues</b>.</div>
+</div>
+
+<div class="blk">
+<h2>Each challenge and what the pharmacist does</h2>
+<div class="tw"><table>
+<tr><th class="l">Challenge</th><th>شنو نسوي</th></tr>
+<tr><td class="l">Learning difficulties</td><td>العمر يأثر على <b>سرعة</b> التعلم مو على <b>القدرة</b>.<br>نراقب سرعة كلامنا، نصبر، نقسم المعلومة أجزاء صغيرة، ما نغرقه، ونشجع الـ <b>feedback</b>.</td></tr>
+<tr><td class="l">Cognitive impairment</td><td>أسبابه: <b>medication side effects</b> أو <b>dementia</b> (مثل Alzheimer’s).<br>مكان هادي وخاص، كلمات بسيطة بدون <b>jargon</b>، نعيد المعلومة المهمة، <b>analogies</b>، <b>medication chart</b> و<b>reminders</b>.<br>نشتغل مع الـ <b>caregiver</b> بس <b>نكلم المريض</b>، ونتأكد من فهم الاثنين.</td></tr>
+<tr><td class="l">Beliefs / difference in perspective</td><td><b>Generation gap</b>. بعضهم يبي <b>directed approach</b> وبعضهم يبي يشارك بالقرار.<br>نعرف معتقداته ونصحح الـ <b>misconceptions</b>.</td></tr>
+<tr><td class="l">Visual impairment</td><td>الـ <b>visual acuity</b> وحساسية الألوان تقل.<br>نواجه المريض ونحط الشي المهم بنص مجال نظره، <b>larger font</b> و<b>black on white</b>، علب بأحجام مختلفة، ونوصف: «الحبة الكبيرة المدورة بالعلبة الطويلة».</td></tr>
+<tr><td class="l">Hearing loss</td><td>بعيد عن الـ <b>background noise</b>. <b>Do not yell</b> — ببطء وبوضوح.<br>نواجهه والضو على ويه الصيدلي (حق <b>lip reading</b>)، جمل بسيطة، ونكتب له.<br>إذا ما فهم: <b>ما نعيد نفس الجملة، نغيّر الصياغة</b> لأقصر وأبسط.<br><b>Total deafness</b>: أحد من أهله يعرف <b>sign language</b>.</td></tr>
+<tr><td class="l">Speech difficulties</td><td>نركز على كلامه، <b>ما نكمل جملته عنه</b>، <b>ما نتظاهر إننا فهمنا</b>، نطلب يعيد أو يكتب (<b>writing pads</b>).</td></tr>
+<tr><td class="l">Mobility (wheelchair)</td><td>المداخل والممرات ضيقة والكاونتر عالي.<br><b>ما نتسند على الكرسي</b>، وما نفترض إنه يبي مساعدة — <b>نستأذن</b>. نقعد على مستوى عينه ونراقب الـ <b>nonverbal</b>.</td></tr>
+<tr><td class="l">Homebound</td><td>المفتاح: نشتغل مع الـ <b>caregivers</b>. معلومة مكتوبة <b>clear and concise</b>، نراجعها مع الـ caregiver، والتلفون أو التواصل الإلكتروني يفيد.</td></tr>
+</table></div>
+</div>
+
+<div class="blk">
+<h2>Speech difficulty vs Aphasia</h2>
+<div class="tw"><table>
+<tr><th class="l">Aspect</th><th class="l">Speech problems</th><th class="l">Aphasia</th></tr>
+<tr><td class="l">Cause</td><td class="l">Physical or motor-related</td><td class="l">Brain damage or neurological</td></tr>
+<tr><td class="l">Nature</td><td class="l">Difficulty in sound production</td><td class="l">Difficulty in language processing</td></tr>
+<tr><td class="l">Examples</td><td class="l">Stuttering, dysarthria</td><td class="l">Broca’s, Wernicke’s</td></tr>
+<tr><td class="l">Comprehension</td><td class="l">Typically unaffected</td><td class="l">Often impaired</td></tr>
+</table></div>
+<p><b>Speech difficulty</b>: المشكلة بالعضلات والأعضاء (لسان، شفايف، <b>vocal cords</b>). أمثلة: <b>stuttering</b>، <b>dysarthria</b> (كلام مو واضح)، وشيل الـ <b>larynx</b> بسبب <b>throat cancer</b>.</p>
+<p><b>Aphasia</b>: <b>language disorder</b> من <b>brain damage</b> — بعد <b>stroke</b> أو <b>traumatic brain injury</b> أو حالات عصبية (Alzheimer’s). ممكن تتأثر القراءة والكتابة والأرقام بعد.</p>
+<div class="cards">
+<div><h4>Expressive (Broca’s)</h4>يفهم بس صعب عليه يكوّن كلمات وجمل.<div class="en">“Teacher... kids... math.”</div></div>
+<div><h4>Receptive (Wernicke’s)</h4>ما يفهم اللغة، وكلامه <b>fluent but nonsensical</b> (كلمات مخربطة).</div>
+</div>
+<div class="note">مريض الـ aphasia <b>سمعه ونظره طبيعيين</b> — الصراخ ما يفيد. المشكلة بالـ <b>comprehension</b>، مو إنه عنيد أو مو منتبه.</div>
+<h3>Tips for aphasia</h3>
+<ul>
+<li>ما نبدأ بمحادثة معقدة لين نعرف درجة المشكلة.</li>
+<li>نبسط الكلام ونسأل <b>closed-ended questions</b> (yes / no).</li>
+<li>بدائل: يأشر على أشياء أو صور، يكتب، يرسم (مثل <b>pain chart</b>).</li>
+<li>نكرر الكلمات المفتاحية.</li>
+<li><b>ما نكمل جمله</b> — نخليه يحاول.</li>
+<li>نعيد اللي فهمناه (<b>paraphrase</b>) ونطلب تأكيد.</li>
+<li>صبر ولطف حتى لو كلامه مو مفهوم.</li>
+<li>نشرك الـ <b>caregiver</b> بس <b>ما نستثني المريض</b>.</li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Psychological problems</h2>
+<p>التحديات: <b>anxiety, depression, mistrust</b>، رفض الدوا، وصعوبة يعبّر أو يفهم.</p>
+<ul>
+<li><b>Supportive environment</b>: نبرة هادية، <b>privacy</b>، بدون مشتتات.</li>
+<li><b>Empathy</b>: نعترف بمشاعره، بدون <b>judgment</b> أو كلام يقلل منه.</li>
+</ul>
+<div class="en">“I understand this might be overwhelming.”</div>
+<div class="tw"><table>
+<tr><td class="l">Anxiety</td><td><b>Calming strategies</b> وموضوع واحد كل مرة</td></tr>
+<tr><td class="l">Depression</td><td>صبر وأمل، بس مو <b>overly optimistic</b></td></tr>
+<tr><td class="l">Trauma</td><td>ننتبه للـ <b>triggers</b> وما نضغط عليه يحچي التفاصيل</td></tr>
+</table></div>
+<h3>When to refer</h3>
+<ul>
+<li>أعراض شديدة تعطل حياته اليومية.</li>
+<li>علامات <b>self-harm</b> أو <b>suicidal ideation</b>.</li>
+<li>حالات نفسية معقدة تحتاج مختص.</li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>General tips for older patients</h2>
+<ul>
+<li>نواجه المريض وويهنا بمستوى ويهه، و<b>ما نغطي الفم</b>.</li>
+<li>بعيد عن الإزعاج.</li>
+<li>نبدأ بمواضيع عادية يعرفها (الأهل، الرياضة، الجو).</li>
+<li>ما ننط من موضوع لموضوع بسرعة.</li>
+<li>جمل وأسئلة قصيرة، بدون <b>medical jargon</b>.</li>
+<li><b>Visual aids</b> وتعليمات مكتوبة مع الكلام.</li>
+<li>نشجعه يلبس <b>hearing aids</b> والنظارة.</li>
+<li><b>Active listening</b>، نلخص النقاط، نشجع الأسئلة، ونعطيه <b>وقت كافي</b> يرد.</li>
+</ul>
+</div>
+</section>
+
+<!-- ===================== LITERACY ===================== -->
+<section class="lec" id="literacy">
+<a class="back" href="#" aria-label="Back">←</a>
+<h1>Low Health Literacy</h1>
+
+<div class="blk">
+<h2>What is health literacy?</h2>
+<div class="en">The ability to <b>obtain, process and understand</b> basic health information and services needed to make appropriate health decisions.</div>
+<p>يعني مجموعة مهارات <b>reading</b> و <b>numeracy</b> يحتاجها الشخص بالبيئة الصحية.</p>
+<div class="note"><b>Context specific</b>: واحد شاطر بشغله (مثل محاسب) ممكن يكون عنده <b>low health literacy</b>.</div>
+<h3>Skills it covers</h3>
+<p>يقرا <b>medication labels</b>، يفهم ليش الدوا، يحسب الـ <b>dosage</b>، يفهم <b>side effects</b>، ويرتب <b>multiple medications</b>.</p>
+<h3>Limited health literacy affects the ability to</h3>
+<ul>
+<li>يتحرك بالنظام الصحي: يلقى الخدمات ويعبي <b>forms</b>.</li>
+<li>يشارك تاريخه الصحي مع الـ providers.</li>
+<li>يسوي سلوكيات صحية جديدة حق الـ <b>self-management</b>.</li>
+<li>يفهم <b>probability and risk</b>، الحسابات، قياس الدوا، و<b>nutrition labels</b>.</li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Why health information is hard (US HHS — 4 reasons)</h2>
+<ol>
+<li><b>Complexity</b> of the information.</li>
+<li><b>Unfamiliar scientific and medical jargon</b>.</li>
+<li><b>Navigating the healthcare system</b> (providers, services, forms).</li>
+<li>أي أحد، بأي مستوى، يصعب عليه يفهم وقت موقف صحي <b>stressful or unfamiliar</b>.</li>
+</ol>
+<h3>Challenges in the health care system</h3>
+<ul>
+<li>أغلب التعليمات <b>written</b>.</li>
+<li>التعليمات الشفوية <b>brief, fast, product focused</b> وتنّسى وقت التوتر.</li>
+<li>النظام يتعقد: <b>self-care</b> أكثر وأدوية أكثر للأمراض المزمنة.</li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>The numbers</h2>
+<div class="nums">
+<div><strong>8th vs 12th</strong>متوسط القراءة بأمريكا <b>8th grade</b>، والمعلومات الصحية مكتوبة بمستوى <b>12th grade</b></div>
+<div><strong>26%</strong>ما يقدرون يقرون <b>appointment slips</b></div>
+<div><strong>42%</strong>ما يقدرون يقرون <b>prescription labels</b></div>
+<div><strong>96%</strong>ما عرفوا معنى <b>atherosclerosis</b></div>
+<div><strong>42%</strong>ما فهموا تعليمات الدوا على <b>empty stomach</b></div>
+<div><strong>40–50%</strong>بس يتذكرونه من كلام العيادة، وواجد منهم ما يسألون</div>
+</div>
+<ul>
+<li>الـ <b>literacy skills</b> تتنبأ بصحة الشخص <b>أقوى</b> من العمر، الدخل، الوظيفة، التعليم، أو العرق.</li>
+<li>مرتبطة بـ: صحة عامة أضعف، <b>hospitalizations</b> أكثر، <b>nonadherence</b>، و<b>medication errors</b> (يفهمون الـ label والـ <b>auxiliary labels</b> غلط).</li>
+<li>مرتبطة مباشرة بـ <b>patient safety</b>.</li>
+</ul>
+<h3>Effect on medication use</h3>
+<ul>
+<li>ما يميز أدويته عن بعض.</li>
+<li>ما يفهم شلون ياخذها (كل ٦ ساعات، على معدة فاضية).</li>
+<li>ما يفهم <b>drug mechanism</b> و <b>side effects</b>.</li>
+<li><b>Misinterpretation of warning labels</b>.</li>
+<li><b>Adherence</b> أضعف.</li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Who is at risk &amp; how to spot it</h2>
+<h3>High-risk groups</h3>
+<ul>
+<li><b>Low socioeconomic status</b></li>
+<li><b>Minority populations</b></li>
+<li><b>Limited education</b></li>
+<li><b>Older adults</b></li>
+</ul>
+<p>المهارات تتأثر بالـ <b>education, culture, language</b>. بس المشكلة تمس <b>كل الفئات</b>.</p>
+<h3>They hide it</h3>
+<p>يخفونها لأنهم <b>ashamed</b>، ويسوون <b>avoidant behaviors</b> وأعذار. يعني <b>you can’t tell by looking</b>.</p>
+<h3>Possible indicators</h3>
+<ul>
+<li>أعذار:</li>
+</ul>
+<div class="en">“I forgot my glasses.”<br>“My husband usually takes care of these things.”</div>
+<ul>
+<li>ياخذ وقت طويل واجد يحاول يقرا.</li>
+<li>أوراق واجد مطوية بالجنطة أو الجيب.</li>
+<li>ما يكمل الفحوصات والمواعيد.</li>
+<li><b>نادراً يسأل</b>، وإذا سأل أسئلته <b>basic</b>.</li>
+<li>صعب عليه يشرح مشكلته أو شلون ياخذ دواه.</li>
+</ul>
+<h3>Assessment tools</h3>
+<div class="tw"><table>
+<tr><td class="l"><b>REALM</b><br>Rapid Estimate of Adult Literacy in Medicine</td><td><b>Word recognition test</b>: يعرف وينطق كلمات من قائمة.</td></tr>
+<tr><td class="l"><b>TOFHLA</b><br>Test of Functional Health Literacy in Adults</td><td><b>Functional test</b>: word recognition + reading comprehension + numeracy + تطبيق بمواقف حقيقية.</td></tr>
+<tr><td class="l"><b>NVS</b><br>Newest Vital Sign</td><td><b>Nutrition label</b> حق آيسكريم و٦ أسئلة، أغلبها numeracy.</td></tr>
+</table></div>
+<h3>Universal precautions</h3>
+<p>لأننا ما نعرف بالشكل ← نبسط حق <b>الكل</b>، ونتأكد من الفهم مع <b>الكل</b>. ونسأل بشكل مباشر وودي:</p>
+<div class="en">“What instructions has the physician explained to you?”<br>“Some of these labels may be confusing, what does this label mean to you?”<br>“Do you need help reading or understanding these written material?”</div>
+</div>
+
+<div class="blk">
+<h2>The 5 strategies for pharmacists</h2>
+<h3>1 · Explain clearly in plain language</h3>
+<ul>
+<li>نهدّي سرعة الكلام.</li>
+<li>كلمات مألوفة وقصيرة، <b>active voice</b>، ونستخدم كلمات المريض نفسه.</li>
+<li>بدون كلام غامض (<b>vague terms</b>).</li>
+</ul>
+<div class="tw"><table>
+<tr><th class="l">Instead of</th><th class="l">Say</th></tr>
+<tr><td class="l">antihypertensive</td><td class="l">blood pressure pill</td></tr>
+<tr><td class="l">Take on an empty stomach</td><td class="l">Take 1 hour before you eat breakfast</td></tr>
+</table></div>
+<h3>2 · Focus on key messages and repeat</h3>
+<ul>
+<li><b>Limit information</b>: نركز على <b>1–3 key points</b>.</li>
+<li>شروحات قصيرة جاهزة للأمراض والـ side effects الشائعة.</li>
+<li><b>Specific behaviors</b> مو مفاهيم عامة — نقول له شنو <b>يسوي</b>.</li>
+<li>نراجع كل نقطة بالآخر.</li>
+</ul>
+<h3>3 · Teach-back / show-me</h3>
+<div class="flow">
+<div><span>نلخص بلغة بسيطة شنو لازم المريض يسوي.</span></div>
+<div><span>نستخدم <b>handout</b> أو <b>brochure</b>، الأفضل فيه صور.</span></div>
+<div><span>نشرح كل دوا حق شنو (<b>dosing, side effects, expectations</b>).</span></div>
+<div><span>نتأكد إنه يعرف وين التعليمات المكتوبة بالـ handout.</span></div>
+<div><span><b>Check for understanding</b>.</span></div>
+</div>
+<p>نحط المسؤولية على <b>نفسنا</b> مو على المريض، ونركز على نقطة أو ثنتين:</p>
+<div class="en">“I want to make sure I explained everything clearly. If you were trying to explain to your husband how to take this medicine, what would you say?”<br>“What are the TWO things that I asked you to watch out for?”<br>“Can you please show me how you would use this inhaler?”</div>
+<h3>4 · Effectively solicit questions</h3>
+<div class="tw"><table>
+<tr><th class="l">Don’t say</th><th class="l">Say</th></tr>
+<tr><td class="l">“Do you have any questions?”<br>“Any questions?”</td><td class="l">“What questions do you have?”</td></tr>
+</table></div>
+<p>الأول <b>closed-ended</b> (yes/no) والمريض يستحي يقول ما فهمت.</p>
+<h3>5 · Patient-friendly materials</h3>
+<ul>
+<li><b>Appropriate content</b> و <b>plain language</b>.</li>
+<li><b>Layout</b> فيه <b>white space</b> واجد.</li>
+<li><b>Illustrations</b> مثل <b>pictograms</b>.</li>
+</ul>
+<h3>Pictograms &amp; other tools</h3>
+<p><b>Pictograms</b>: رموز مصورة بسيطة توصل المعلومة بدون نص — تنفع مع <b>low literacy</b> و <b>language barriers</b>. تستخدم بـ: medication labels، dosage instructions، safety warnings، medical devices.</p>
+<ul>
+<li><b>USP</b> طوّرت <b>81 pictograms</b>.</li>
+<li><b>AHRQ</b> عندها <b>Pharmacy Health Literacy Center</b>.</li>
+<li>أدوات ثانية: <b>color-coded labels</b>، <b>pill cards</b>، <b>pillbox</b>، <b>video tutorials</b>.</li>
+</ul>
+</div>
+</section>
+
+<!-- ===================== CULTURE ===================== -->
+<section class="lec" id="culture">
+<a class="back" href="#" aria-label="Back">←</a>
+<h1>Cultural Competence &amp; Non-Native Speakers</h1>
+
+<div class="blk">
+<h2>Language diversity in Kuwait</h2>
+<div class="nums">
+<div><strong>3rd</strong>الكويت ثالث أكبر <b>foreign-born population</b> بالعالم</div>
+<div><strong>3.29 million</strong>أجنبي بالكويت سنة 2024</div>
+<div><strong>100+</strong>دولة</div>
+</div>
+<ul>
+<li><b>LAP</b> = Limited Arabic Proficiency. المستوى يتراوح من ممتاز لين ولا كلمة.</li>
+<li><b>LEP</b> = Limited English Proficiency (تعريف <b>lep.gov</b>): الإنجليزي مو لغته الأساسية وقدرته محدودة بالـ <b>read, speak, write, understand</b>.</li>
+<li>من حقهم <b>language assistance</b> بالخدمات الصحية.</li>
+</ul>
+<h3>Language barriers cause</h3>
+<ul>
+<li><b>Poor exchange of information</b></li>
+<li><b>Misunderstanding</b> of diagnosis and treatment</li>
+<li><b>Poor shared decision making</b></li>
+<li><b>Decreased adherence</b></li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Communication tools — pros &amp; cons</h2>
+<div class="tw"><table>
+<tr><th class="l">Tool</th><th>الزين</th><th>الشين</th></tr>
+<tr><td class="l">Bilingual pharmacists</td><td>ثابت ويعتمد عليه، <b>continuity</b>، و<b>direct consultation</b> مع المريض</td><td>غالي، مو دايم ممكن، وما يتأقلم مع لغات جديدة</td></tr>
+<tr><td class="l">Bilingual nonclinical staff</td><td>ثابت و continuity</td><td><b>ما يقدر يعطي medication consultation</b>، غالي</td></tr>
+<tr><td class="l">In-person certified interpreters</td><td>للغات <b>الشائعة</b>، ومثالي للمحادثات <b>الطويلة والمعقدة</b> (new diagnosis)</td><td>غالي (خصوصاً <b>rural</b>)، ويحتاج <b>scheduling</b> قبل</td></tr>
+<tr><td class="l">Telephone / video interpreters</td><td>للغات <b>الأقل شيوعاً</b>، <b>بدون scheduling</b></td><td>مو زين للمحادثات الطويلة، ممكن ينقطع التواصل</td></tr>
+<tr><td class="l">Written information in patient’s language</td><td><b>رخيص</b>، يتجهز قبل، بلغات واجد</td><td>بس للمواد المجهزة، ما ينفع consultation، والمريض ممكن <b>illiterate</b></td></tr>
+<tr><td class="l">Ad-hoc interpreters (family)</td><td><b>بدون تكلفة</b></td><td><b>Confidentiality</b>، <b>conflict of interest</b>، أخطاء ترجمة — مو حق المعلومات الحساسة</td></tr>
+</table></div>
+<div class="note">الـ <b>certified interpreters</b> ويه لويه: يحفظون الـ confidentiality، يمنعون conflict of interest، وترجمتهم دقيقة.</div>
+<div class="nums">
+<div><strong>&gt;1/4</strong>من مرضى LEP اللي احتاجوا مترجم وما حصلوا، ما فهموا تعليمات الدوا</div>
+<div><strong>2%</strong>بس من اللي حصلوا مترجم ما فهموا</div>
+</div>
+<h3>Technology</h3>
+<ul>
+<li>ترجمة بالتلفون أو الإنترنت ببعض سلاسل الصيدليات.</li>
+<li><b>Kaiser Permanente</b>: <b>talking medicine bottle</b> فيها <b>microchip</b> يسجل عليه الصيدلي التعليمات بلغات مختلفة.</li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Preparing the pharmacy — 4 steps</h2>
+<p><b>National Health Law Program (2010)</b> — Language Services Resource Guide for Pharmacists:</p>
+<div class="flow">
+<div><span><b>Designate responsibility</b> — موظف <b>full-time</b> يقود الموضوع.</span></div>
+<div><span><b>Analyze language needs</b> — نسأل المرضى ومنظمات المجتمع ونحدد لغات الأولوية.</span></div>
+<div><span><b>Identify available language resources</b> — قائمة بالموارد الموجودة.</span></div>
+<div><span><b>Determine which services, and how</b> — <b>أصعب وأهم</b> خطوة؛ نفس المريض ممكن تكفيه ورقة بموقف ويحتاج مترجم بموقف ثاني.</span></div>
+</div>
+</div>
+
+<div class="blk">
+<h2>Culture &amp; cultural competency</h2>
+<div class="en"><b>Culture</b>: a dynamic system of rules — attitudes, values, beliefs, norms, behaviours — shared by a group, communicated across generations, relatively stable but can change over time.</div>
+<ul>
+<li>حتى لو مشتركة وثابتة، فيها اختلاف مع الوقت وبين الأفراد ← <b>ما نفترض إن كل اللي من نفس الثقافة مثل بعض</b>.</li>
+<li>وبنفس الوقت معرفة الثقافة مهمة لأنها تأثر على تفكير الناس وتصرفهم.</li>
+<li><b>Sir William Osler</b>: الأهم نعرف <b>أي نوع مريض</b> عنده المرض، مو بس أي مرض عنده.</li>
+<li>الـ <b>bias</b> ضد المريض بسبب ثقافته يسوي <b>communication barrier</b>.</li>
+<li>المريض اللي مو مرتاح <b>ما يشارك معلوماته الصحية</b>.</li>
+</ul>
+<h3>National CLAS Standards</h3>
+<p><b>Culturally and Linguistically Appropriate Services</b> — من <b>Office of Minority Health</b>، أمريكا، سنة <b>2000</b> (تعدلت 2010). <b>15 standards</b>، و<b>4 منهم (5–8)</b> عن اللغة:</p>
+<ol start="5">
+<li>مساعدة لغوية <b>at no cost</b>.</li>
+<li>نبلغهم إن الخدمة موجودة، <b>بلغتهم</b>، شفوي ومكتوب.</li>
+<li>نتأكد من <b>كفاءة</b> المترجم — ما نستخدم <b>untrained individuals or minors</b>.</li>
+<li>مواد مطبوعة و<b>signage</b> سهلة باللغات الشائعة بالمنطقة.</li>
+</ol>
+</div>
+
+<style>
+.steps{display:flex;flex-direction:column;gap:6px;margin:10px 0;direction:ltr}
+.steps>div{background:var(--soft);border-radius:10px;padding:9px 12px;border-left:4px solid var(--acc)}
+.steps>div:nth-child(1){width:70%;opacity:.75}.steps>div:nth-child(2){width:76%;opacity:.8}.steps>div:nth-child(3){width:82%;opacity:.85}.steps>div:nth-child(4){width:88%;opacity:.9}.steps>div:nth-child(5){width:94%}.steps>div:nth-child(6){width:100%}
+.steps strong{display:block;text-align:left}
+.steps span{display:block;direction:rtl;text-align:right;font-size:14.5px}
+@media (max-width:480px){.steps>div{width:100%!important}}
+</style>
+<div class="blk">
+<h2>The cultural competence continuum (6 levels)</h2>
+<p>أول خطوة: نفحص <b>نفسنا</b> — شنو نقاط قوتنا وضعفنا مع الثقافات الثانية. من الأسوأ للأحسن:</p>
+<div class="steps">
+<div><strong>1 · Cultural destructiveness</strong><span>ما يفهم الثقافات الثانية و<b>ما يبي</b> يفهم.</span></div>
+<div><strong>2 · Cultural incapacity</strong><span>ما عنده <b>القدرة</b> يتعامل معاهم بشكل فعال.</span></div>
+<div><strong>3 · Cultural blindness</strong><span>يشوف الكل <b>نفس الشي</b> وما يحسب للاختلافات.</span></div>
+<div><strong>4 · Cultural pre-competence</strong><span>يعرف نقاط قوته وضعفه بس <b>ما تحرك</b> للحين.</span></div>
+<div><strong>5 · Cultural competence</strong><span>يقدّر التنوع وياخذ <b>خطوات فعلية</b> يخدم فيها الأقليات.</span></div>
+<div><strong>6 · Cultural proficiency</strong><span><b>أعلى مستوى</b> — يسعى بنشاط يطوّر الموارد بدون تردد.</span></div>
+</div>
+</div>
+
+<style>
+.learn{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+.learn>div{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:var(--soft);border-radius:10px;padding:10px 12px}
+.learn i{font-style:normal;font-weight:700;font-size:26px;color:var(--acc);text-align:center;line-height:1.3}
+.learn strong{display:block;direction:ltr;text-align:start}
+</style>
+<div class="blk">
+<h2>The LEARN model</h2>
+<p><b>Berlin and Fowkes (1983)</b> — إطار للتواصل مع مريض من ثقافة مختلفة:</p>
+<div class="learn">
+<div><i>L</i><span><strong>Listen</strong>نسمع بـ <b>empathy</b> ونفهم نظرة <b>المريض</b> لمشكلته: شنو يعتقد سببها؟ شنو يعتقد يفيده؟ شنو قاعد يسوي؟</span></div>
+<div><i>E</i><span><strong>Explain</strong>نشرح المرض والخطة ببساطة: شنو الأدوية، شلون تشتغل، شلون ياخذها.</span></div>
+<div><i>A</i><span><strong>Acknowledge</strong>نعترف بـ <b>الفرق</b> بين تفسيره وتفسيرنا، ونلقى نقاط التشابه (هدفنا المشترك: صحته).</span></div>
+<div><i>R</i><span><strong>Recommend</strong>توصية تناسب ظروفه ومعتقداته — ممكن <b>alternative medication</b> إذا الدوا مو مقبول لأسباب ثقافية.</span></div>
+<div><i>N</i><span><strong>Negotiate</strong>نتفق على خطة <b>feasible</b> له ونشيل الحواجز الثقافية.</span></div>
+</div>
+</div>
+</section>
+
+<!-- ===================== CONFLICT ===================== -->
+<section class="lec" id="conflict">
+<a class="back" href="#" aria-label="Back">←</a>
+<h1>Conflict Management</h1>
+
+<div class="blk">
+<h2>What conflict is</h2>
+<p><b>Interpersonal conflict</b>: أي وقت شخصين أو أكثر يتعاملون و<b>يختلفون</b>. فيه ٣ أبعاد:</p>
+<div class="cards">
+<div><h4>Cognitive</h4>اعتقادي إن قيمي واحتياجاتي وأهدافي <b>incompatible</b> مع الطرف الثاني.</div>
+<div><h4>Emotional</h4>ردة الفعل العاطفية: <b>anger, fear, frustration, helplessness</b>.</div>
+<div><h4>Behavioural</h4>التصرفات اللي تعبّر عن اللي فوق — بالكلام أو بالجسم.</div>
+</div>
+<h3>Causes</h3>
+<ul>
+<li><b>Lack of awareness</b></li>
+<li><b>Incompatible goals</b></li>
+<li><b>Scarce resources</b></li>
+<li><b>Dependence</b></li>
+<li><b>Different values</b></li>
+</ul>
+<h3>Why managing it matters</h3>
+<p>فرصة الصيدلي يبيّن <b>caring, respect, civility</b>، يفهمون بعض أكثر، علاقة أقوى، <b>improved patient care</b>، و<b>job satisfaction</b>.</p>
+<h3>Good conflict management</h3>
+<ul>
+<li>نحلها <b>in a timely manner</b>.</li>
+<li>نشوفها <b>learning opportunity</b>.</li>
+<li><b>Flexible</b>.</li>
+<li><b>Ground rules</b>.</li>
+<li><b>Win-win solutions</b>.</li>
+<li><b>Positive interpersonal skills</b>.</li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Overcoming resistance to change</h2>
+<p>من أهم أسباب الـ conflict. مثال: مريض مو قادر يتقبل مرض مزمن.</p>
+<ul>
+<li><b>Patient education</b> — نصحح الـ misconceptions.</li>
+<li><b>Improve communication</b> — active listening, empathy.</li>
+<li><b>Participation</b> — نشركه بالقرار.</li>
+<li><b>Problem-solving</b>.</li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Language of conflict vs problem-solving</h2>
+<div class="tw"><table>
+<tr><th class="l">Language of conflict</th><th class="l">Language of problem-solving</th></tr>
+<tr><td>يركز على <b>الشخص</b> ويهاجمه.</td><td>يركز على <b>المشكلة</b> ويهاجمها.</td></tr>
+<tr><td class="l">“You make me angry!”<br>“You’re too sensitive!”<br>“If it weren’t for you...”<br>“You always do that!”</td><td>نبي حل <b>mutually acceptable</b>. الطرفين يعبرون عن <b>feelings, facts, opinions</b>، ويسألون ويستوضحون. والـ <b>feedback</b> مهم عشان نحدد المشكلة صح.</td></tr>
+</table></div>
+</div>
+
+<div class="blk">
+<h2>Rules for feedback</h2>
+<ul>
+<li><b>Descriptive</b> مو <b>judgmental</b>.</li>
+</ul>
+<div class="en">“Mrs. Jones, I noticed your refill was supposed to occur 7 days ago. Has your regimen changed?”</div>
+<ul>
+<li><b>Specific</b> مو <b>general</b>.</li>
+</ul>
+<div class="en">“I like it when you come in on time for your refills.”</div>
+<ul>
+<li>عن أشياء <b>can be changed</b>.</li>
+<li>لما يكون <b>desired</b> — الشخص مستعد يسمع، وإلا نأجله.</li>
+<li>نفكر بالـ <b>motives</b>: المرسل يبي يساعد والمستقبل مهتم يسمع.</li>
+<li><b>وقت ما يصير التصرف</b> (إلا إذا المستقبل مو قادر يتقبله بهالوقت).</li>
+<li>لما <b>accuracy can be checked with others</b> — وجود ناس ثانيين يأكد الكلام.</li>
+</ul>
+</div>
+
+<style>
+.tki{direction:ltr;display:grid;grid-template-columns:22px 1fr;grid-template-rows:1fr 22px;gap:6px;margin:10px 0}
+.tki .y{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-size:12px;font-weight:700;color:var(--mute);letter-spacing:.04em}
+.tki .x{grid-column:2;text-align:center;font-size:12px;font-weight:700;color:var(--mute);letter-spacing:.04em}
+.tki .g{display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,auto);gap:6px;border-left:2px solid var(--line);border-bottom:2px solid var(--line);padding:0 0 6px 6px}
+.tki .g div{background:var(--soft);border-radius:8px;padding:8px 4px;text-align:center;font-size:13px;font-weight:700;line-height:1.35;width:78%}
+.tki .g div:nth-child(2),.tki .g div:nth-child(5){justify-self:end}.tki .g div:nth-child(3){justify-self:center;width:44%}
+.tki .g small{display:block;font-weight:500;color:var(--mute)}
+</style>
+<div class="blk">
+<h2>Conflict handling styles (TKI)</h2>
+<p><b>Thomas-Kilmann Instrument</b> يقيس أسلوبك بالـ conflict على محورين:</p>
+<ul>
+<li><b>Assertiveness</b> — تحاول ترضي <b>نفسك</b>.</li>
+<li><b>Cooperativeness</b> — تحاول ترضي <b>الطرف الثاني</b>.</li>
+</ul>
+<div class="tki">
+<div class="y">ASSERTIVENESS →</div>
+<div class="g">
+<div style="grid-area:1/1">Competing<small>win-lose</small></div>
+<div style="grid-area:1/2">Collaborating<small>win-win</small></div>
+<div style="grid-area:2/1/3/3">Compromising<small>lose-lose</small></div>
+<div style="grid-area:3/1">Avoiding<small>lose-lose</small></div>
+<div style="grid-area:3/2">Accommodating<small>win-lose</small></div>
+</div>
+<div class="x">COOPERATIVENESS →</div>
+</div>
+<div class="tw"><table>
+<tr><th class="l">Mode</th><th class="l">Assert.</th><th class="l">Coop.</th><th class="l">Goal</th><th class="l">Result</th></tr>
+<tr><td class="l">Competing</td><td class="l">High</td><td class="l">Low</td><td class="l">“win”</td><td class="l">win-lose</td></tr>
+<tr><td class="l">Accommodating</td><td class="l">Low</td><td class="l">High</td><td class="l">“yield”</td><td class="l">win-lose</td></tr>
+<tr><td class="l">Dominating</td><td class="l">High aggression</td><td class="l">Low</td><td class="l">control</td><td class="l">win-lose</td></tr>
+<tr><td class="l">Avoiding</td><td class="l">Low</td><td class="l">Low</td><td class="l">“delay”</td><td class="l">lose-lose</td></tr>
+<tr><td class="l">Compromising</td><td class="l">Moderate</td><td class="l">Moderate</td><td class="l">“middle ground”</td><td class="l">lose-lose</td></tr>
+<tr><td class="l">Collaborating</td><td class="l">High</td><td class="l">High</td><td class="l">win-win solution</td><td class="l">win-win</td></tr>
+</table></div>
+<ul>
+<li><b>Competing</b>: موقف يرضيك إنت وما يرضي الثاني.</li>
+<li><b>Accommodating</b>: تقبل موقف الثاني على حسابك عشان تحافظ على العلاقة <b>at all costs</b>.</li>
+<li><b>Dominating</b>: يبي يتحكم بالكل، يستخدم <b>power or threats</b>.</li>
+<li><b>Avoiding</b>: ما تدخل بالموضوع أصلاً.</li>
+<li><b>Compromising</b>: حل يرضي الطرفين <b>جزئياً</b>.</li>
+<li><b>Collaborating</b>: حل يرضي الطرفين <b>بالكامل</b> — فيه <b>problem-solving</b>.</li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Handling a conflict with a patient</h2>
+<h3>Through communication</h3>
+<ul>
+<li><b>Depersonalize</b> the conflict.</li>
+<li>نحل أي سوء فهم على الـ <b>cognitive level</b>.</li>
+<li>نعترف بالـ <b>emotional needs</b>.</li>
+<li><b>Common ground</b>.</li>
+<li><b>Action steps</b> خاصة بالمريض.</li>
+</ul>
+<h3>Steps for action</h3>
+<div class="flow">
+<div><span><b>Active listening</b> — eye contact، انتباه كامل، <b>ما ننط نصلح المشكلة</b>، ننطر يخلص، نلخص، ونسأل للتوضيح.</span></div>
+<div><span><b>Address emotional response / disarm anger</b> — نعطيه وقت يعبّر ونبيّن إننا فاهمين.</span></div>
+<div><span><b>Reasonable, straightforward explanation</b> of the problem.</span></div>
+<div><span><b>Problem solving with participation</b> — كل الحلول الممكنة ونختار الأحسن.</span></div>
+<div><span><b>Conclude positively</b>.</span></div>
+<div><span><b>Step away and reflect</b> — take a breath, quality assessment.</span></div>
+</div>
+<div class="en">“I am sorry you feel this way, here’s your prescription back. Please let me know if you would like me to assist you in any other way.”</div>
+</div>
+
+<div class="blk">
+<h2>Interacting with physicians</h2>
+<ul>
+<li>غالباً الصيدلي يتصل بالدكتور لأن <b>في شي غلط</b> ← البداية سلبية وتسوي <b>defensiveness</b>.</li>
+<li><b>Pharmaceutical care</b> يحتاج علاقة <b>collaborative</b> — <b>mutual respect is key</b>، والـ egos على صوب.</li>
+<li>الهدف نمنع ونحل <b>DTPs</b> حق المريض، <b>مو</b> نمسك غلطة على أحد أو نثبت نقطة.</li>
+</ul>
+<h3>Getting the physician’s support</h3>
+<ul>
+<li><b>Build rapport BEFORE</b> you need to call.</li>
+<li>نقابلهم شخصياً: نعرفهم بخدماتنا الجديدة ونسأل شنو يفيدهم.</li>
+<li>نحدثهم بتغيرات الصيدلة والجديد، بمعلومات <b>unbiased</b> عن منتجات <b>cost effective</b>.</li>
+</ul>
+<h3>Reasons for calling (drug therapy problems)</h3>
+<div class="tw"><table>
+<tr><td class="l">Untreated condition</td><td>يحتاج دوا وما ياخذه</td></tr>
+<tr><td class="l">Improper drug selection</td><td>wrong indication، ما يقدر على سعره، حساسية، ما فاد، renal/hepatic impairment</td></tr>
+<tr><td class="l">Dosage too high</td><td>dose / frequency / duration غلط، أو interaction يرفع الجرعة</td></tr>
+<tr><td class="l">Subtherapeutic dosage</td><td>نفس الشي بالعكس، أو storage / administration يقلل الجرعة</td></tr>
+<tr><td class="l">Adverse drug reactions</td><td>ما تنتحمل أو ما تروح</td></tr>
+<tr><td class="l">Drug interactions</td><td></td></tr>
+<tr><td class="l">Unnecessary drug therapy</td><td>بدون indication، <b>duplicate therapy</b>، أو الأنسب nondrug therapy</td></tr>
+<tr><td class="l">Compliance problems</td><td>side effects، السعر، regimen معقد، ما يقدر يبلع، ما يفهم الدوا أو أهميته</td></tr>
+</table></div>
+<h3>Other reasons</h3>
+<ul>
+<li>ما نقدر نقرا أو نفسر الـ <b>prescription</b>.</li>
+<li>نطلب تغيير الدوا ونقترح <b>therapeutic alternative</b>: out of stock، يحتاج brand معين، السعر، حساسية، ما فاده قبل.</li>
+<li><b>Refill authorization</b>.</li>
+<li>معلومات زيادة عن المريض.</li>
+<li><b>Physician detailing</b> — نعرّفه بمنتجات أو خدمات جديدة.</li>
+</ul>
+<div class="note"><b>Detailing</b>: تسويق 1:1 من شركات الأدوية للدكتور. <b>Counter-detailing</b> (Jerry Avorn): صيدلي يكلم الدكتور ويه لويه عشان يشجع <b>generic</b> بدل <b>brand</b>.</div>
+</div>
+
+<div class="blk">
+<h2>The call itself</h2>
+<h3>Preparing before the call</h3>
+<ul>
+<li>الحقايق جاهزة + <b>recommendation and rationale</b>.</li>
+<li><b>Literature citation</b> (واحد أو اثنين).</li>
+<li>ما نضيع وقت الدكتور — <b>concise</b>: منو إحنا، المريض، المشكلة، التوصية، أي معلومة مهمة.</li>
+<li>ناخذ من المريض معلومات كافية (المشكلة مثل ما <b>هو</b> يشوفها).</li>
+<li>دايماً <b>alternative recommendation</b> جاهز.</li>
+</ul>
+<h3>Guidelines for contacting physicians</h3>
+<div class="flow">
+<div><span><b>State who you are and the purpose</b> — ونسأل: “Is it a good time?” (إذا urgent ما نسأل).</span></div>
+<div><span><b>State the problem and recommended solution</b> — وإذا مو متأكدين من الـ indication نسأل عنه.</span></div>
+<div><span><b>If you meet resistance</b>: stay focused on the problem، <b>be pleasant</b>، و<b>repeat back</b> فهمنا لسبب رفضه.</span></div>
+</div>
+<h3>Conflict management steps with a physician</h3>
+<p>السيناريو: <b>warfarin</b> + <b>co-trimoxazole</b> (يرفع الـ INR وخطر النزيف)، والدكتور قال «كورس قصير، المريض بيكون زين».</p>
+<div class="tw"><table>
+<tr><td class="l">1 · Respectful acknowledgment</td><td class="l">“I understand the antibiotic is effective for UTIs and is commonly used.”</td></tr>
+<tr><td class="l">2 · State the concern clearly and factually</td><td class="l">“However, co-trimoxazole can markedly increase INR levels in patients on warfarin...”</td></tr>
+<tr><td class="l">3 · Offer a solution, not just a problem</td><td class="l">“Would you consider using nitrofurantoin instead, or closely monitoring INR...?”</td></tr>
+<tr><td class="l">4 · Collaborative tone</td><td class="l">“My goal is to support your treatment plan while minimizing risks for the patient.”</td></tr>
+</table></div>
+<h3>Note the difference</h3>
+<div class="tw"><table>
+<tr><th class="l">Weak</th><th class="l">Better (elicits cooperation)</th></tr>
+<tr><td class="l">“Mrs. Jones can’t use the tablets you prescribed.”</td><td class="l">“Mrs. Jones has trouble swallowing, I would like to recommend…”</td></tr>
+<tr><td class="l">“You shouldn’t have prescribed X because...”</td><td class="l">“Because Mrs. Jones is already taking Y, I’m concerned about... I suggest we use Z instead...”</td></tr>
+</table></div>
+</div>
+
+<div class="blk">
+<h2>Conflict management techniques</h2>
+<div class="tw"><table>
+<tr><th>متى</th><th class="l">Skill</th><th class="l">Example</th></tr>
+<tr><td>نمنع الـ <b>escalation</b></td><td class="l">Paraphrasing and restating</td><td class="l">“Dr. Z, you sound upset because I made this recommendation...”</td></tr>
+<tr><td>الطرف الثاني معاه <b>جزء من الحق</b></td><td class="l">Partial agreement without self-indictment</td><td class="l">“You are right, there are some patients... who still might benefit from HCTZ.”</td></tr>
+<tr><td>غضب <b>vague</b></td><td class="l">Ask for specifics</td><td class="l">“What is it about the recommendation that upsets you?”</td></tr>
+<tr><td>conflict <b>abusive</b> ومو عادل</td><td class="l">Ownership of language and assertive tone</td><td class="l">“I am uncomfortable with your tone...”</td></tr>
+<tr><td>المشاعر <b>تتصاعد</b></td><td class="l">Contracting to talk at a later time</td><td class="l">“I need some time to think about what you said.”</td></tr>
+</table></div>
+<h3>Considerations</h3>
+<ul>
+<li>نهاجم <b>problems</b> مو <b>people or personalities</b>.</li>
+<li>التركيز على حل مشكلة المريض، مو إن الدوا الموصوف غلط.</li>
+<li><b>Respect personal boundaries</b> — من الطرفين.</li>
+<li><b>Don’t play doctor</b> و <b>don’t second guess the doctor</b>.</li>
+<li>نهتم بالمريض، مو بإننا نطلع صح.</li>
+<li>نجهز نفسنا ذهنياً وعاطفياً للرفض أو الغضب أو الـ intimidation.</li>
+<li><b>Information exchange + assertiveness + effective listening</b>.</li>
+<li>نسمع <b>rationale</b> الدكتور كامل، نعيد فهمنا، ونعرض بديل بثقة.</li>
+<li>بالتلفون: ممكن ترد <b>nurse</b> — ونحتاج نكون assertive إذا لازم نكلم الدكتور.</li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Involving the patient &amp; when the physician refuses</h2>
+<h3>Involving the patient</h3>
+<p>أي مشكلة نتصل فيها بالدكتور، المريض لازم يدري — بس <b>بدون ما نخرب علاقته بدكتوره</b>.</p>
+<p>مثال: <b>appetite suppressant</b> لمريضة عندها <b>high blood pressure</b> والدكتور ما يدري. نقول لها ليش بنتصل، ونأكد إن الدكتور على الأغلب ما كان يدري.</p>
+<p>إذا قالت «لا تتصل، أنا أكلمه»:</p>
+<ul>
+<li><b>ما نصرف</b> دوا ممكن يضرها.</li>
+<li><b>نكتب note</b> للدكتور بالمشكلة والحل المقترح.</li>
+<li>نسخة للمريضة ونسخة بملفاتنا.</li>
+</ul>
+<h3>If the physician refuses</h3>
+<ul>
+<li><b>Don’t continue to argue</b>. نقول للمريض شنو صار ونشوف بدائل.</li>
+<li>إذا العلاج ممكن <b>يضر</b> المريض: نعيد رسالتنا و<b>ما نصرف</b>.</li>
+<li><b>ما نخلي الدكتور يطلع بصورة شينة</b> جدام المريض حتى لو إحنا صح. <b>Stick to the facts</b>.</li>
+</ul>
+<div class="en">“Dr. Jones, I cannot in good conscience give Mrs. Brown this medication, because I believe it is harmful to her. I will not dispense it. Again, I recommend...”</div>
+</div>
+</section>
+
+</main>
+<script>
+(function(){
+  var home=document.getElementById('home'),lecs=document.querySelectorAll('.lec');
+  function show(){
+    var id=(location.hash||'').replace('#',''),found=false;
+    lecs.forEach(function(s){var on=s.id===id;s.classList.toggle('on',on);if(on)found=true;});
+    home.classList.toggle('off',found);
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show);
+  show();
+})();
+</script>
+</body>
+</html>
