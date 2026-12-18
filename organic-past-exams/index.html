@@ -111,7 +111,7 @@ function parse(){const m=location.hash.slice(1).match(/^(.+?)(?:-lesson-(\d+))?$
   const ls=[...new Set(LMAP[e.id])].sort((a,b)=>a-b);const l=ls.includes(+m[2])?+m[2]:ls[0];return {e,ls,l}}
 const SUBJ=[['org','Organic Chemistry'],['ff','Formulation Fundamentals I']];
 function home(){
-  app.innerHTML='<h1>Past Exams</h1><div class="home">'+SUBJ.map(x=>'<a href="#s-'+x[0]+'">'+x[1]+'</a>').join('')+'</div>';window.scrollTo(0,0);
+  app.innerHTML='<div class="top"><a class="back" href="/" aria-label="Home" style="text-decoration:none">←</a></div><h1>Past Exams</h1><div class="home">'+SUBJ.map(x=>'<a href="#s-'+x[0]+'">'+x[1]+'</a>').join('')+'</div>';window.scrollTo(0,0);
 }
 function subj(id){
   const sj=SUBJ.find(x=>x[0]===id);if(!sj)return home();
