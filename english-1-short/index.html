@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English 1 short notes</title>
+<meta name="claude:search" content="Very short revision notes for English 1 pharmacy lectures: the patient presentation and the journal club presentation. Tables, step lists and a summary for each lecture, with short Gulf Arabic notes, in a calm minimal layout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* layout: one narrow reading column; home is a plain list of lectures; each lecture is a stack of topic blocks */
+:root{--bg:#f5f7f6;--card:#ffffff;--ink:#1d2b2a;--mute:#5d6f6d;--line:#dbe4e2;--acc:#2c6e6b;--soft:#e4efed;--font:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1615;--card:#17201f;--ink:#e3ecea;--mute:#93a6a3;--line:#2a3836;--acc:#7cc6c0;--soft:#1e2d2b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1615;--card:#17201f;--ink:#e3ecea;--mute:#93a6a3;--line:#2a3836;--acc:#7cc6c0;--soft:#1e2d2b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.75}
+main{max-width:720px;margin:0 auto;padding:20px 16px 64px}
+b{font-weight:600;unicode-bidi:plaintext}
+.lec,.grp{display:none}.lec.on,.grp.on{display:block}#home.off{display:none}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+#home h1,.grp h1{font-size:22px;font-weight:700;margin:12px 0 20px;direction:ltr;text-align:left}
+.menu{display:flex;flex-direction:column;gap:10px;direction:ltr}
+.menu a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;color:var(--ink);text-decoration:none;font-weight:600;text-align:left}
+.menu a:hover{border-color:var(--acc);color:var(--acc)}
+</style>
+<style>
+.back{display:inline-block;font-size:26px;line-height:1;color:var(--acc);text-decoration:none;padding:6px 10px;margin:0 -10px 4px;direction:ltr}
+.lec>h1{font-size:21px;font-weight:700;margin:4px 0 18px;direction:ltr;text-align:left;text-wrap:balance}
+.blk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 14px}
+.blk>h2{font-size:16px;font-weight:700;color:var(--acc);margin:0 0 10px;direction:ltr;text-align:left;text-wrap:balance}
+.blk h3{font-size:14.5px;font-weight:700;margin:14px 0 6px;direction:ltr;text-align:left}
+.blk p{margin:0 0 8px}
+.blk ul,.blk ol{margin:0 0 8px;padding-inline-start:20px}
+.blk li{margin:0 0 4px}
+.en{direction:ltr;text-align:left;background:var(--soft);border-radius:10px;padding:9px 12px;margin:8px 0;font-size:14.5px;line-height:1.6}
+.tw{overflow-x:auto;margin:8px 0;direction:ltr}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.6}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;direction:rtl;text-align:right}
+th{background:var(--soft);font-weight:700}
+td.l,th.l{direction:ltr;text-align:left}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:8px 0}
+.nums div{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.55}
+.nums strong{display:block;font-size:20px;color:var(--acc);direction:ltr;text-align:start;font-variant-numeric:tabular-nums}
+.flow{display:flex;flex-direction:column;gap:6px;margin:8px 0;counter-reset:s}
+.flow>div{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;background:var(--soft);border-radius:10px;padding:9px 12px}
+.flow>div::before{content:counter(s);width:26px;height:26px;border-radius:50%;background:var(--acc);color:var(--card);font-weight:700;font-size:14px;display:grid;place-items:center;margin-top:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:8px 0}
+.cards>div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14.5px;line-height:1.6}
+.cards h4{margin:0 0 4px;font-size:15px;color:var(--acc);direction:ltr;text-align:left}
+.cards .tag{display:block;direction:ltr;text-align:left;font-size:13px;color:var(--mute);margin-bottom:4px}
+.note{border-inline-start:3px solid var(--acc);padding:2px 12px;margin:10px 0;color:var(--mute)}
+</style>
+<style>
+.e{display:block;direction:ltr;text-align:left}
+.a{display:block;direction:rtl;text-align:right;color:var(--mute);font-size:14.5px}
+.blk ul.bi{direction:ltr;text-align:left}
+.blk ul.bi li{margin:0 0 7px}
+.flow,.nums{direction:ltr}
+.ha{display:block;direction:rtl;text-align:left;font-weight:500;font-size:.88em;color:var(--mute)}
+.menu .ha{margin-top:2px}
+.cards .e{margin-bottom:4px}
+.nums .e{font-size:14px}
+</style>
+<style>
+.sum{background:var(--soft);border-color:var(--acc)}
+.sum ul{direction:ltr;text-align:left}
+td .a,li .a{font-size:14px}
+</style>
+<section id="home">
+<h1>English 1</h1>
+<nav class="menu">
+<a href="#patient">The Patient Presentation<span class="ha">عرض حالة المريض</span></a>
+<a href="#journal">Journal Club Presentation<span class="ha">عرض الـ Journal Club</span></a>
+</nav>
+</section>
+
+<section class="lec" id="patient">
+<a class="back" href="#" aria-label="Back">←</a>
+<h1>The Patient Presentation<span class="ha">عرض حالة المريض</span></h1>
+
+<div class="blk">
+<h2>Purpose<span class="ha">الهدف</span></h2>
+<ul class="bi">
+<li><span class="e">Give other healthcare professionals logical, complete, and accurate information about the patient.</span><span class="a">معلومات مرتبة وكاملة ودقيقة للفريق الصحي</span></li>
+<li><span class="e">Follow a fixed format, like written documentation.</span><span class="a">ترتيب ثابت يعرفه الكل</span></li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Three types<span class="ha">ثلاث أنواع</span></h2>
+<div class="tw"><table>
+<tr><th class="l">Type</th><th class="l">When</th><th class="l">Format</th></tr>
+<tr><td class="l"><span class="e">1 · New</span><span class="a">مريض جديد</span></td><td class="l"><span class="e">Admission, first consult, first clinic visit</span></td><td class="l"><span class="e">13 sections</span></td></tr>
+<tr><td class="l"><span class="e">2 · Follow-up</span><span class="a">مريض نتابعه</span></td><td class="l"><span class="e">Daily in hospital, or repeat clinic visits</span></td><td class="l"><span class="e">SOAP</span></td></tr>
+<tr><td class="l"><span class="e">3 · Other</span><span class="a">ملخص سريع للفريق</span></td><td class="l"><span class="e">Brief pharmacy issue during rounds</span></td><td class="l"><span class="e">Problem → background → solution</span></td></tr>
+</table></div>
+</div>
+
+<div class="blk">
+<h2>1 · New patient: 13 sections<span class="ha">عرض مريض جديد: الأقسام الـ 13</span></h2>
+<div class="tw"><table>
+<tr><th class="l">Section</th><th class="l">Key tip</th></tr>
+<tr><td class="l"><span class="e">CC · Chief complaint</span><span class="a">الشكوى الرئيسية</span></td><td class="l"><span class="e">Patient’s own words, or one line.</span></td></tr>
+<tr><td class="l"><span class="e">HPI · History of present illness</span><span class="a">تاريخ المرض الحالي</span></td><td class="l"><span class="e">The story in order; pertinent only; don’t jump around.</span></td></tr>
+<tr><td class="l"><span class="e">PMH · Past medical history</span><span class="a">تاريخ الأمراض السابقة</span></td><td class="l"><span class="e">Don’t repeat what is in HPI.</span></td></tr>
+<tr><td class="l"><span class="e">SH · Social history</span><span class="a">التاريخ الاجتماعي</span></td><td class="l"><span class="e">Only what affects medication therapy.</span></td></tr>
+<tr><td class="l"><span class="e">FH · Family history</span><span class="a">التاريخ العائلي</span></td><td class="l"><span class="e">Pertinent only.</span></td></tr>
+<tr><td class="l"><span class="e">PSH · Past surgical history</span><span class="a">تاريخ العمليات السابقة</span></td><td class="l"><span class="e">Pertinent surgeries.</span></td></tr>
+<tr><td class="l"><span class="e">Allergies</span><span class="a">الحساسية</span></td><td class="l"><span class="e">Drug + reaction. Intolerance ≠ allergy.</span></td></tr>
+<tr><td class="l"><span class="e">Medications</span><span class="a">الأدوية</span></td><td class="l"><span class="e">Most detailed: name, dose, frequency, OTC and herbal, PRN indication, adherence.</span><span class="a">أهم قسم للصيدلي</span></td></tr>
+<tr><td class="l"><span class="e">ROS · Review of systems</span><span class="a">مراجعة الأجهزة</span></td><td class="l"><span class="e">Pertinent positives and negatives; less detail than a physician.</span></td></tr>
+<tr><td class="l"><span class="e">PE · Physical examination</span><span class="a">الفحص السريري</span></td><td class="l"><span class="e">Pertinent only; “as documented by the physician”.</span></td></tr>
+<tr><td class="l"><span class="e">Labs / tests</span><span class="a">التحاليل</span></td><td class="l"><span class="e">Pertinent +/−, with dates, newest first, note trends.</span></td></tr>
+<tr><td class="l"><span class="e">Problem list</span><span class="a">قائمة المشاكل</span></td><td class="l"><span class="e">Most to least clinically significant.</span></td></tr>
+<tr><td class="l"><span class="e">Plan</span><span class="a">الخطة</span></td><td class="l"><span class="e">A solution for each problem + monitoring for efficacy and toxicity.</span></td></tr>
+</table></div>
+<h3>Labs: what to say<span class="ha">التحاليل: شنو نقول</span></h3>
+<div class="tw"><table>
+<tr><th class="l">Term</th><th class="l">Meaning</th></tr>
+<tr><td class="l"><span class="e">Pertinent positive</span></td><td class="l"><span class="e">Abnormal result that matters → state it.</span><span class="a">غير طبيعي ومهم</span></td></tr>
+<tr><td class="l"><span class="e">Pertinent negative</span></td><td class="l"><span class="e">Normal result that matters → state it.</span><span class="a">طبيعي ومهم</span></td></tr>
+<tr><td class="l"><span class="e">Normal, not relevant</span></td><td class="l"><span class="e">“Within normal limits.”</span><span class="a">لا تقرين كل الأرقام</span></td></tr>
+</table></div>
+</div>
+
+<div class="blk">
+<h2>2 · Follow-up: SOAP<span class="ha">عرض مريض نتابعه</span></h2>
+<div class="tw"><table>
+<tr><th class="l">SOAP</th><th class="l">Meaning</th></tr>
+<tr><td class="l"><span class="e">S · Subjective</span></td><td class="l"><span class="e">What the patient reports.</span><span class="a">اللي يقوله المريض</span></td></tr>
+<tr><td class="l"><span class="e">O · Objective</span></td><td class="l"><span class="e">Labs and tests.</span><span class="a">التحاليل والفحوصات</span></td></tr>
+<tr><td class="l"><span class="e">A · Assessment</span></td><td class="l"><span class="e">Prioritized list of issues.</span><span class="a">المشاكل بالأولوية</span></td></tr>
+<tr><td class="l"><span class="e">P · Plan</span></td><td class="l"><span class="e">Plan for each issue.</span><span class="a">الخطة</span></td></tr>
+</table></div>
+<ul class="bi">
+<li><span class="e">Must include: intro sentence (name, age, reason), changes since last encounter, last plan and progress, new plan.</span></li>
+<li><span class="e">Hospital: last 24 hours. Clinic: since last visit.</span><span class="a">المستشفى آخر يوم، العيادة من آخر زيارة</span></li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>3 · Other: to the medical team<span class="ha">ملخص سريع للفريق الطبي</span></h2>
+<div class="flow">
+<div><span><span class="e">Problem</span><span class="a">المشكلة</span></span></div>
+<div><span><span class="e">Background</span><span class="a">الخلفية</span></span></div>
+<div><span><span class="e">Solution</span><span class="a">الحل</span></span></div>
+</div>
+</div>
+
+<div class="blk sum">
+<h2>Summary<span class="ha">الخلاصة</span></h2>
+<ul>
+<li>New patient → 13 sections; medications are the most detailed.</li>
+<li>Present pertinent positives and negatives only.</li>
+<li>Follow-up → SOAP.</li>
+<li>Other → problem, background, solution.</li>
+</ul>
+</div>
+</section>
+
+<section class="lec" id="journal">
+<a class="back" href="#" aria-label="Back">←</a>
+<h1>Journal Club Presentation<span class="ha">عرض الـ Journal Club</span></h1>
+
+<div class="blk">
+<h2>What is it?<span class="ha">شنو هو؟</span></h2>
+<ul class="bi">
+<li><span class="e">A published article is critically examined and presented to peers or healthcare professionals.</span><span class="a">نقرا بحث منشور وننقده ونعرضه للفريق الصحي</span></li>
+<li><span class="e">Goals: learn to critically read an article, and know current literature.</span><span class="a">نتعلم ننقد، ونعرف الجديد</span></li>
+</ul>
+</div>
+
+<div class="blk">
+<h2>Choosing an article<span class="ha">اختيار المقال</span></h2>
+<div class="tw"><table>
+<tr><th class="l">Point</th><th class="l">Detail</th></tr>
+<tr><td class="l"><span class="e">Original research</span></td><td class="l"><span class="e">Not a review.</span><span class="a">الباحثين سووها بنفسهم</span></td></tr>
+<tr><td class="l"><span class="e">Timely</span></td><td class="l"><span class="e">Past 1–2 years.</span><span class="a">منشور قريب</span></td></tr>
+<tr><td class="l"><span class="e">Useful</span></td><td class="l"><span class="e">Answers a question about your practice or a patient.</span></td></tr>
+<tr><td class="l"><span class="e">Hot or landmark</span></td><td class="l"><span class="e">Media topic, or a big trial just published.</span></td></tr>
+<tr><td class="l"><span class="e">Respected journal</span></td><td class="l"><span class="e">Not required, but boosts validity.</span></td></tr>
+</table></div>
+<div class="en">Impact factor = citations this year to items from the previous 2 years ÷ articles published in those 2 years</div>
+<p class="a" style="display:block">كل ما انذكرت مقالات المجلة أكثر، ارتفع</p>
+</div>
+
+<div class="blk">
+<h2>7 steps<span class="ha">الخطوات السبع</span></h2>
+<div class="flow">
+<div><span><span class="e">Rationale: why this article</span><span class="a">ليش اخترتيه</span></span></div>
+<div><span><span class="e">Background: your own research, guidelines</span><span class="a">الخلفية</span></span></div>
+<div><span><span class="e">Methods and results: summarize, primary endpoint first</span><span class="a">الطريقة والنتايج</span></span></div>
+<div><span><span class="e">Conclusions: authors’ first, then yours</span><span class="a">الاستنتاجات</span></span></div>
+<div><span><span class="e">Critique</span><span class="a">النقد</span></span></div>
+<div><span><span class="e">Conclusion and summary: would it change your practice?</span><span class="a">الخلاصة</span></span></div>
+<div><span><span class="e">Questions and answers</span><span class="a">الأسئلة</span></span></div>
+</div>
+<div class="note">رايج الشخصي <b>بس من الخطوة 5</b>. الخطوات 1 لين 4 بدون رايج.</div>
+</div>
+
+<div class="blk">
+<h2>Critique<span class="ha">النقد</span></h2>
+<div class="tw"><table>
+<tr><th class="l">Section</th><th class="l">Ask</th></tr>
+<tr><td class="l"><span class="e">Design and method</span></td><td class="l"><span class="e">Type, number of subjects, criteria, randomization and blinding, validity, bias, statistics.</span><span class="a">الطريقة مضبوطة؟</span></td></tr>
+<tr><td class="l"><span class="e">Results</span></td><td class="l"><span class="e">Match the methods? Numbers add up?</span><span class="a">النتايج صحيحة؟</span></td></tr>
+<tr><td class="l"><span class="e">Discussion</span></td><td class="l"><span class="e">Limitations and strengths?</span><span class="a">الضعف والقوة</span></td></tr>
+<tr><td class="l"><span class="e">Conclusion</span></td><td class="l"><span class="e">Main question answered?</span><span class="a">جاوبوا السؤال؟</span></td></tr>
+<tr><td class="l"><span class="e">Other</span></td><td class="l"><span class="e">Fatal flaws? Editorials?</span><span class="a">أخطاء كبيرة؟</span></td></tr>
+</table></div>
+</div>
+
+<div class="blk sum">
+<h2>Summary<span class="ha">الخلاصة</span></h2>
+<ul>
+<li>Choose original, timely research.</li>
+<li>7 steps: rationale → background → methods and results → conclusions → critique → summary → Q&amp;A.</li>
+<li>No personal opinion before the critique.</li>
+<li>Practice changes only in the summary.</li>
+</ul>
+</div>
+</section>
+
+</main>
+
+<script>
+(function(){
+  var home=document.getElementById('home'),views=document.querySelectorAll('.lec,.grp');
+  function show(){
+    var id=(location.hash||'').replace('#',''),found=false;
+    views.forEach(function(v){var on=v.id===id;v.classList.toggle('on',on);if(on)found=true;});
+    home.classList.toggle('off',found);
+    window.scrollTo(0,0);
+  }
+  window.addEventListener('hashchange',show);
+  show();
+})();
+</script>
+</body>
+</html>
