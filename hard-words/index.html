@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hard Medical Words</title>
+<meta name="claude:search" content="A study page of hard medical vocabulary whose names do not hint at their meaning, grouped by body system, plus Latin prescription abbreviations. Each card shows the English term with its Arabic meaning underneath. Tap a chip to filter by system. A simple vocabulary list / flashcard-style glossary.">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#14181f;--mut:#5b6472;--line:#e3e6eb;--acc:#0f766e;--accbg:#e3f3f1}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1216;--card:#181c22;--ink:#eef1f5;--mut:#9aa4b2;--line:#272d36;--acc:#5eead4;--accbg:#12302d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.5}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+main{max-width:760px;margin:0 auto;padding:20px 14px 48px}
+h1{font-size:22px;margin:4px 0 14px;direction:ltr;text-align:left}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px;direction:ltr;position:sticky;top:0;background:var(--bg);padding-top:8px;z-index:2}
+.chips button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:14px;font-family:inherit;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}
+h2{font-size:15px;color:var(--acc);margin:22px 0 10px;direction:ltr;text-align:left}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.w{direction:ltr;text-align:left;font-weight:700;font-size:16px}
+.m{color:var(--mut);font-size:15px;margin-top:4px}
+</style>
+</head>
+<body>
+<main>
+<h1>Hard Medical Words</h1>
+<div class="chips" id="chips"></div>
+<div id="list"></div>
+</main>
+<script>
+const DATA=[
+["Skin / Hair / Nail",[
+["Abscess","خراج"],["Keloid","ندبة متضخمة"],["Hives","شرى (طفح يحك)"],["Eczema","إكزيما"],["Psoriasis","صدفية"],["Scabies","جرب"],["Chiggers","عث يسبب حكة"],["Laceration","جرح عميق متعرج"],["Lesion","آفة جلدية"],["Alopecia","تساقط الشعر"],["Dandruff","قشرة"],["Clubbing","تعجر الأصابع"],["Cuticle","الجلد عند قاعدة الظفر"]]],
+["Ear / Eye / Nose / Mouth",[
+["Tinnitus","طنين"],["Vertigo","دوار"],["Astigmatism","لابؤرية"],["Cataract","ماء أبيض"],["Glaucoma","ماء أزرق"],["Conjunctivitis","التهاب الملتحمة"],["Adenoids","لحمية"],["Halitosis","رائحة الفم"],["Rhinoplasty","تجميل الأنف"],["Ragweed","نبات يسبب حساسية"],["Canker sore","قرحة داخل الفم"],["Gingivitis","التهاب اللثة"],["Oral thrush","فطريات الفم"],["Phlegm","بلغم"],["Sputum","بلغم مع لعاب يطلع بالكحة"]]],
+["Endocrine / Blood",[
+["Addison's disease","نقص هرمونات الكظرية"],["Cushing's disease","زيادة الكورتيزول"],["Graves' disease","مناعي، غدة درقية نشطة"],["Hashimoto's disease","مناعي، غدة درقية خاملة"],["Goitre","تضخم الغدة الدرقية"],["Gangrene","غرغرينا (موت الأنسجة)"],["Lethargy","خمول شديد"],["Malaise","توعك عام"],["Pallor","شحوب"],["Mononucleosis","داء كثرة الوحيدات"],["Mumps","نكاف"]]],
+["Respiratory / Cardiovascular",[
+["Croup","خناق (كحة نباحية عند الأطفال)"],["Diphtheria","دفتيريا"],["Pertussis","سعال ديكي"],["Pleurisy","التهاب غشاء الرئة"],["Dyspnea","ضيق تنفس"],["Expectorate","يطلع البلغم"],["Febrile","فيه حرارة"],["Aneurysm","تمدد وعاء دموي"],["Angina","ذبحة صدرية"],["Claudication","ألم بالرجل من قلة الدم"],["Ischemia","نقص تروية"],["Syncope","إغماء"],["Embolism","جلطة متحركة"],["Thrombosis","تكون جلطة"]]],
+["Gastrointestinal / Hepatic",[
+["Dysphagia","صعوبة البلع"],["Flatulence","غازات"],["Diverticula","جيوب بجدار القولون"],["Hiatal hernia","فتق الحجاب الحاجز"],["Schatzki's ring","حلقة ضيقة أسفل المريء"],["Occult blood","دم خفي بالبراز"],["Ascites","استسقاء (سوائل بالبطن)"],["Cirrhosis","تليف الكبد"],["Jaundice","يرقان (صفار)"],["Varices","دوالي"],["Hemochromatosis","تراكم الحديد"],["Encephalopathy","خلل بوظائف المخ"]]],
+["Musculoskeletal / Neurologic",[
+["Ankylosing spondylitis","التهاب وتيبس الفقرات"],["Bursitis","التهاب أكياس المفصل"],["Fibromyalgia","ألم عضلي منتشر"],["Gout","نقرس"],["Lupus","ذئبة حمراء"],["Scleroderma","تصلب الجلد"],["Sjögren's syndrome","مناعي، جفاف العين والفم"],["Synovitis","التهاب غشاء المفصل"],["Atrophy","ضمور"],["Atonic","عضلة مرتخية"],["Myoclonic","نفضات عضلية"],["Gait","طريقة المشي"],["Dexterity","مهارة اليد"]]],
+["Urinary / Reproductive",[
+["Hematuria","دم بالبول"],["Nocturia","تبول بالليل"],["Nocturnal enuresis","تبول لا إرادي بالنوم"],["Pessary","جهاز يدعم المثانة أو الرحم"],["Septicemia","تسمم الدم"],["Adenomyosis","نسيج الرحم داخل جداره"],["Endometriosis","نسيج الرحم برا الرحم"],["Amenorrhea","انقطاع الدورة"],["Dysmenorrhea","دورة مؤلمة"],["Menorrhagia","نزيف دورة غزير"],["Menometrorrhagia","نزيف غزير وغير منتظم"],["Dyspareunia","ألم وقت الجماع"],["Mittelschmerz","ألم التبويض"]]],
+["Prescription Abbreviations",[
+["ac","قبل الأكل"],["pc","بعد الأكل"],["cc","مع الأكل"],["hs","وقت النوم"],["qhs","كل ليلة وقت النوم"],["qam","كل صباح"],["q","كل"],["qh","كل ساعة"],["bid","مرتين باليوم"],["tid","3 مرات باليوم"],["qid","4 مرات باليوم"],["prn","عند الحاجة"],["sos","إذا احتاج"],["stat","فوراً"],["ATC","على مدار الساعة"],["ad lib","بحرية، حسب الرغبة"],["ud / ut dict","حسب التعليمات"],["sa","حسب تقديرك"],["po","عن طريق الفم"],["npo","لا شيء عن طريق الفم"],["pr","عن طريق الشرج"],["pv","عن طريق المهبل"],["SL","تحت اللسان"],["SC / SQ","تحت الجلد"],["ID","داخل الجلد"],["IM","بالعضل"],["IV","بالوريد"],["IVPB","محلول وريدي جانبي"],["ad","الأذن اليمنى"],["as","الأذن اليسرى"],["au","كل أذن"],["od","العين اليمنى"],["os","العين اليسرى"],["ou","كل عين"],["aa","من كل واحد"],["aq","ماء"],["aq dest","ماء مقطر"],["agit","رج"],["admov","ضع"],["et","و"],["ft.","اصنع"],["gtt","قطرات"],["gr","حبة (وحدة وزن)"],["liq","محلول"],["mist","خليط"],["mitte","أرسل"],["pulv","بودرة"],["ung","مرهم"],["supp","تحميلة"],["syr","شراب"],["troche","قرص مص"],["qs","كمية كافية"],["uad","إلى حد"],["NMT","لا يزيد عن"],["NTE","لا يتجاوز"],["sig","التعليمات على الملصق"],["Rx","وصفة"],["OTC","بدون وصفة"]]]
+];
+const SHORT=["Skin","ENT","Endocrine","Resp / CV","GI / Liver","MSK / Neuro","Urinary / Repro","Rx"];
+const chips=document.getElementById('chips'),list=document.getElementById('list');
+let cur=-1;
+try{const s=localStorage.getItem('hw-tab');if(s!==null)cur=+s}catch(e){}
+function draw(){
+  chips.innerHTML='';
+  [["All",-1],...SHORT.map((s,i)=>[s,i])].forEach(([t,i])=>{
+    const b=document.createElement('button');b.textContent=t;b.setAttribute('aria-pressed',i===cur);
+    b.onclick=()=>{cur=i;try{localStorage.setItem('hw-tab',i)}catch(e){}draw();scrollTo(0,0)};chips.appendChild(b)});
+  list.innerHTML='';
+  DATA.forEach(([name,items],i)=>{
+    if(cur!==-1&&cur!==i)return;
+    const h=document.createElement('h2');h.textContent=name;list.appendChild(h);
+    const g=document.createElement('div');g.className='grid';
+    items.forEach(([w,m])=>{const c=document.createElement('div');c.className='c';
+      const a=document.createElement('div');a.className='w';a.textContent=w;
+      const d=document.createElement('div');d.className='m';d.textContent=m;
+      c.append(a,d);g.appendChild(c)});
+    list.appendChild(g)});
+}
+draw();
+addEventListener("claude:export",e=>e.detail.setRows("#list",DATA.flatMap(([s,it])=>it.map(([w,m])=>({Section:s,Word:w,Meaning:m})))));
+</script>
+</body>
+</html>
