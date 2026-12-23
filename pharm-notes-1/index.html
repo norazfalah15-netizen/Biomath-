@@ -1145,7 +1145,7 @@ var ids=[1,2,3,4,5,6,7,8,9,10],tabs=ids.map(function(i){return document.getEleme
 var sgs=[].slice.call(document.querySelectorAll('main[id^="sg"],main[id^="quiz"]'));
 function show(i,keep){sgs.forEach(function(m){m.hidden=true});tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i);panels[j].hidden=j!==i});if(!keep){window.scrollTo(0,0);tabs[i].scrollIntoView({block:'nearest',inline:'center'})}try{localStorage.setItem('ff1a-tab',i)}catch(e){}}
 tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i)})});
-var sv=0;try{var st=localStorage.getItem('ff1a-tab');if(st!==null&&+st>=0&&+st<ids.length)sv=+st}catch(e){}show(sv,true);
+var sv=2;show(sv,true);
 [].forEach.call(document.querySelectorAll('.sgo'),function(b){b.addEventListener('click',function(){var n=b.getAttribute('data-n');document.getElementById('lec'+n).hidden=true;document.getElementById('sg'+n).hidden=false;window.scrollTo(0,0)})});
 [].forEach.call(document.querySelectorAll('.pq'),function(b){b.addEventListener('click',function(){var n=b.getAttribute('data-n');document.getElementById('lec'+n).hidden=true;document.getElementById('quiz'+n).hidden=false;window.scrollTo(0,0)})});
 [].forEach.call(document.querySelectorAll('.qback'),function(b){b.addEventListener('click',function(){var n=b.getAttribute('data-n'),p='sg';if(!n){n=b.getAttribute('data-q');p='quiz'}document.getElementById(p+n).hidden=true;document.getElementById('lec'+n).hidden=false;window.scrollTo(0,0)})});
