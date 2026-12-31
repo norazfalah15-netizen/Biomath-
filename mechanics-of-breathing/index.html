@@ -165,8 +165,8 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
     <p>قانون الجريان، كل المحاضرة تدور عليه:</p>
     <div class="f">Q = <span class="fr"><span>ΔP</span><span>R</span></span></div>
     <div class="rule">
-      <div><span>P<sub>alv</sub> &lt; P<sub>atm</sub></span><span style="color:var(--lung)">Air flows in</span></div>
-      <div><span>P<sub>alv</sub> &gt; P<sub>atm</sub></span><span style="color:var(--air)">Air flows out</span></div>
+      <div><span>P<sub>alv</sub> &lt; P<sub>atm</sub></span><span>Air flows in</span></div>
+      <div><span>P<sub>alv</sub> &gt; P<sub>atm</sub></span><span>Air flows out</span></div>
       <div><span>P<sub>alv</sub> = P<sub>atm</sub></span><span>No driving force, no flow</span></div>
     </div>
     <p class="mute">الضغط الجوي
@@ -220,10 +220,10 @@ summary{cursor:pointer;font-weight:600}
         <marker id="aL" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--bad)"/></marker>
         <marker id="aB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--mute)"/></marker>
         <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker>
-        <marker id="aA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--air)"/></marker>
+        <marker id="aA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--s)"/></marker>
       </defs>
       <g id="cw">
-        <g transform="translate(160 118) scale(1.62) translate(-104 -158)"><use href="#shR" fill="var(--airsoft)" stroke="var(--bone)" stroke-width="6"/></g>
+        <g transform="translate(160 118) scale(1.62) translate(-104 -158)"><use href="#shR" stroke="var(--bone)" stroke-width="6" style="fill:color-mix(in srgb,var(--s) 18%,var(--card))"/></g>
         <g class="tug" stroke="var(--mute)" stroke-width="4" marker-end="url(#aB)"><path d="M82 160H54"/><path d="M234 130h28"/></g>
       </g>
       <g id="lg">
@@ -231,11 +231,11 @@ summary{cursor:pointer;font-weight:600}
         <g class="tug" stroke="#fff" stroke-width="4" marker-end="url(#aW)"><path d="M116 150h26"/><path d="M208 130h-26"/><path d="M168 44v22"/><path d="M150 196v-22"/></g>
         <text x="162" y="112" text-anchor="middle" font-size="15" font-weight="600" style="fill:#fff">Lung</text>
       </g>
-      <g class="hole"><rect x="78" y="98" width="16" height="14" fill="var(--card)"/><path d="M30 105h54" stroke="var(--air)" stroke-width="4" marker-end="url(#aA)"/><text x="50" y="94" text-anchor="middle" font-size="12" font-weight="600">Air</text></g>
+      <g class="hole"><rect x="78" y="98" width="16" height="14" fill="var(--card)"/><path d="M30 105h54" stroke-width="4" marker-end="url(#aA)" style="stroke:var(--s)"/><text x="50" y="94" text-anchor="middle" font-size="12" font-weight="600">Air</text></g>
     </svg>
     <div class="leg">
       <span><i style="background:var(--bone)"></i>Chest wall + parietal pleura</span>
-      <span><i style="background:var(--airsoft);border:1px solid var(--air)"></i>Pleural cavity</span>
+      <span><i style="background:color-mix(in srgb,var(--s) 18%,var(--card));border:1px solid var(--s)"></i>Pleural cavity</span>
       <span><i style="background:var(--lung)"></i>Lung + visceral pleura</span>
     </div>
     <div class="f" id="plR">P<sub>pl</sub> ≈ −3 cm H<sub>2</sub>O</div>
@@ -303,9 +303,9 @@ summary{cursor:pointer;font-weight:600}
       <span class="en">r</span> نص القطر. المهم هو
       <span class="en">r</span> لأنه مرفوع للأس 4. جربي:</p>
     <svg viewBox="0 0 320 110" role="img" aria-label="Airway tube whose radius follows the slider">
-      <rect x="0" y="5" width="320" height="100" rx="14" fill="var(--lung)"/>
-      <rect id="lumen" x="0" width="320" fill="var(--airsoft)"/>
-      <g id="pts" fill="var(--air)"></g>
+      <rect x="0" y="5" width="320" height="100" rx="14" style="fill:color-mix(in srgb,var(--s) 55%,var(--card))"/>
+      <rect id="lumen" x="0" width="320" fill="var(--card)"/>
+      <g id="pts" style="fill:var(--s)"></g>
     </svg>
     <input id="rng" type="range" min="40" max="100" step="5" value="100" aria-label="Airway radius">
     <div class="read">
@@ -317,11 +317,11 @@ summary{cursor:pointer;font-weight:600}
   <p>شنو يغيّر
     <span class="en">r</span>؟</p>
   <div class="two">
-    <div class="card" style="border-top:5px solid var(--ok)"><h3>Wider ↑r</h3>
+    <div class="card" style="border-top:5px solid var(--s)"><h3>Wider ↑r</h3>
       <p>Inspiration<span>lung expands, airways open</span></p>
       <p>Sympathetic (adrenergic)<span>β2 receptors: smooth muscle relaxes, less mucus</span></p>
       <div class="chain"><span>↑r</span><i>→</i><span>↓Raw</span><i>→</i><span>↑Q</span></div></div>
-    <div class="card" style="border-top:5px solid var(--bad)"><h3>Narrower ↓r</h3>
+    <div class="card" style="border-top:5px solid var(--s)"><h3>Narrower ↓r</h3>
       <p>Expiration<span>lung shrinks</span></p>
       <p>Parasympathetic (cholinergic)<span>M3 receptors: smooth muscle constricts, more mucus</span></p>
       <p>Local irritants, allergens<span>histamine, thromboxane A2, prostaglandin F2, leukotrienes (LTB4, LTC4, LTD4)</span></p>
@@ -374,9 +374,9 @@ summary{cursor:pointer;font-weight:600}
       <g id="tk"></g>
       <text x="178" y="234" text-anchor="middle">Translung pressure (cm H2O)</text>
       <text x="14" y="110" text-anchor="middle" transform="rotate(-90 14 110)">Vital capacity (L)</text>
-      <path data-k="e" style="--c:var(--bad)" d="M50 200Q70 70 144 42"/>
-      <path data-k="n" style="--c:var(--ok)" class="on" d="M50 200Q110 80 256 60"/>
-      <path data-k="f" style="--c:var(--air)" d="M56 200Q150 120 300 115"/>
+      <path data-k="e" style="--c:var(--s)" d="M50 200Q70 70 144 42"/>
+      <path data-k="n" style="--c:var(--s)" class="on" d="M50 200Q110 80 256 60"/>
+      <path data-k="f" style="--c:var(--s)" d="M56 200Q150 120 300 115"/>
     </svg>
     <div class="btns" id="cvB">
       <button class="btn" data-k="e" aria-pressed="false">Emphysema</button>
@@ -409,17 +409,18 @@ summary{cursor:pointer;font-weight:600}
     </div>
     <svg id="al" class="yes" viewBox="0 0 240 200" role="img" aria-label="Alveolus that collapses without surfactant and stays open with it">
       <g id="alv">
-        <circle cx="120" cy="100" r="74" fill="var(--airsoft)" stroke="var(--air)" stroke-width="14"/>
-        <g id="pull" stroke="var(--bad)" stroke-width="4" marker-end="url(#aL)"></g>
+        <circle cx="120" cy="100" r="74" stroke-width="14" style="fill:var(--card);stroke:color-mix(in srgb,var(--s) 40%,var(--card))"/>
+        <defs><marker id="aS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--s)"/></marker></defs>
+        <g id="pull" stroke-width="4" marker-end="url(#aS)" style="stroke:var(--s)"></g>
         <g id="mol"></g>
         <text x="120" y="105" text-anchor="middle" font-size="14" font-weight="600">Air</text>
       </g>
     </svg>
     <div class="f" id="alT" style="font-size:18px">Open</div>
     <div class="leg">
-      <span><i style="background:var(--air)"></i>Water</span>
-      <span><i style="background:var(--warm);border-radius:50%"></i>Head: protein, hydrophilic, in water</span>
-      <span><i style="background:var(--warm);height:3px;vertical-align:4px"></i>Tail: lipid, hydrophobic, faces air</span>
+      <span><i style="background:color-mix(in srgb,var(--s) 40%,var(--card))"></i>Water</span>
+      <span><i style="background:var(--s);border-radius:50%"></i>Head: protein, hydrophilic, in water</span>
+      <span><i style="background:var(--s);height:3px;vertical-align:4px"></i>Tail: lipid, hydrophobic, faces air</span>
     </div>
   </div>
   <div class="card three">
@@ -493,7 +494,7 @@ for(let i=0;i<7;i++){const y=104+i*18,x=74-i*5;
   mk('path',{d:`M155 ${y+8}C130 ${y-8} ${x+14} ${y-8} ${x} ${y+14}`},$('#ribs'));
   mk('path',{d:`M165 ${y+8}C190 ${y-8} ${306-x} ${y-8} ${320-x} ${y+14}`},$('#ribs'))}
 mk('path',{d:'M160 108V222','stroke-width':9},$('#ribs'));
-function renderSteps(m){stepsEl.innerHTML='';stepsEl.style.setProperty('--c',m==='out'?'var(--air)':'var(--lung)');
+function renderSteps(m){stepsEl.innerHTML='';stepsEl.style.setProperty('--c','var(--s)');
   STEPS[m].forEach((t,i)=>{const li=document.createElement('li');li.textContent=(i+1)+'  '+t;stepsEl.appendChild(li)})}
 function start(m){B.mode=m;B.prog=reduce?1:0;renderSteps(m);
   $('#bIn').setAttribute('aria-pressed',!B.auto&&m==='in');$('#bOut').setAttribute('aria-pressed',!B.auto&&m==='out')}
@@ -513,8 +514,8 @@ function drawBreath(dt){
   dots.forEach((d,i)=>{d.setAttribute('cy',20+frac(i/4+B.off)*66);d.setAttribute('opacity',Math.min(1,Math.abs(palv)*1.6))});
   $('#rAlv').textContent=sign(palv);$('#rPl').textContent='−'+Math.abs(ppl).toFixed(1);
   const f=$('#flow');
-  if(palv<-0.05){f.textContent='↓ Air flows in';f.style.color='var(--lung)'}
-  else if(palv>0.05){f.textContent='↑ Air flows out';f.style.color='var(--air)'}
+  if(palv<-0.05){f.textContent='↓ Air flows in';f.style.color='var(--s)'}
+  else if(palv>0.05){f.textContent='↑ Air flows out';f.style.color='var(--s)'}
   else{f.textContent='No air flow';f.style.color='var(--mute)'}
   [...stepsEl.children].forEach((li,i)=>li.classList.toggle('lit',m&&(p>=1||p*6>i)));
 }
@@ -557,14 +558,14 @@ $$('#cvB button').forEach(b=>b.onclick=()=>setCv(b.dataset.k));setCv('n');
 
 /* surfactant */
 for(let i=0;i<14;i++){const a=i/14*Math.PI*2,c=Math.cos(a),s=Math.sin(a);
-  mk('line',{x1:120+c*66,y1:100+s*66,x2:120+c*50,y2:100+s*50,stroke:'var(--warm)','stroke-width':3,'stroke-linecap':'round'},$('#mol'));
-  mk('circle',{cx:120+c*72,cy:100+s*72,r:5,fill:'var(--warm)'},$('#mol'))}
+  mk('line',{x1:120+c*66,y1:100+s*66,x2:120+c*50,y2:100+s*50,style:'stroke:var(--s)','stroke-width':3,'stroke-linecap':'round'},$('#mol'));
+  mk('circle',{cx:120+c*72,cy:100+s*72,r:5,style:'fill:var(--s)'},$('#mol'))}
 for(let i=0;i<6;i++){const a=i/6*Math.PI*2+0.5,c=Math.cos(a),s=Math.sin(a);
   mk('path',{d:`M${120+c*62} ${100+s*62}L${120+c*36} ${100+s*36}`},$('#pull'))}
 $$('#alB button').forEach(b=>b.onclick=()=>{const s=b.dataset.s;$('#al').setAttribute('class',s);
   $$('#alB button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   $('#alT').textContent=s==='yes'?'Open':'High surface tension → Collapsed';
-  $('#alT').style.color=s==='yes'?'var(--air)':'var(--bad)'});
+  $('#alT').style.color='var(--s)'});
 
 let last=performance.now();
 function loop(t){const dt=Math.min(60,t-last);last=t;drawBreath(dt);if(!reduce)drawTube(dt);requestAnimationFrame(loop)}
