@@ -14,7 +14,7 @@
 :root[data-theme="dark"]{color-scheme:dark;--bg:#0e1722;--card:#172331;--ink:#e9f0f7;--mute:#9db1c6;--line:#2a3b4e;--lung:#f287a3;--lungsoft:#3a2230;--air:#5fadf2;--airsoft:#1b3149;--bone:#8d7f69;--ok:#3ec28d;--bad:#f0778b;--warm:#f3b552}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg) radial-gradient(color-mix(in srgb,var(--air) 16%,transparent) 1.5px,transparent 1.7px) 0 0/22px 22px;color:var(--ink);font:400 16px/1.75 var(--body)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--body)}
 .wrap{max-width:720px;margin:0 auto;padding:18px 10px 56px;display:flex;flex-direction:column;gap:22px}
 section{scroll-margin-top:60px;display:flex;flex-direction:column;gap:12px;border:2.5px solid var(--s);border-radius:26px;overflow:hidden;padding:0 10px 16px;box-shadow:0 7px 0 var(--s);background:color-mix(in srgb,var(--s) 9%,var(--card))}
 .wrap>section:nth-of-type(6n+1),nav a:nth-child(6n+1){--s:#ef5d78}.wrap>section:nth-of-type(6n+2),nav a:nth-child(6n+2){--s:#3b86ee}.wrap>section:nth-of-type(6n+3),nav a:nth-child(6n+3){--s:#12a87a}.wrap>section:nth-of-type(6n+4),nav a:nth-child(6n+4){--s:#ee8420}.wrap>section:nth-of-type(6n+5),nav a:nth-child(6n+5){--s:#8767ee}.wrap>section:nth-of-type(6n),nav a:nth-child(6n){--s:#0fa3b5}
@@ -40,13 +40,11 @@ svg{display:block;width:100%;height:auto;max-width:420px;margin:0 auto}svg text{
 <body>
 
 <style>
-header{position:relative;overflow:hidden;padding:26px 16px 24px;text-align:center;background:linear-gradient(135deg,#ffd6e0,#d6eaff 50%,#d4f5e6)}
-header h1{position:relative;font:800 42px/1.15 var(--disp);margin:0;color:#15263b}
-header .en{position:relative;color:#41556f;font-size:17px}
+header{position:relative;overflow:hidden;padding:26px 16px 24px;text-align:center}
+header h1{position:relative;font:800 42px/1.15 var(--disp);margin:0}
+header .en{position:relative;color:var(--mute);font-size:17px}
 header svg{position:relative;width:96px;margin:0 auto 4px;animation:puff 4s ease-in-out infinite}
 @keyframes puff{0%,100%{transform:scale(.9)}50%{transform:scale(1.08)}}
-.bb{position:absolute;border-radius:50%;background:rgb(255 255 255/.6);animation:fl 6s ease-in-out infinite alternate}
-@keyframes fl{to{transform:translateY(-22px)}}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav div{direction:ltr;max-width:720px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:10px 16px}
 nav a::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--s);margin-right:6px}
@@ -56,7 +54,6 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
 .big span b{color:var(--air)}.big .on{background:var(--air);border-color:var(--air);color:#fff}.big .on b{color:#fff}
 </style>
 <header>
-  <span class="bb" style="width:70px;height:70px;left:6%;top:18%"></span><span class="bb" style="width:34px;height:34px;left:24%;top:64%;animation-delay:-2s"></span><span class="bb" style="width:52px;height:52px;right:8%;top:50%;animation-delay:-3s"></span><span class="bb" style="width:24px;height:24px;right:26%;top:14%;animation-delay:-1s"></span><span class="bb" style="width:18px;height:18px;left:46%;top:8%;animation-delay:-4s"></span>
   <svg viewBox="56 84 208 146" aria-hidden="true"><use href="#shR" fill="url(#lgG)" stroke="#b83f63" stroke-width="2"/><use href="#shL" fill="url(#lgG)" stroke="#b83f63" stroke-width="2"/><path d="M160 84v18C158 112 146 118 134 126M160 102C162 112 174 118 186 126" stroke="#3b86ee" stroke-width="8" stroke-linecap="round" fill="none"/></svg>
   <h1>ميكانيكا التنفس</h1>
   <span class="en">Mechanics of breathing</span>
