@@ -15,10 +15,11 @@
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--body)}
-.wrap{max-width:720px;margin:0 auto;padding:0 16px 56px;display:flex;flex-direction:column;gap:18px}
-section{scroll-margin-top:64px;display:flex;flex-direction:column;gap:12px}
-h2{font:800 26px/1.3 var(--disp);margin:18px 0 0;text-wrap:balance}
-h2 .en{display:block;text-align:right;font:600 14px/1.4 var(--body);color:var(--mute)}
+.wrap{max-width:720px;margin:0 auto;padding:18px 10px 56px;display:flex;flex-direction:column;gap:22px}
+section{scroll-margin-top:60px;display:flex;flex-direction:column;gap:12px;border:2px solid var(--ink);border-radius:22px;overflow:hidden;padding:0 10px 14px}
+.sh{direction:ltr;display:flex;align-items:center;gap:10px;margin:0 -10px;padding:10px 14px;background:var(--ink);color:var(--bg)}
+.sh b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--air);color:#fff;display:grid;place-items:center;font:800 17px var(--disp)}
+h2{font:600 19px/1.3 var(--body);margin:0;text-wrap:balance}.lead{font:800 23px/1.35 var(--disp);text-wrap:balance}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
 .en{direction:ltr;unicode-bidi:isolate;display:inline-block;font-weight:600}
 .f{direction:ltr;text-align:center;font:600 22px/1.4 var(--body);color:var(--air);margin:4px 0;font-variant-numeric:tabular-nums}
@@ -69,7 +70,7 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
 #pic td{text-align:right;direction:rtl}#pic td:first-child{text-align:left;direction:ltr;white-space:nowrap}#pic td a{color:var(--air);text-decoration:none}
 </style>
 <section id="pic">
-  <h2 style="direction:ltr;text-align:right">The lecture in one picture</h2>
+  <header class="sh"><h2>The lecture in one picture</h2></header>
   <p>المحاضرة كلها تجاوب سؤال واحد: شلون الهوا يدخل ويطلع من الـ <span class="en">lungs</span>؟</p>
   <p>الهوا ما يتحرك إلا إذا في فرق ضغط.</p>
   <p>وكثر ما يتحرك يعتمد على الـ <span class="en">resistance</span></p>
@@ -94,10 +95,7 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
     <tr><td><a href="#comp">Compliance</a></td><td>سهولة تمدد الـ <span class="en">lung</span></td></tr>
     <tr><td><a href="#surf">Surfactant</a></td><td>يخلي الـ <span class="en">alveoli</span> مفتوحة</td></tr>
   </table></div>
-</section>
-
-<section>
-  <p class="mute" style="margin-top:14px">رحلة الغاز 5 محطات، ومحاضرتنا عن أول وحدة بس:</p>
+  <p class="mute">رحلة الغاز 5 محطات، ومحاضرتنا عن أول وحدة بس:</p>
   <div class="card st">
     <div style="background:var(--airsoft)"><b>1 Ventilation</b><span>movement of gas into and out of the lungs</span></div>
     <div><b>2 Alveolar gas exchange</b><span>O<sub>2</sub> from alveoli to blood, CO<sub>2</sub> from blood to alveoli</span></div>
@@ -120,7 +118,8 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
 .rule div{display:flex;justify-content:space-between;gap:10px;background:var(--bg);border-radius:12px;padding:6px 12px;font-weight:600;font-size:14px}
 </style>
 <section id="breath">
-  <h2>الهوا يمشي ورا الضغط<span class="en">Breathing cycle</span></h2>
+  <header class="sh"><b>1</b><h2>Breathing cycle</h2></header>
+  <p class="lead">الهوا يمشي ورا الضغط</p>
   <p>الهوا دايم يروح من الضغط العالي للواطي. الرئة ما تسحب الهوا، هي بس تغيّر حجمها فيتغيّر ضغطها.</p>
   <div class="card" style="display:grid;gap:12px">
     <div class="btns">
@@ -178,7 +177,8 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
 .mg ul{margin:0;padding-left:18px;font-size:14px;font-weight:600}.mg li span{display:block;font-weight:400;color:var(--mute)}
 </style>
 <section id="muscles">
-  <h2>منو يشتغل؟<span class="en">Inspiratory and expiratory muscles</span></h2>
+  <header class="sh"><b>2</b><h2>Inspiratory and expiratory muscles</h2></header>
+  <p class="lead">منو يشتغل؟</p>
   <p>الشهيق دايم يبي عضلات. الزفير الهادي ما يبي ولا عضلة، بس ارتداد.</p>
   <div class="mg">
     <div class="card" style="--c:var(--lung)"><h3>Inspiration: quiet + forceful<small>Principal muscles</small></h3>
@@ -205,7 +205,8 @@ details{border:1.5px dashed var(--line);border-radius:14px;padding:10px 14px}
 summary{cursor:pointer;font-weight:600}
 </style>
 <section id="pleura">
-  <h2>ليش الضغط حول الرئة سالب؟<span class="en">Pleura and intrapleural pressure</span></h2>
+  <header class="sh"><b>3</b><h2>Pleura and intrapleural pressure</h2></header>
+  <p class="lead">ليش الضغط حول الرئة سالب؟</p>
   <p>شد حبل: الرئة تبي تصغر، والصدر يبي يكبر. قوتين متساويتين ومتعاكستين، والفراغ اللي بينهم ينشد فيصير ضغطه أقل من الجو.</p>
   <div class="card" style="display:grid;gap:12px">
     <svg id="pl" viewBox="0 0 320 240" role="img" aria-label="Lung recoil inward against chest wall recoil outward">
@@ -286,7 +287,8 @@ summary{cursor:pointer;font-weight:600}
 .quiz .ok{background:var(--ok);border-color:var(--ok);color:#fff}.quiz .no{background:var(--bad);border-color:var(--bad);color:#fff}
 </style>
 <section id="raw">
-  <h2>المجرى إذا ضاق شوي، المقاومة تطير<span class="en">Airway resistance (Raw)</span></h2>
+  <header class="sh"><b>4</b><h2>Airway resistance (Raw)</h2></header>
+  <p class="lead">المجرى إذا ضاق شوي، المقاومة تطير</p>
   <div class="card" style="display:grid;gap:10px">
     <p><span class="en">Poiseuille's law</span></p>
     <div class="f">Raw = <span class="fr"><span>8ηl</span><span>πr<sup>4</sup></span></span></div>
@@ -350,7 +352,8 @@ summary{cursor:pointer;font-weight:600}
 .three div{background:var(--bg);border-radius:12px;padding:8px 12px}
 </style>
 <section id="comp">
-  <h2>الرئة مثل البالون<span class="en">Elastic properties and lung compliance</span></h2>
+  <header class="sh"><b>5</b><h2>Elastic properties and lung compliance</h2></header>
+  <p class="lead">الرئة مثل البالون</p>
   <div class="card three">
     <div><span class="en">Compliance / distensibility</span><p class="mute">شكثر سهل تنفخينها.</p></div>
     <div><span class="en">Stiffness</span><p class="mute">عكسها، مقاومة النفخ.</p></div>
@@ -388,7 +391,8 @@ summary{cursor:pointer;font-weight:600}
 .fn b{color:var(--air);margin-right:6px}
 </style>
 <section id="surf">
-  <h2>منقذ الحويصلات<span class="en">Surface tension and pulmonary surfactant</span></h2>
+  <header class="sh"><b>6</b><h2>Surface tension and pulmonary surfactant</h2></header>
+  <p class="lead">منقذ الحويصلات</p>
   <p>الحويصلة مبطنة بطبقة ماي. جزيئات الماي تسحب بعض، وهالسحب اسمه
     <span class="en">surface tension</span>
     ويحاول يسكّر الحويصلة. كل ما كانت أصغر، الجزيئات أقرب والسحب أقوى.</p>
@@ -444,7 +448,7 @@ th{color:var(--mute);font-weight:600}td:first-child{font-weight:600}
 .fs>span{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 14px;font-weight:600;color:var(--air)}
 </style>
 <section id="sum">
-  <h2>الخلاصة بنظرة<span class="en">Summary</span></h2>
+  <header class="sh"><h2>Summary</h2></header>
   <div class="fs"><span>Q = <span class="fr"><span>ΔP</span><span>R</span></span></span><span>Raw = <span class="fr"><span>8ηl</span><span>πr<sup>4</sup></span></span></span><span>C<sub>L</sub> = <span class="fr"><span>ΔV</span><span>ΔP</span></span></span></div>
   <div class="card tb"><table>
     <tr><th></th><th>Obstructive</th><th>Restrictive</th></tr>
