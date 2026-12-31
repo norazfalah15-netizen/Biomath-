@@ -17,7 +17,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--body)}
 .wrap{max-width:720px;margin:0 auto;padding:18px 10px 56px;display:flex;flex-direction:column;gap:22px}
 section{scroll-margin-top:60px;display:flex;flex-direction:column;gap:12px;border:2.5px solid var(--s);border-radius:26px;overflow:hidden;padding:0 10px 16px;box-shadow:0 7px 0 var(--s);background:color-mix(in srgb,var(--s) 9%,var(--card))}
-.wrap>section:nth-of-type(6n+1),nav a:nth-child(6n+1){--s:#ef5d78}.wrap>section:nth-of-type(6n+2),nav a:nth-child(6n+2){--s:#3b86ee}.wrap>section:nth-of-type(6n+3),nav a:nth-child(6n+3){--s:#12a87a}.wrap>section:nth-of-type(6n+4),nav a:nth-child(6n+4){--s:#ee8420}.wrap>section:nth-of-type(6n+5),nav a:nth-child(6n+5){--s:#8767ee}.wrap>section:nth-of-type(6n),nav a:nth-child(6n){--s:#0fa3b5}
+.k0{--s:#ef5d78}.k1{--s:#3b86ee}.k2{--s:#12a87a}.k3{--s:#ee8420}.k4{--s:#8767ee}.k5{--s:#0fa3b5}.k6{--s:#d9539f}.ks{--s:#44597a}
 .sh{direction:ltr;display:flex;align-items:center;gap:10px;margin:0 -10px;padding:11px 14px;background:var(--s);color:#fff}
 .sh i{margin-left:auto;font-style:normal;font-size:24px;animation:wig 3.2s ease-in-out infinite}@keyframes wig{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg) scale(1.12)}}
 .sh b{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;color:var(--s);display:grid;place-items:center;font:800 18px var(--disp)}
@@ -59,7 +59,7 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
   <span class="en">Mechanics of breathing</span>
 </header>
 <nav><div>
-  <a href="#pic">Overview</a><a href="#breath">Breathing cycle</a><a href="#muscles">Muscles</a><a href="#pleura">Pleura</a><a href="#raw">Resistance</a><a href="#comp">Compliance</a><a href="#surf">Surfactant</a><a href="#sum">Summary</a>
+  <a href="#pic" class="k0">Overview</a><a href="#breath" class="k1">Breathing cycle</a><a href="#muscles" class="k2">Muscles</a><a href="#pleura" class="k3">Pleura</a><a href="#raw" class="k4">Resistance</a><a href="#comp" class="k5">Compliance</a><a href="#surf" class="k6">Surfactant</a><a href="#sum" class="ks">Summary</a>
 </div></nav>
 
 <div class="wrap">
@@ -75,7 +75,7 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
 .map .a{color:var(--mute);line-height:1;font-size:13px}
 #pic td{text-align:right;direction:rtl}#pic td:first-child{text-align:left;direction:ltr;white-space:nowrap}#pic td a{color:var(--s);text-decoration:none}
 </style>
-<section id="pic">
+<section id="pic" class="k0">
   <header class="sh"><h2>The lecture in one picture</h2><i>🗺️</i></header>
   <p>المحاضرة كلها تجاوب سؤال واحد: شلون الهوا يدخل ويطلع من الـ <span class="en">lungs</span>؟</p>
   <p>الهوا ما يتحرك إلا إذا في فرق ضغط.</p>
@@ -123,7 +123,7 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
 .rule{display:grid;gap:6px;direction:ltr}
 .rule div{display:flex;justify-content:space-between;gap:10px;background:var(--bg);border-radius:12px;padding:6px 12px;font-weight:600;font-size:14px}
 </style>
-<section id="breath">
+<section id="breath" class="k1">
   <header class="sh"><b>1</b><h2>Breathing cycle</h2><i>🌬️</i></header>
   <p class="lead"><span>الهوا يمشي ورا الضغط</span></p>
   <p>الهوا دايم يروح من الضغط العالي للواطي. الرئة ما تسحب الهوا، هي بس تغيّر حجمها فيتغيّر ضغطها.</p>
@@ -182,7 +182,7 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
 .mg h3{margin:0;font:600 15px var(--body)}.mg h3 small{display:block;color:var(--mute);font-weight:500}
 .mg ul{margin:0;padding-left:18px;font-size:14px;font-weight:600}.mg li span{display:block;font-weight:400;color:var(--mute)}
 </style>
-<section id="muscles">
+<section id="muscles" class="k2">
   <header class="sh"><b>2</b><h2>Inspiratory and expiratory muscles</h2><i>💪</i></header>
   <p class="lead"><span>منو يشتغل؟</span></p>
   <p>الشهيق دايم يبي عضلات. الزفير الهادي ما يبي ولا عضلة، بس ارتداد.</p>
@@ -211,7 +211,7 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
 details{border:1.5px dashed var(--line);border-radius:14px;padding:10px 14px}
 summary{cursor:pointer;font-weight:600}
 </style>
-<section id="pleura">
+<section id="pleura" class="k3">
   <header class="sh"><b>3</b><h2>Pleura and intrapleural pressure</h2><i>🫁</i></header>
   <p class="lead"><span>ليش الضغط حول الرئة سالب؟</span></p>
   <p>شد حبل: الرئة تبي تصغر، والصدر يبي يكبر. قوتين متساويتين ومتعاكستين، والفراغ اللي بينهم ينشد فيصير ضغطه أقل من الجو.</p>
@@ -322,7 +322,7 @@ summary{cursor:pointer;font-weight:600}
 .quiz button{text-align:left;font:600 15px var(--body);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer}
 .quiz .ok{background:var(--ok);border-color:var(--ok);color:#fff}.quiz .no{background:var(--bad);border-color:var(--bad);color:#fff}
 </style>
-<section id="raw">
+<section id="raw" class="k4">
   <header class="sh"><b>4</b><h2>Airway resistance (Raw)</h2><i>🚧</i></header>
   <p class="lead"><span>المجرى إذا ضاق شوي، المقاومة تطير</span></p>
   <div class="card" style="display:grid;gap:10px">
@@ -387,7 +387,7 @@ summary{cursor:pointer;font-weight:600}
 .three{display:grid;gap:8px}
 .three div{background:var(--bg);border-radius:12px;padding:8px 12px}
 </style>
-<section id="comp">
+<section id="comp" class="k5">
   <header class="sh"><b>5</b><h2>Elastic properties and lung compliance</h2><i>🎈</i></header>
   <p class="lead"><span>الرئة مثل البالون</span></p>
   <div class="card three">
@@ -426,7 +426,7 @@ summary{cursor:pointer;font-weight:600}
 .fn div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-weight:600;font-size:14px}
 .fn b{color:var(--s);margin-right:6px}
 </style>
-<section id="surf">
+<section id="surf" class="k6">
   <header class="sh"><b>6</b><h2>Surface tension and pulmonary surfactant</h2><i>🫧</i></header>
   <p class="lead"><span>منقذ الحويصلات</span></p>
   <p>الحويصلة مبطنة بطبقة ماي. جزيئات الماي تسحب بعض، وهالسحب اسمه
@@ -484,7 +484,7 @@ th{color:var(--mute);font-weight:600}td:first-child{font-weight:600}
 .fs{direction:ltr;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .fs>span{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 14px;font-weight:600;color:var(--s)}
 </style>
-<section id="sum">
+<section id="sum" class="ks">
   <header class="sh"><h2>Summary</h2><i>⭐</i></header>
   <div class="fs"><span>Q = <span class="fr"><span>ΔP</span><span>R</span></span></span><span>Raw = <span class="fr"><span>8ηl</span><span>πr<sup>4</sup></span></span></span><span>C<sub>L</sub> = <span class="fr"><span>ΔV</span><span>ΔP</span></span></span></div>
   <div class="card tb"><table>
