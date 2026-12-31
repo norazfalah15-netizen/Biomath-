@@ -19,7 +19,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 var(--bod
 section{scroll-margin-top:60px;display:flex;flex-direction:column;gap:12px;border:2.5px solid var(--s);border-radius:26px;overflow:hidden;padding:0 10px 16px;box-shadow:0 7px 0 var(--s);background:color-mix(in srgb,var(--s) 9%,var(--card))}
 .k0{--s:#ef5d78}.k1{--s:#3b86ee}.k2{--s:#12a87a}.k3{--s:#ee8420}.k4{--s:#8767ee}.k5{--s:#0fa3b5}.k6{--s:#d9539f}.k7{--s:#7c9a1e}.k8{--s:#a9683a}.k9{--s:#4b57d1}.k10{--s:#c79a10}.k11{--s:#2aa3dc}.k12{--s:#c2384f}.ks{--s:#44597a}
 .sh{direction:ltr;display:flex;align-items:center;gap:10px;margin:0 -10px;padding:11px 14px;background:var(--s);color:#fff}
-.sh i{margin-left:auto;font-style:normal;font-size:24px;animation:wig 3.2s ease-in-out infinite}@keyframes wig{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg) scale(1.12)}}
+.sh i{margin-left:auto;font-style:normal;font-size:24px}
 .sh b{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;color:var(--s);display:grid;place-items:center;font:800 18px var(--disp)}
 h2{font:600 19px/1.3 var(--body);margin:0;text-wrap:balance}.lead{font:800 23px/1.5 var(--disp);text-wrap:balance}.lead span{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--s) 32%,transparent) 62%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 4px}
 .card{background:var(--card);border-radius:20px;padding:16px;box-shadow:0 3px 12px rgb(20 40 80/.08)}
@@ -34,10 +34,6 @@ svg{display:block;width:100%;height:auto;max-width:420px;margin:0 auto}svg text{
 .chain{direction:ltr;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;font-weight:600;font-size:14px}
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25}.fr span:first-child{border-bottom:2px solid currentColor;padding:0 6px}.fr span{padding:0 6px}
 .st{direction:ltr;display:grid;gap:6px}.st div{background:var(--bg);border-radius:12px;padding:6px 12px;font-size:14px}.st b{display:block}.st span{color:var(--mute)}
-.chain:has(i) span,.map .col .n,.map .bot .n{animation:seq 4.8s ease-in-out infinite}
-.chain:has(i) span:nth-child(3),.map .n:nth-child(4){animation-delay:.9s}.chain:has(i) span:nth-child(5),.map .n:nth-child(6){animation-delay:1.8s}.chain:has(i) span:nth-child(7),.map .n:nth-child(8){animation-delay:2.7s}
-@keyframes seq{0%,14%{box-shadow:0 0 0 2.5px var(--s);transform:scale(1.05)}22%,100%{box-shadow:0 0 0 0 transparent;transform:none}}
-.card.pre{transform:translateY(22px) scale(.97)}.card{transition:transform .6s cubic-bezier(.2,.8,.3,1.2)}
 .chain span{background:var(--bg);border-radius:10px;padding:4px 10px}.chain i{font-style:normal;color:var(--mute)}
 </style>
 </head>
@@ -684,8 +680,6 @@ $$('#alB button').forEach(b=>b.onclick=()=>{const s=b.dataset.s;$('#al').setAttr
 let last=performance.now();
 function loop(t){const dt=Math.min(60,t-last);last=t;drawBreath(dt);if(!reduce)drawTube(dt);drawMs(dt);drawCv(dt);requestAnimationFrame(loop)}
 drawTube(0);requestAnimationFrame(loop);
-if(!reduce&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-  $$('.card').forEach(c=>{if(c.getBoundingClientRect().top>innerHeight){c.classList.add('pre');io.observe(c)}})}
 })();
 </script>
 </body>
