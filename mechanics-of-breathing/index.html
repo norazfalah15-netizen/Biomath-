@@ -34,6 +34,10 @@ svg{display:block;width:100%;height:auto;max-width:420px;margin:0 auto}svg text{
 .chain{direction:ltr;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;font-weight:600;font-size:14px}
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25}.fr span:first-child{border-bottom:2px solid currentColor;padding:0 6px}.fr span{padding:0 6px}
 .st{direction:ltr;display:grid;gap:6px}.st div{background:var(--bg);border-radius:12px;padding:6px 12px;font-size:14px}.st b{display:block}.st span{color:var(--mute)}
+.chain:has(i) span,.map .col .n,.map .bot .n{animation:seq 4.8s ease-in-out infinite}
+.chain:has(i) span:nth-child(3),.map .n:nth-child(4){animation-delay:.9s}.chain:has(i) span:nth-child(5),.map .n:nth-child(6){animation-delay:1.8s}.chain:has(i) span:nth-child(7),.map .n:nth-child(8){animation-delay:2.7s}
+@keyframes seq{0%,14%{box-shadow:0 0 0 2.5px var(--s);transform:scale(1.05)}22%,100%{box-shadow:0 0 0 0 transparent;transform:none}}
+.card.pre{transform:translateY(22px) scale(.97)}.card{transition:transform .6s cubic-bezier(.2,.8,.3,1.2)}
 .chain span{background:var(--bg);border-radius:10px;padding:4px 10px}.chain i{font-style:normal;color:var(--mute)}
 </style>
 </head>
@@ -178,7 +182,10 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
 <style>
 .mg{display:grid;grid-template-columns:1fr 1fr;gap:10px;direction:ltr}
 @media(max-width:460px){.mg{grid-template-columns:1fr}}
-.mg .card{display:grid;gap:6px;align-content:start;border-top:5px solid var(--s)}
+.mg .card{cursor:pointer;display:grid;gap:6px;align-content:start;border-top:5px solid var(--s)}
+.mg .card.on{outline:3.5px solid var(--s);outline-offset:-1px}
+#ms .mu{fill:none;stroke:#e6d2b6;transition:stroke .25s,fill .25s}#ms .mu.on{stroke:var(--s)}#ms .muf{fill:#e6d2b6;stroke:none}#ms .muf.on{fill:var(--s);stroke:none}
+#msT{direction:ltr;text-align:center;font:800 20px var(--disp);color:var(--s)}#msL2{direction:ltr;text-align:center;font-size:14px;font-weight:600;min-height:44px}
 .mg h3{margin:0;font:600 15px var(--body)}.mg h3 small{display:block;color:var(--mute);font-weight:500}
 .mg ul{margin:0;padding-left:18px;font-size:14px;font-weight:600}.mg li span{display:block;font-weight:400;color:var(--mute)}
 </style>
@@ -186,14 +193,29 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
   <header class="sh"><b>2</b><h2>Inspiratory and expiratory muscles</h2><i>💪</i></header>
   <p class="lead"><span>منو يشتغل؟</span></p>
   <p>الشهيق دايم يبي عضلات. الزفير الهادي ما يبي ولا عضلة، بس ارتداد.</p>
+  <div class="card" style="display:grid;gap:8px">
+    <div id="msT">Quiet inspiration</div>
+    <svg id="ms" viewBox="0 0 320 304" role="img" aria-label="Rib cage showing which breathing muscles are working">
+      <path d="M138 4V38C108 52 44 58 34 98V304H286V98C276 58 212 52 182 38V4Z" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/>
+      <path class="mu" data-mu="scm" d="M154 10L116 78M166 10L204 78" stroke-width="7" stroke-linecap="round"/>
+      <path class="mu" data-mu="scm" d="M149 8L134 66M171 8L186 66" stroke-width="9" stroke-linecap="round"/>
+      <rect x="153" y="20" width="14" height="80" rx="6" fill="#eaf2fb" stroke="#7d9cc4" stroke-width="1.5"/>
+      <g id="msLg"><use href="#shR" fill="url(#lgG)" stroke="#b83f63" stroke-width="1.5"/><use href="#shL" fill="url(#lgG)" stroke="#b83f63" stroke-width="1.5"/></g>
+      <g id="msR"></g>
+      <path id="msD" class="mu" data-mu="dia" stroke-width="10" stroke-linecap="round"/>
+      <g id="msA"><path class="mu muf" data-mu="abs" d="M122 254h76a8 8 0 0 1 8 8v40h-92v-40a8 8 0 0 1 8-8z"/><path d="M160 256v46M116 272h88M116 288h88" stroke="var(--card)" stroke-width="2.5"/></g>
+    </svg>
+    <div id="msL2"></div>
+    <p class="mute" style="text-align:center">اضغطي على أي بطاقة تحت وشوفي منو يشتغل.</p>
+  </div>
   <div class="mg">
-    <div class="card" style="--c:var(--lung)"><h3>Inspiration: quiet + forceful<small>Principal muscles</small></h3>
+    <div class="card" data-m="qi" role="button" tabindex="0"><h3>Inspiration: quiet + forceful<small>Principal muscles</small></h3>
       <ul><li>Diaphragm<span>dome descends, increases the vertical dimension of the thoracic cavity, also elevates lower ribs</span></li><li>External intercostals<span>elevate ribs</span></li><li>Interchondral part of internal intercostals<span>also elevates ribs</span></li></ul></div>
-    <div class="card" style="--c:var(--bad)"><h3>Inspiration: forceful only<small>Accessory muscles</small></h3>
+    <div class="card" data-m="fi" role="button" tabindex="0"><h3>Inspiration: forceful only<small>Accessory muscles</small></h3>
       <ul><li>Sternocleidomastoid<span>elevates sternum</span></li><li>Scalenes<span>elevate upper ribs</span></li><li>Pectoralis minor</li></ul></div>
-    <div class="card" style="--c:var(--air)"><h3>Expiration: quiet<small>Passive, no muscles</small></h3>
+    <div class="card" data-m="qe" role="button" tabindex="0"><h3>Expiration: quiet<small>Passive, no muscles</small></h3>
       <ul><li>Elastic recoil<span>of lungs, rib cage and diaphragm</span></li></ul></div>
-    <div class="card" style="--c:var(--ok)"><h3>Expiration: forceful<small>Active</small></h3>
+    <div class="card" data-m="fe" role="button" tabindex="0"><h3>Expiration: forceful<small>Active</small></h3>
       <ul><li>Internal intercostals<span>except interchondral part, pull ribs down</span></li><li>Abdominals<span>pull ribs down, compress abdominal contents, push diaphragm up</span></li><li>Quadratus lumborum<span>pulls ribs down</span></li></ul></div>
   </div>
 </section>
@@ -339,9 +361,17 @@ summary{cursor:pointer;font-weight:600}
     <svg viewBox="0 0 320 110" role="img" aria-label="Airway tube whose radius follows the slider">
       <rect x="0" y="5" width="320" height="100" rx="14" style="fill:color-mix(in srgb,var(--s) 55%,var(--card))"/>
       <rect id="lumen" x="0" width="320" fill="var(--card)"/>
+      <g id="muc" style="fill:#e3b23c" opacity="0"></g>
       <g id="pts" style="fill:var(--s)"></g>
     </svg>
     <input id="rng" type="range" min="40" max="100" step="5" value="100" aria-label="Airway radius">
+    <p style="direction:ltr;text-align:center;font-weight:600;font-size:14px">What changes the radius? Tap one</p>
+    <div class="btns" id="rawB">
+      <button class="btn" data-r="100" data-mc="0" aria-pressed="false">Sympathetic (β2)</button>
+      <button class="btn" data-r="55" data-mc="1" aria-pressed="false">Parasympathetic (M3)</button>
+      <button class="btn" data-r="45" data-mc="1" aria-pressed="false">Irritants (histamine)</button>
+    </div>
+    <div id="rawT" style="direction:ltr;text-align:center;font-size:14px;font-weight:600;min-height:44px;color:var(--mute)">Drag the slider or tap a button</div>
     <div class="read">
       <div><small>radius (r)</small><b id="vR">× 1</b></div>
       <div><small>Raw</small><b id="vRaw">× 1</b></div>
@@ -385,9 +415,9 @@ summary{cursor:pointer;font-weight:600}
 </section>
 
 <style>
-#cv path{fill:none;stroke-width:3;stroke:var(--line);transition:.3s;stroke-linecap:round}
-#cv path.on{stroke:var(--c);stroke-width:5}
-#cv .ax{stroke:var(--mute);stroke-width:1.5}#cv text{font-size:10px;fill:var(--mute)}
+#cv path[data-k]{fill:none;stroke-width:3;stroke:var(--line);transition:.3s;stroke-linecap:round}
+#cv path[data-k].on{stroke:var(--c);stroke-width:5}
+#cv .ax{fill:none;stroke:var(--mute);stroke-width:1.5}#cv text{font-size:10px;fill:var(--mute)}
 .three{display:grid;gap:8px}
 .three div{background:var(--bg);border-radius:12px;padding:8px 12px}
 </style>
@@ -411,7 +441,12 @@ summary{cursor:pointer;font-weight:600}
       <path data-k="e" style="--c:var(--s)" d="M50 200Q70 70 144 42"/>
       <path data-k="n" style="--c:var(--s)" class="on" d="M50 200Q110 80 256 60"/>
       <path data-k="f" style="--c:var(--s)" d="M56 200Q150 120 300 115"/>
+      <path id="cvG" fill="none" stroke-dasharray="3 3" style="stroke:var(--mute);stroke-width:1.2"/>
+      <g id="cvLg"><use href="#shR" fill="url(#lgG)" stroke="#b83f63" stroke-width="3"/><use href="#shL" fill="url(#lgG)" stroke="#b83f63" stroke-width="3"/></g>
+      <circle id="cvD" r="6" style="fill:var(--s);stroke:var(--card);stroke-width:2"/>
     </svg>
+    <div class="read"><div><small>Pressure (cm H<sub>2</sub>O)</small><b id="cvP">0</b></div><div><small>Volume (L)</small><b id="cvV">0</b></div></div>
+    <p class="mute" style="text-align:center">نفس الضغط على الثلاثة، وشوفي الحجم شلون يختلف.</p>
     <div class="btns" id="cvB">
       <button class="btn" data-k="e" aria-pressed="false">Emphysema</button>
       <button class="btn" data-k="n" aria-pressed="true">Normal</button>
@@ -560,15 +595,51 @@ $('#bAuto').onclick=()=>{B.auto=!B.auto;$('#bAuto').setAttribute('aria-pressed',
 
 /* airway radius */
 const pts=[...Array(12)].map((_,i)=>({e:mk('circle',{r:3.5},$('#pts')),ph:i/12,o:((i*37)%11)/11-0.5}));
-let rad=1,tubeT=0;
-function setRad(){rad=$('#rng').value/100;const q=Math.pow(rad,4),R=1/q;
+let rad=1,tubeT=0,radT=null,mucT=0,muc=0;
+const mucs=[...Array(10)].map((_,i)=>mk('ellipse',{cx:16+i*32,rx:9+(i%3)*3,ry:5},$('#muc')));
+const RT={'100':'β2 receptors: smooth muscle relaxes, less mucus → airway opens','55':'M3 receptors: smooth muscle constricts, more mucus → airway narrows','45':'Histamine, thromboxane A2, prostaglandin F2, leukotrienes → bronchioles constrict'};
+function setRad(){rad=Math.round($('#rng').value/5)*5/100;setRadF()}
+function setRadF(){const q=Math.pow(rad,4),R=1/q;
   const fmt=v=>v>=10?Math.round(v):(Math.round(v*10)/10);
   $('#vR').textContent='× '+rad.toFixed(2).replace(/0$/,'');
   $('#vRaw').textContent='× '+fmt(R);$('#vQ').textContent=q===1?'× 1':'÷ '+fmt(R);
   const h=80*rad;$('#lumen').setAttribute('y',55-h/2);$('#lumen').setAttribute('height',h)}
-$('#rng').oninput=setRad;setRad();
-function drawTube(dt){tubeT+=dt*0.00035*Math.max(0.03,Math.pow(rad,4));const h=80*rad;
-  pts.forEach(p=>{p.e.setAttribute('cx',frac(p.ph+tubeT)*320);p.e.setAttribute('cy',55+p.o*(h-12))})}
+$('#rng').oninput=()=>{radT=null;mucT=0;$$('#rawB button').forEach(b=>b.setAttribute('aria-pressed',false));$('#rawT').textContent='Drag the slider or tap a button';setRad()};setRad();
+$$('#rawB button').forEach(b=>b.onclick=()=>{radT=+b.dataset.r;mucT=+b.dataset.mc;$$('#rawB button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#rawT').textContent=RT[b.dataset.r];
+  if(reduce){$('#rng').value=radT;radT=null;muc=mucT;setRad();drawTube(0)}});
+function drawTube(dt){if(radT!==null){const c=+$('#rng').value,n=c+(radT-c)*Math.min(1,dt*.004);if(Math.abs(radT-n)<.4){$('#rng').value=radT;radT=null}else $('#rng').value=n;rad=$('#rng').value/100;setRadF()}
+  muc+=(mucT-muc)*Math.min(1,dt*.004);$('#muc').setAttribute('opacity',muc.toFixed(2));
+  tubeT+=dt*0.00035*Math.max(0.03,Math.pow(rad,4));const h=80*rad;
+  pts.forEach(p=>{p.e.setAttribute('cx',frac(p.ph+tubeT)*320);p.e.setAttribute('cy',55+p.o*(h-12))});
+  mucs.forEach((e,i)=>e.setAttribute('cy',i%2?55-h/2+3:55+h/2-3))}
+
+/* muscles */
+const MS={qi:{t:'Quiet inspiration',a:['dia','ic'],l:'Diaphragm + External intercostals',amp:.55,k:'in'},
+fi:{t:'Forceful inspiration',a:['dia','ic','scm'],l:'Diaphragm + External intercostals + Sternocleidomastoid, Scalenes, Pectoralis minor',amp:1,k:'in'},
+qe:{t:'Quiet expiration',a:[],l:'No muscles working: elastic recoil of lungs, rib cage and diaphragm',amp:.55,k:'rec'},
+fe:{t:'Forceful expiration',a:['ic','abs'],l:'Internal intercostals + Abdominals + Quadratus lumborum',amp:.6,k:'out'}};
+let msM='qi',msP=0;
+(function(){const g=$('#msR');
+  for(let i=0;i<6;i++){const y=113+i*18,x=71.5-i*5;
+    mk('path',{class:'mu','data-mu':'ic','stroke-width':5,d:`M155 ${y+8}C130 ${y-8} ${x+14} ${y-8} ${x} ${y+14}M165 ${y+8}C190 ${y-8} ${306-x} ${y-8} ${320-x} ${y+14}`},g)}
+  for(let i=0;i<7;i++){const y=104+i*18,x=74-i*5;
+    mk('path',{fill:'none',stroke:'#cdb892','stroke-width':4.5,'stroke-linecap':'round',d:`M155 ${y+8}C130 ${y-8} ${x+14} ${y-8} ${x} ${y+14}M165 ${y+8}C190 ${y-8} ${306-x} ${y-8} ${320-x} ${y+14}`},g)}
+  mk('path',{d:'M160 108V222',stroke:'#cdb892','stroke-width':9,'stroke-linecap':'round'},g)})();
+function setMs(k){msM=k;msP=0;$('#msT').textContent=MS[k].t;$('#msL2').textContent=MS[k].l;
+  $$('.mg .card').forEach(c=>c.classList.toggle('on',c.dataset.m===k))}
+$$('.mg .card').forEach(c=>{c.onclick=()=>setMs(c.dataset.m);c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setMs(c.dataset.m)}}});
+function drawMs(dt){msP=(msP+dt/3400)%1;const m=MS[msM];let v,act;
+  if(reduce){v=0;act=true}
+  else if(m.k==='in'){v=m.amp*Math.sin(Math.PI*msP);act=msP<.5}
+  else if(m.k==='rec'){v=m.amp*(1-ease(Math.min(1,msP*1.5)));act=false}
+  else{v=-m.amp*Math.sin(Math.PI*msP);act=msP<.5}
+  $('#msLg').setAttribute('transform',`translate(160 96) scale(${.9+.14*v}) translate(-160 -96)`);
+  $('#msR').setAttribute('transform',`translate(160 100) scale(${1+.08*v} ${1+.03*v}) translate(-160 -${100+4*v})`);
+  $('#msD').setAttribute('d',`M52 ${238+14*v}Q160 ${198+34*v} 268 ${238+14*v}`);
+  const sq=m.a.includes('abs')&&act?Math.sin(Math.PI*msP*2):0;
+  $('#msA').setAttribute('transform',`translate(160 0) scale(${1-.12*sq} 1) translate(-160 0)`);
+  $$('#ms .mu').forEach(e=>e.classList.toggle('on',act&&m.a.includes(e.dataset.mu)))}
+setMs('qi');
 
 /* pneumothorax */
 $('#bPx').onclick=e=>{const on=$('#pl').classList.toggle('px');e.currentTarget.setAttribute('aria-pressed',on);
@@ -585,10 +656,19 @@ const tk=$('#tk');
 const CV={e:['↑ Compliance','رئة رخوة تنتفخ بسهولة بس ما ترجع، الهوا ينحبس فيها. <span class="en">Obstructive, air trapping</span>'],
 n:['Normal','الرئة الطبيعية.'],
 f:['↓ Compliance','رئة قاسية <span class="en">(stiff lung)</span> تبي ضغط واجد عشان تنتفخ شوي. <span class="en">Restrictive</span>']};
-function setCv(k){$$('#cv path[data-k]').forEach(p=>p.classList.toggle('on',p.dataset.k===k));
+function setCv(k){cvK=k;$$('#cv path[data-k]').forEach(p=>p.classList.toggle('on',p.dataset.k===k));
   $$('#cvB button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
   $('#cvT').innerHTML='<div class="f" style="font-size:18px">'+CV[k][0]+'</div><p class="mute">'+CV[k][1]+'</p>'}
-$$('#cvB button').forEach(b=>b.onclick=()=>setCv(b.dataset.k));setCv('n');
+$$('#cvB button').forEach(b=>b.onclick=()=>setCv(b.dataset.k));
+const BZ={e:[50,200,70,70,144,42],n:[50,200,110,80,256,60],f:[56,200,150,120,300,115]};let cvK='n',cvPh=0;
+function drawCv(dt){cvPh=(cvPh+dt/5200)%1;const P=reduce?10:7+7*Math.sin(cvPh*Math.PI*2-Math.PI/2),px=50+P*6.25,b=BZ[cvK];
+  let lo=0,hi=1;for(let i=0;i<22;i++){const t=(lo+hi)/2,x=(1-t)*(1-t)*b[0]+2*t*(1-t)*b[2]+t*t*b[4];if(x<px)lo=t;else hi=t}
+  const t=px<=b[0]?0:lo,y=(1-t)*(1-t)*b[1]+2*t*(1-t)*b[3]+t*t*b[5],V=(200-y)/36;
+  $('#cvD').setAttribute('cx',px);$('#cvD').setAttribute('cy',y);
+  $('#cvG').setAttribute('d',`M${px} 200V${y}H50`);
+  $('#cvLg').setAttribute('transform',`translate(268 166) scale(${.13+.055*V}) translate(-160 -158)`);
+  $('#cvP').textContent=P.toFixed(0);$('#cvV').textContent=V.toFixed(1)}
+setCv('n');
 
 /* surfactant */
 for(let i=0;i<14;i++){const a=i/14*Math.PI*2,c=Math.cos(a),s=Math.sin(a);
@@ -602,8 +682,10 @@ $$('#alB button').forEach(b=>b.onclick=()=>{const s=b.dataset.s;$('#al').setAttr
   $('#alT').style.color='var(--s)'});
 
 let last=performance.now();
-function loop(t){const dt=Math.min(60,t-last);last=t;drawBreath(dt);if(!reduce)drawTube(dt);requestAnimationFrame(loop)}
+function loop(t){const dt=Math.min(60,t-last);last=t;drawBreath(dt);if(!reduce)drawTube(dt);drawMs(dt);drawCv(dt);requestAnimationFrame(loop)}
 drawTube(0);requestAnimationFrame(loop);
+if(!reduce&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  $$('.card').forEach(c=>{if(c.getBoundingClientRect().top>innerHeight){c.classList.add('pre');io.observe(c)}})}
 })();
 </script>
 </body>
