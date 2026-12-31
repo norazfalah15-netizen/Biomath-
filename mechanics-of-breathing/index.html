@@ -200,9 +200,10 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
 
 <style>
 #pl *{transition:transform .9s ease,opacity .5s}
-#pl #cw,#pl #lg{transform-box:fill-box;transform-origin:center}
-#pl.px #lg{transform:scale(.45)}#pl.px #cw{transform:scale(1.07)}
-#pl.px .tug{opacity:0}#pl .hole{opacity:0}#pl.px .hole{opacity:1}
+#pl.px #lgL{transform:translate(150px,134px) scale(.42) translate(-150px,-134px)}
+#pl.px #lgL text{opacity:0}
+#pl.px #cwL{transform:translate(158px,0) scale(1.07,1.01) translate(-158px,0)}
+#pl.px .tugL{opacity:0}#pl .hole{opacity:0}#pl.px .hole{opacity:1}
 .tug{animation:tug 1.6s ease-in-out infinite alternate}
 @keyframes tug{to{opacity:.35}}
 .leg{direction:ltr;display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;font-size:13px;font-weight:600}
@@ -215,28 +216,57 @@ summary{cursor:pointer;font-weight:600}
   <p class="lead"><span>ليش الضغط حول الرئة سالب؟</span></p>
   <p>شد حبل: الرئة تبي تصغر، والصدر يبي يكبر. قوتين متساويتين ومتعاكستين، والفراغ اللي بينهم ينشد فيصير ضغطه أقل من الجو.</p>
   <div class="card" style="display:grid;gap:12px">
-    <svg id="pl" viewBox="0 0 320 240" role="img" aria-label="Lung recoil inward against chest wall recoil outward">
+    <svg id="pl" viewBox="0 0 340 292" role="img" aria-label="Front view of the chest: two lungs, each in its own pleural cavity">
       <defs>
         <marker id="aL" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--bad)"/></marker>
         <marker id="aB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--mute)"/></marker>
         <marker id="aW" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker>
         <marker id="aA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--s)"/></marker>
+        <linearGradient id="wG" x1="0" x2="1"><stop offset="0" stop-color="#e2c39d"/><stop offset=".5" stop-color="#efd9bd"/><stop offset="1" stop-color="#e2c39d"/></linearGradient>
+        <radialGradient id="hG" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#e79a9a"/><stop offset="1" stop-color="#b9545f"/></radialGradient>
       </defs>
-      <g id="cw">
-        <g transform="translate(160 118) scale(1.62) translate(-104 -158)"><use href="#shR" stroke="var(--bone)" stroke-width="6" style="fill:color-mix(in srgb,var(--s) 18%,var(--card))"/></g>
-        <g class="tug" stroke="var(--mute)" stroke-width="4" marker-end="url(#aB)"><path d="M82 160H54"/><path d="M234 130h28"/></g>
+      <path d="M146 0V18C110 28 38 40 20 92V292H320V92C302 40 230 28 194 18V0Z" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/>
+      <path d="M170 24C132 18 104 28 86 52C58 90 38 150 34 216C32 252 40 272 56 272H284C300 272 308 252 306 216C302 150 282 90 254 52C236 28 208 18 170 24Z" fill="url(#wG)" stroke="#b79f76" stroke-width="1.5"/>
+      <g id="cwR">
+        <ellipse cx="264" cy="80" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/><ellipse cx="277" cy="110" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/><ellipse cx="285" cy="140" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/><ellipse cx="290.5" cy="170" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/><ellipse cx="294" cy="200" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/><ellipse cx="295" cy="230" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/>
+        <path d="M182 72C188 46 216 40 236 62C260 92 280 150 284 212C286 240 282 256 272 252C256 246 242 226 220 226C202 226 190 232 182 240C186 220 204 202 204 176C204 152 190 140 182 128Z" stroke-width="2.5" style="fill:color-mix(in srgb,var(--s) 16%,var(--card));stroke:var(--s)"/>
       </g>
-      <g id="lg">
-        <g transform="translate(160 118) scale(1.32) translate(-104 -158)"><use href="#shR" fill="url(#lgG)" stroke="#b83f63" stroke-width="1.2"/><path d="M90 124C106 150 124 178 143 198M102 152C118 148 132 150 146 154" stroke="#b83f63" stroke-width="1.4" fill="none" opacity=".7"/></g>
-        <g class="tug" stroke="#fff" stroke-width="4" marker-end="url(#aW)"><path d="M116 150h26"/><path d="M208 130h-26"/><path d="M168 44v22"/><path d="M150 196v-22"/></g>
-        <text x="162" y="112" text-anchor="middle" font-size="15" font-weight="600" style="fill:#fff">Lung</text>
+      <g id="cwL">
+        <ellipse cx="76" cy="80" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/><ellipse cx="63" cy="110" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/><ellipse cx="55" cy="140" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/><ellipse cx="49.5" cy="170" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/><ellipse cx="46" cy="200" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/><ellipse cx="45" cy="230" rx="6" ry="9" fill="#faf5ea" stroke="#b79f76" stroke-width="1.5"/>
+        <path d="M158 72C152 46 124 40 104 62C80 92 60 150 56 212C54 240 58 256 68 252C84 246 98 226 120 226C138 226 150 232 158 240Z" stroke-width="2.5" style="fill:color-mix(in srgb,var(--s) 16%,var(--card));stroke:var(--s)"/>
+        <g class="hole"><path d="M30 148L60 151V163L30 166Z" fill="var(--card)" stroke="#b79f76" stroke-width="1.5"/></g>
       </g>
-      <g class="hole"><rect x="78" y="98" width="16" height="14" fill="var(--card)"/><path d="M30 105h54" stroke-width="4" marker-end="url(#aA)" style="stroke:var(--s)"/><text x="50" y="94" text-anchor="middle" font-size="12" font-weight="600">Air</text></g>
+      <path d="M163 8h14v92h-14z" fill="#eaf2fb" stroke="#7d9cc4" stroke-width="1.5"/>
+      <path d="M163 18h14M163 28h14M163 38h14M163 48h14M163 58h14M163 68h14M163 78h14M163 88h14" stroke="#7d9cc4" stroke-width="1.5" opacity=".6"/>
+      <path d="M170 98C166 114 160 124 150 132M170 98C174 114 180 124 190 132" stroke="#7d9cc4" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <path d="M170 98C166 114 160 124 150 132M170 98C174 114 180 124 190 132" stroke="#eaf2fb" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <path d="M172 128C190 134 208 152 206 180C204 204 190 224 178 240H164C160 220 158 180 162 142Z" fill="url(#hG)" stroke="#9c3f4c" stroke-width="1.5"/>
+      <text x="183" y="190" text-anchor="middle" font-size="10" font-weight="600" style="fill:#fff">Heart</text>
+      <g id="lgR"><g transform="translate(234 152) scale(.92) translate(-234 -152)">
+        <path d="M182 72C188 46 216 40 236 62C260 92 280 150 284 212C286 240 282 256 272 252C256 246 242 226 220 226C202 226 190 232 182 240C186 220 204 202 204 176C204 152 190 140 182 128Z" fill="url(#lgG)" stroke="#b83f63" stroke-width="1.8"/>
+        <path d="M256 120C238 150 222 186 208 212" stroke="#b83f63" stroke-width="1.5" fill="none" opacity=".7"/>
+        <path d="M196 134C210 128 226 116 236 98M200 138C216 144 234 152 252 174M206 142C212 160 218 182 220 206M218 128C230 130 244 140 256 140" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".6"/></g>
+        <g class="tug" stroke="#fff" stroke-width="4" marker-end="url(#aW)"><path d="M272 170h-22"/><path d="M238 70v20"/></g>
+        <text x="240" y="130" text-anchor="middle" font-size="13" font-weight="600" style="fill:#fff">Lung</text>
+      </g>
+      <g id="lgL"><g transform="translate(108 150) scale(.92) translate(-108 -150)">
+        <path d="M158 72C152 46 124 40 104 62C80 92 60 150 56 212C54 240 58 256 68 252C84 246 98 226 120 226C138 226 150 232 158 240Z" fill="url(#lgG)" stroke="#b83f63" stroke-width="1.8"/>
+        <path d="M84 120C104 150 126 190 148 214M96 152C116 146 136 148 154 152" stroke="#b83f63" stroke-width="1.5" fill="none" opacity=".7"/>
+        <path d="M148 132C132 128 116 116 106 98M148 136C128 142 108 152 90 174M140 140C132 158 124 182 122 206M124 127C112 130 98 140 86 140" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".6"/></g>
+        <g class="tug tugL" stroke="#fff" stroke-width="4" marker-end="url(#aW)"><path d="M68 170h22"/><path d="M102 70v20"/></g>
+        <text x="104" y="130" text-anchor="middle" font-size="13" font-weight="600" style="fill:#fff">Lung</text>
+      </g>
+      <path d="M56 260C80 252 98 222 120 222C142 222 156 240 170 242C184 240 198 222 220 222C242 222 260 252 284 260" fill="none" stroke="#b9545f" stroke-width="7" stroke-linecap="round"/>
+      <text x="170" y="266" text-anchor="middle" font-size="10" font-weight="600">Diaphragm</text>
+      <g class="tug" stroke="var(--mute)" stroke-width="4" marker-end="url(#aB)"><path d="M312 130h22"/></g>
+      <g class="tug tugL" stroke="var(--mute)" stroke-width="4" marker-end="url(#aB)"><path d="M28 130H6"/></g>
+      <g class="hole"><path d="M2 157h44" stroke-width="5" marker-end="url(#aA)" style="stroke:var(--s)"/><text x="16" y="146" text-anchor="middle" font-size="12" font-weight="600">Air</text><text x="92" y="212" text-anchor="middle" font-size="12" font-weight="600">Air</text><text x="128" y="96" text-anchor="middle" font-size="10" font-weight="600">Collapsed lung</text></g>
     </svg>
     <div class="leg">
-      <span><i style="background:var(--bone)"></i>Chest wall + parietal pleura</span>
-      <span><i style="background:color-mix(in srgb,var(--s) 18%,var(--card));border:1px solid var(--s)"></i>Pleural cavity</span>
-      <span><i style="background:var(--lung)"></i>Lung + visceral pleura</span>
+      <span><i style="background:#e6cba6"></i>Chest wall + ribs</span>
+      <span><i style="background:var(--s);height:3px;vertical-align:4px"></i>Parietal pleura</span>
+      <span><i style="background:color-mix(in srgb,var(--s) 16%,var(--card));border:1px solid var(--s)"></i>Pleural cavity</span>
+      <span><i style="background:#e8708e"></i>Lung + visceral pleura</span>
     </div>
     <div class="f" id="plR">P<sub>pl</sub> ≈ −3 cm H<sub>2</sub>O</div>
     <p class="mute" id="plT" style="text-align:center">هذا الوضع آخر الزفير الهادي، عند
@@ -539,7 +569,7 @@ function drawTube(dt){tubeT+=dt*0.00035*Math.max(0.03,Math.pow(rad,4));const h=8
 /* pneumothorax */
 $('#bPx').onclick=e=>{const on=$('#pl').classList.toggle('px');e.currentTarget.setAttribute('aria-pressed',on);
   $('#plR').innerHTML=on?'P<sub>pl</sub> = P<sub>atm</sub>':'P<sub>pl</sub> ≈ −3 cm H<sub>2</sub>O';
-  $('#plT').innerHTML=on?'دخل هوا وراح الشد: الرئة طاحت والقفص كبر شوي.':'هذا الوضع آخر الزفير الهادي، عند <span class="en">FRC</span>'};
+  $('#plT').innerHTML=on?'دخل هوا من الجرح وراح الشد: الرئة طاحت والقفص كبر شوي. الرئة الثانية سليمة.':'هذا الوضع آخر الزفير الهادي، عند <span class="en">FRC</span>'};
 
 /* quiz */
 $$('#quiz button').forEach(b=>b.onclick=()=>{b.classList.add(b.dataset.a==='1'?'ok':'no');$('#quizT').hidden=false});
