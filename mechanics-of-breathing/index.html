@@ -199,13 +199,13 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
 </section>
 
 <style>
-#pl *{transition:transform .9s ease,opacity .5s}
-#pl.px #lgL{transform:translate(150px,134px) scale(.42) translate(-150px,-134px)}
+#pl *{transition:transform 1.6s ease-in-out,opacity .6s}
+#pl.px #lgL{transform:translate(150px,134px) scale(.55) translate(-150px,-134px)}
 #pl.px #lgL text{opacity:0}
 #pl.px #cwL{transform:translate(158px,0) scale(1.07,1.01) translate(-158px,0)}
 #pl.px .tugL{opacity:0}#pl .hole{opacity:0}#pl.px .hole{opacity:1}
-.tug{animation:tug 1.6s ease-in-out infinite alternate}
-@keyframes tug{to{opacity:.35}}
+#pl .ad{animation:ad 1.8s linear infinite}@keyframes ad{from{transform:translateX(0);opacity:1}to{transform:translateX(70px);opacity:0}}
+#pl.px #lgL .br{opacity:0}
 .leg{direction:ltr;display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;font-size:13px;font-weight:600}
 .leg i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:5px;vertical-align:-1px}
 details{border:1.5px dashed var(--line);border-radius:14px;padding:10px 14px}
@@ -249,10 +249,11 @@ summary{cursor:pointer;font-weight:600}
         <g class="tug" stroke="#fff" stroke-width="4" marker-end="url(#aW)"><path d="M272 170h-22"/><path d="M238 70v20"/></g>
         <text x="240" y="130" text-anchor="middle" font-size="13" font-weight="600" style="fill:#fff">Lung</text>
       </g>
+      <g class="hole"><g transform="translate(108 150) scale(.92) translate(-108 -150)"><path d="M158 72C152 46 124 40 104 62C80 92 60 150 56 212C54 240 58 256 68 252C84 246 98 226 120 226C138 226 150 232 158 240Z" fill="none" stroke="#b83f63" stroke-width="1.6" stroke-dasharray="5 5"/></g><text x="94" y="124" text-anchor="middle" font-size="9" font-weight="600" style="fill:#b83f63">normal size</text></g>
       <g id="lgL"><g transform="translate(108 150) scale(.92) translate(-108 -150)">
         <path d="M158 72C152 46 124 40 104 62C80 92 60 150 56 212C54 240 58 256 68 252C84 246 98 226 120 226C138 226 150 232 158 240Z" fill="url(#lgG)" stroke="#b83f63" stroke-width="1.8"/>
-        <path d="M84 120C104 150 126 190 148 214M96 152C116 146 136 148 154 152" stroke="#b83f63" stroke-width="1.5" fill="none" opacity=".7"/>
-        <path d="M148 132C132 128 116 116 106 98M148 136C128 142 108 152 90 174M140 140C132 158 124 182 122 206M124 127C112 130 98 140 86 140" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".6"/></g>
+        <path class="br" d="M84 120C104 150 126 190 148 214M96 152C116 146 136 148 154 152" stroke="#b83f63" stroke-width="1.5" fill="none"/>
+        <path class="br" d="M148 132C132 128 116 116 106 98M148 136C128 142 108 152 90 174M140 140C132 158 124 182 122 206M124 127C112 130 98 140 86 140" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".6"/></g>
         <g class="tug tugL" stroke="#fff" stroke-width="4" marker-end="url(#aW)"><path d="M68 170h22"/><path d="M102 70v20"/></g>
         <text x="104" y="130" text-anchor="middle" font-size="13" font-weight="600" style="fill:#fff">Lung</text>
       </g>
@@ -260,7 +261,10 @@ summary{cursor:pointer;font-weight:600}
       <text x="170" y="266" text-anchor="middle" font-size="10" font-weight="600">Diaphragm</text>
       <g class="tug" stroke="var(--mute)" stroke-width="4" marker-end="url(#aB)"><path d="M312 130h22"/></g>
       <g class="tug tugL" stroke="var(--mute)" stroke-width="4" marker-end="url(#aB)"><path d="M28 130H6"/></g>
-      <g class="hole"><path d="M2 157h44" stroke-width="5" marker-end="url(#aA)" style="stroke:var(--s)"/><text x="16" y="146" text-anchor="middle" font-size="12" font-weight="600">Air</text><text x="92" y="212" text-anchor="middle" font-size="12" font-weight="600">Air</text><text x="128" y="96" text-anchor="middle" font-size="10" font-weight="600">Collapsed lung</text></g>
+      <g class="hole"><path d="M2 157h44" stroke-width="5" marker-end="url(#aA)" style="stroke:var(--s)"/><text x="16" y="146" text-anchor="middle" font-size="12" font-weight="600">Air</text>
+        <circle class="ad" cx="52" cy="157" r="3" style="fill:var(--s)"/><circle class="ad" cx="52" cy="153" r="2.5" style="fill:var(--s);animation-delay:-.6s"/><circle class="ad" cx="52" cy="161" r="2.5" style="fill:var(--s);animation-delay:-1.2s"/>
+        <text x="90" y="182" text-anchor="middle" font-size="12" font-weight="600">Air</text>
+        <path d="M112 206L128 178" stroke="var(--ink)" stroke-width="1.2"/><text x="100" y="217" text-anchor="middle" font-size="10" font-weight="600">Collapsed lung</text></g>
     </svg>
     <div class="leg">
       <span><i style="background:#e6cba6"></i>Chest wall + ribs</span>
