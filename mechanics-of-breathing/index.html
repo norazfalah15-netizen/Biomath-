@@ -52,10 +52,49 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
   <span class="en">Mechanics of breathing</span>
 </header>
 <nav><div>
-  <a href="#breath">Breathing cycle</a><a href="#muscles">Muscles</a><a href="#pleura">Pleura</a><a href="#raw">Resistance</a><a href="#comp">Compliance</a><a href="#surf">Surfactant</a><a href="#sum">Summary</a>
+  <a href="#pic">Overview</a><a href="#breath">Breathing cycle</a><a href="#muscles">Muscles</a><a href="#pleura">Pleura</a><a href="#raw">Resistance</a><a href="#comp">Compliance</a><a href="#surf">Surfactant</a><a href="#sum">Summary</a>
 </div></nav>
 
 <div class="wrap">
+
+<style>
+.map{direction:ltr;display:grid;gap:8px;text-align:center}
+.map .top{background:var(--air);color:#fff;border-radius:14px;padding:10px;font:600 20px/1.4 var(--body)}
+.map .top small{display:block;font-size:13px;font-weight:500;opacity:.9}
+.map .cols{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.map .col,.map .bot{border:1.5px solid var(--line);border-radius:14px;padding:10px 8px;display:grid;gap:5px;align-content:start}
+.map h3{margin:0 0 2px;font:600 14px/1.4 var(--body)}.map h3 b{display:block;font:800 22px/1.2 var(--disp);color:var(--c)}
+.map .n{background:var(--bg);border-radius:10px;padding:4px 6px;font-size:13px;font-weight:600}
+.map .a{color:var(--mute);line-height:1;font-size:13px}
+#pic td{text-align:right;direction:rtl}#pic td:first-child{text-align:left;direction:ltr;white-space:nowrap}#pic td a{color:var(--air);text-decoration:none}
+</style>
+<section id="pic">
+  <h2 style="direction:ltr;text-align:right">The lecture in one picture</h2>
+  <p>المحاضرة كلها تجاوب سؤال واحد: شلون الهوا يدخل ويطلع من الـ <span class="en">lungs</span>؟</p>
+  <p>الهوا ما يتحرك إلا إذا في فرق ضغط.</p>
+  <p>وكثر ما يتحرك يعتمد على الـ <span class="en">resistance</span></p>
+  <p>وسهولة انتفاخ الـ <span class="en">lung</span> تعتمد على الـ <span class="en">compliance</span></p>
+  <div class="card map">
+    <div class="top">Air flow (Q) = <span class="fr"><span>ΔP</span><span>R</span></span><small>the whole lecture hangs on this</small></div>
+    <div class="cols">
+      <div class="col" style="--c:var(--lung)"><h3><b>ΔP</b>what pushes the air</h3>
+        <div class="n">Muscles</div><div class="a">↓</div><div class="n">Thoracic cavity volume</div><div class="a">↓</div><div class="n">P<sub>pl</sub></div><div class="a">↓</div><div class="n">P<sub>alv</sub> vs P<sub>atm</sub></div></div>
+      <div class="col" style="--c:var(--bad)"><h3><b>R</b>what slows the air</h3>
+        <div class="n">Airway radius (r)</div><div class="a">↓</div><div class="n">Raw</div><div class="a">changed by</div><div class="n">Lung volume</div><div class="n">Autonomic nerves</div><div class="n">Local irritants</div></div>
+    </div>
+    <div class="bot" style="--c:var(--ok)"><h3><b>The lung itself</b>how easily it inflates</h3>
+      <div class="n">Surfactant lowers surface tension</div><div class="a">↓</div><div class="n">Compliance goes up, alveoli stay open</div></div>
+  </div>
+  <p><span class="en">Lecture sections</span></p>
+  <div class="card tb"><table>
+    <tr><td><a href="#breath">Breathing cycle</a></td><td>الـ <span class="en">P<sub>alv</sub></span> يتغير والهوا يلحقه</td></tr>
+    <tr><td><a href="#muscles">Muscles</a></td><td>منو يغيّر حجم الـ <span class="en">thoracic cavity</span></td></tr>
+    <tr><td><a href="#pleura">Pleura</a></td><td>ليش الـ <span class="en">P<sub>pl</sub></span> سالب، والـ <span class="en">pneumothorax</span></td></tr>
+    <tr><td><a href="#raw">Resistance</a></td><td>الـ <span class="en">radius</span> يتحكم بالـ <span class="en">Raw</span></td></tr>
+    <tr><td><a href="#comp">Compliance</a></td><td>سهولة تمدد الـ <span class="en">lung</span></td></tr>
+    <tr><td><a href="#surf">Surfactant</a></td><td>يخلي الـ <span class="en">alveoli</span> مفتوحة</td></tr>
+  </table></div>
+</section>
 
 <section>
   <p class="mute" style="margin-top:14px">رحلة الغاز 5 محطات، ومحاضرتنا عن أول وحدة بس:</p>
