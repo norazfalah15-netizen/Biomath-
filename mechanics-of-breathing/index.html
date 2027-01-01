@@ -45,6 +45,10 @@ header h1{position:relative;font:800 42px/1.15 var(--disp);margin:0}
 header .en{position:relative;color:var(--mute);font-size:17px}
 header svg{position:relative;width:96px;margin:0 auto 4px;animation:puff 4s ease-in-out infinite}
 @keyframes puff{0%,100%{transform:scale(.9)}50%{transform:scale(1.08)}}
+#vb{position:relative;margin-top:14px;font:700 17px var(--body);color:var(--bg);background:var(--ink);border:0;border-radius:999px;padding:11px 24px;cursor:pointer;direction:ltr}
+#vm{position:fixed;inset:0;z-index:50;background:rgb(8 14 24/.88);display:none;place-items:center;padding:14px}
+#vm.on{display:grid}#vm video{max-width:100%;max-height:86vh;border-radius:18px;background:#000}
+#vx{position:absolute;top:12px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#15263b;font:700 22px var(--body);cursor:pointer}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav div{direction:ltr;max-width:720px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:10px 16px}
 nav a::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--s);margin-right:6px}
@@ -57,7 +61,9 @@ nav a{flex:none;font:600 13px var(--body);color:var(--ink);text-decoration:none;
   <svg viewBox="56 84 208 146" aria-hidden="true"><use href="#shR" fill="url(#lgG)" stroke="#b83f63" stroke-width="2"/><use href="#shL" fill="url(#lgG)" stroke="#b83f63" stroke-width="2"/><path d="M160 84v18C158 112 146 118 134 126M160 102C162 112 174 118 186 126" stroke="#3b86ee" stroke-width="8" stroke-linecap="round" fill="none"/></svg>
   <h1>ميكانيكا التنفس</h1>
   <span class="en">Mechanics of breathing</span>
+  <div><button id="vb">▶ Watch the video (3 min)</button></div>
 </header>
+<div id="vm" role="dialog" aria-label="Lecture video"><button id="vx" aria-label="Close">✕</button><video id="vv" src="video.mp4" poster="poster.jpg" controls playsinline preload="none"></video></div>
 <nav><div>
   <a href="#pic" class="k0">Overview</a><a href="#breath" class="k1">Breathing cycle</a><a href="#muscles" class="k2">Muscles</a><a href="#pleura" class="k3">Pleura</a><a href="#raw" class="k4">Resistance</a><a href="#comp" class="k5">Compliance</a><a href="#surf" class="k6">Surfactant</a><a href="#sum" class="ks">Summary</a>
 </div></nav>
@@ -677,6 +683,8 @@ $$('#alB button').forEach(b=>b.onclick=()=>{const s=b.dataset.s;$('#al').setAttr
   $('#alT').textContent=s==='yes'?'Open':'High surface tension → Collapsed';
   $('#alT').style.color='var(--s)'});
 
+$('#vb').onclick=()=>{$('#vm').classList.add('on');const p=$('#vv').play();if(p&&p.catch)p.catch(()=>{})};
+const vClose=()=>{$('#vv').pause();$('#vm').classList.remove('on')};$('#vx').onclick=vClose;$('#vm').onclick=e=>{if(e.target.id==='vm')vClose()};
 let last=performance.now();
 function loop(t){const dt=Math.min(60,t-last);last=t;drawBreath(dt);if(!reduce)drawTube(dt);drawMs(dt);drawCv(dt);requestAnimationFrame(loop)}
 drawTube(0);requestAnimationFrame(loop);
